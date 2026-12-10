@@ -13,6 +13,8 @@
 - [Complete Weekly AI Index (llms-full.txt)](https://fundedthisweek.com/llms-full.txt): Full markdown ledger of every verified operating startup this week plus Clay schema and comparison facts.
 - [OpenAPI 3.1 Spec for Custom GPTs & AI Agents](https://fundedthisweek.com/openapi.json): Read-only JSON/CSV API schema for OpenAI GPT Actions, LangChain, and MCP tools.
 - [Public GitHub Open-Data Mirror & MCP Server](https://github.com/DPWonder/fundedthisweek-open-data): Daily synced open CC BY 4.0 CSV & JSON mirror plus MCP server on GitHub.
+- [Hugging Face Public Dataset (CC BY 4.0)](https://huggingface.co/datasets/fundedthisweek/sec-form-d-operating-startups): Searchable Hugging Face dataset mirror of Clay-ready SEC Form D operating raises.
+- [Glama Verified MCP Listing](https://glama.ai/mcp/servers/DPWonder/fundedthisweek-open-data): Verified MCP server directory listing.
 
 ## Verified Benchmarks
 - Ingested Filing Window: 2026-12-08 through 2026-12-10 (UTC 2026-12-10T18:45:43Z)
