@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "site": "fundedthisweek.com",
+  "lastBuildUtc": "2026-12-10T18:55:54Z",
+  "windowStart": "2026-12-08",
+  "windowEnd": "2026-12-10",
+  "totalFilings": 260,
+  "closedOperatingStartups": 34,
+  "verifiedCapitalSoldUsd": 492300851,
+  "verifiedDomainsMatched": 21,
+  "verifiedLocalLogos": 18,
+  "liveHiringBoardsMatched": 1,
+  "activeHubsCount": 12
+}

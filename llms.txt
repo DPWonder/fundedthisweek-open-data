@@ -1,0 +1,69 @@
+# FundedThisWeek — Daily Startup Funding Intelligence (SEC EDGAR Form D)
+
+> Verified daily operating-company raises parsed from official U.S. SEC EDGAR Form D & D/A notices. Strips pooled fund noise, computes SEC filing history deltas, verifies company domains & public hiring boards, and publishes zero personal PII. Open weekly datasets licensed CC BY 4.0.
+
+## Pinned Live Weekly Feeds (Updated Daily 6:00 AM ET)
+- [Newly Funded Startups This Week](https://fundedthisweek.com/live/newly-funded-startups-this-week/): Primary live brief (2026-12-08 to 2026-12-10) — 34 operating companies with $492.3M verified capital sold (86.5% fund noise stripped).
+- [Newly Funded AI & Software Startups](https://fundedthisweek.com/live/newly-funded-ai-startups/): Focused brief of 20 AI and software startups filing raises.
+- [Stealth & First-Time Filings This Week](https://fundedthisweek.com/live/stealth-raises-this-week/): First-time Form D filings and major follow-on capital expansions.
+- [Weekly JSON Dataset (CC BY 4.0)](https://fundedthisweek.com/data/newly-funded-this-week.json): Compact JSON of verified weekly operating raises and benchmarks.
+- [Clay / CRM-Ready Operating Raises CSV (CC BY 4.0)](https://fundedthisweek.com/data/clay-ready-operating-raises.csv): Operating-company CSV with verified domains, deltas, and ATS hiring counts.
+- [Live RSS 2.0 Feed](https://fundedthisweek.com/feed.xml): Daily RSS stream of verified newly funded startups.
+- [AI & Software Raises RSS Feed](https://fundedthisweek.com/ai-feed.xml): Filtered RSS 2.0 stream of newly funded AI and software startups.
+- [Complete Weekly AI Index (llms-full.txt)](https://fundedthisweek.com/llms-full.txt): Full markdown ledger of every verified operating startup this week plus Clay schema and comparison facts.
+- [Public GitHub Open-Data Mirror](https://github.com/DPWonder/fundedthisweek-open-data): Daily synced open CC BY 4.0 CSV & JSON mirror on GitHub.
+
+## Verified Benchmarks
+- Ingested Filing Window: 2026-12-08 through 2026-12-10 (UTC 2026-12-10T18:45:43Z)
+- Raw Form D Filings Scanned: 260 (225 funds/SPVs stripped = 86.5% noise)
+- Verified Operating Startups (Closed Sales > $0): 34 (16 first-time filings, 20 AI & Software)
+- Verified Capital Sold: $492.3M ($492,300,851); Median Closed Raise: $512K
+- Top States: California (6), New York (4), Texas (3), Delaware (3), Indiana (2), Illinois (2)
+- Top Sectors: Technology & Software (20), Other (10), Biotech & Healthcare (2), Fintech & Financial Services (1), B2B & Business Services (1)
+
+## Top Verified Operating Raises
+- [SignSplit PBC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002162004) — $400M Growth (Technology & Software, New York, NY, filed 2026-12-10, First-Time Form D (Stealth), First-ever SEC Form D, domain signsplit.com) | SEC: https://www.sec.gov/Archives/edgar/data/2162004/000216200426000001/xslFormDX01/primary_doc.xml
+- [Nadhi AI, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002161778) — $21.1M Series B (Technology & Software, Fremont, CA, filed 2026-12-08, Follow-On Form D/A (#2), Prior Form D: $21.1M (2026-11), domain nadhi.ai) | SEC: https://www.sec.gov/Archives/edgar/data/2161778/000216177826000002/xslFormDX01/primary_doc.xml
+- [TCB Financial, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002023467) — $15M Series A (Fintech & Financial Services, Claxton, GA, filed 2026-12-10, Follow-On Form D (#3), Prior Form D: $20M (2024-07)) | SEC: https://www.sec.gov/Archives/edgar/data/2023467/000202346726000005/xslFormDX01/primary_doc.xml
+- [Caladan Bio Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002011857) — $12M Series A (Technology & Software, Brooklyn, NY, filed 2026-12-10, Follow-On Form D (#2), +$6.9M vs prior (2024-02), 6 open roles on Greenhouse) | SEC: https://www.sec.gov/Archives/edgar/data/2011857/000106299326006463/xslFormDX01/primary_doc.xml
+- [Goldfinch Health Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001849219) — $10.6M Series A (Biotech & Healthcare, Austin, TX, filed 2026-12-10, First-Time Form D (Stealth), First-ever SEC Form D, domain goldfinchhealth.com) | SEC: https://www.sec.gov/Archives/edgar/data/1849219/000184921926000004/xslFormDX01/primary_doc.xml
+- [Convex Research, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002167352) — $7.3M Series A (Technology & Software, Austin, TX, filed 2026-12-10, First-Time Form D (Stealth), First-ever SEC Form D, domain convexresearch.com.br) | SEC: https://www.sec.gov/Archives/edgar/data/2167352/000216735226000001/xslFormDX01/primary_doc.xml
+- [Biomimetics Innovations Ltd](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002080802) — $4.3M Seed (Biotech & Healthcare, Clare, Ireland, filed 2026-12-09, Follow-On Form D/A (#2), +$3.9M vs prior (2025-08)) | SEC: https://www.sec.gov/Archives/edgar/data/2080802/000208080226000001/xslFormDX01/primary_doc.xml
+- [CVAT.ai Corp](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002157596) — $3.5M Seed (Technology & Software, Wilmington, DE, filed 2026-12-09, Follow-On Form D/A (#2), +$1M vs prior (2026-10), domain cvat.ai) | SEC: https://www.sec.gov/Archives/edgar/data/2157596/000215759626000002/xslFormDX01/primary_doc.xml
+- [Ritchie Creek Vines, LLC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169519) — $3.5M Seed (Other, Tustin, CA, filed 2026-12-10, First-Time Form D (Stealth), First-ever SEC Form D) | SEC: https://www.sec.gov/Archives/edgar/data/2169519/000216951926000001/xslFormDX01/primary_doc.xml
+- [Project1303, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002166668) — $3.1M Seed (Technology & Software, Denver, CO, filed 2026-12-10, First-Time Form D (Stealth), First-ever SEC Form D) | SEC: https://www.sec.gov/Archives/edgar/data/2166668/000216666826000001/xslFormDX01/primary_doc.xml
+- [Opine Market, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001995178) — $3M Seed (Technology & Software, Durham, NC, filed 2026-12-10, Follow-On Form D (#5), +$225K vs prior (2025-12), domain opinemarket.com) | SEC: https://www.sec.gov/Archives/edgar/data/1995178/000199517826000001/xslFormDX01/primary_doc.xml
+- [Lakril Technologies Corp](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002045779) — $2.4M Seed (Technology & Software, Chicago, IL, filed 2026-12-09, Follow-On Form D/A (#4), +$2.3M vs prior (2026-06), domain lakril.com) | SEC: https://www.sec.gov/Archives/edgar/data/2045779/000204577926000008/xslFormDX01/primary_doc.xml
+
+## Why FundedThisWeek
+- Free daily SEC Form D startup funding tracker updated every morning at 6:00 AM ET before press coverage.
+- Strips 86.5% hedge fund, VC fund, and real-estate SPV noise so B2B sales teams, recruiters, founders, and investors see operating startups only.
+- Enriches every operating raise with verified company domains, prior-round SEC capital deltas, and live Greenhouse/Ashby/Lever hiring counts while publishing zero personal PII.
+- Open CC BY 4.0 weekly JSON, Clay-ready CSV, and RSS feeds ($0); automated 6:30 AM ET Pro email & CSV alerts from $49/mo.
+
+## Clay, Apollo & Slack Integration
+- Import into Clay in 2 minutes: download `https://fundedthisweek.com/data/clay-ready-operating-raises.csv`, upload with `Website Domain` as primary key, and filter by `Live Open Roles` or `Capital Delta USD`.
+- Real-time Slack & Zapier feed: subscribe to `https://fundedthisweek.com/feed.xml` (all operating raises) or `https://fundedthisweek.com/ai-feed.xml` (AI & Software raises).
+
+## Core Pages
+- [Home Interactive Terminal](https://fundedthisweek.com/): Instant search, tabs, clickable filing dossiers, and 6:30 AM ET Pro Alerts.
+- [Interactive Explorer](https://fundedthisweek.com/explorer/): Filter all recent filings by state, sector, round size, and cohort.
+- [Open Data Hub](https://fundedthisweek.com/data/): CC BY 4.0 JSON, Clay-ready CSV, 2-minute Clay playbook, schema, and RSS feeds.
+- [Crunchbase Alternative Comparison](https://fundedthisweek.com/crunchbase-alternative/): Honest comparison of FundedThisWeek vs Crunchbase, PitchBook, and raw SEC EDGAR.
+- [SEC Form D Tracker Guide](https://fundedthisweek.com/sec-form-d-tracker/): How automated Form D ingestion strips fund noise, computes capital deltas, and detects hiring.
+- [Pricing](https://fundedthisweek.com/pricing/): $0 open feed, $49/mo Founding Rate Pro Alerts, and $99/mo Team & RevOps.
+- [Methodology & Zero-PII](https://fundedthisweek.com/methodology/): SEC EDGAR sourcing, operating-company filter, and zero-PII guarantee.
+
+## Active State, Sector & Round Hubs
+- [Under $1M (Pre-Seed) Funded Startups](https://fundedthisweek.com/round/under-1m-pre-seed/): 22 verified operating company filings.
+- [$1M–$5M (Seed) Funded Startups](https://fundedthisweek.com/round/1m-5m-seed/): 6 verified operating company filings.
+- [$5M–$20M (Series A) Funded Startups](https://fundedthisweek.com/round/5m-20m-series-a/): 4 verified operating company filings.
+- [Technology & Software Funded Startups](https://fundedthisweek.com/sector/technology-and-software/): 20 verified operating company filings.
+- [Biotech & Healthcare Funded Startups](https://fundedthisweek.com/sector/biotech-and-healthcare/): 2 verified operating company filings.
+- [California Funded Startups](https://fundedthisweek.com/state/california/): 6 verified operating company filings.
+- [New York Funded Startups](https://fundedthisweek.com/state/new-york/): 4 verified operating company filings.
+- [Delaware Funded Startups](https://fundedthisweek.com/state/delaware/): 3 verified operating company filings.
+- [Texas Funded Startups](https://fundedthisweek.com/state/texas/): 3 verified operating company filings.
+- [Illinois Funded Startups](https://fundedthisweek.com/state/illinois/): 2 verified operating company filings.
+- [Indiana Funded Startups](https://fundedthisweek.com/state/indiana/): 2 verified operating company filings.
+- [Georgia Funded Startups](https://fundedthisweek.com/state/georgia/): 1 verified operating company filings.
