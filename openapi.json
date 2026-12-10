@@ -1,0 +1,62 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "FundedThisWeek \u2014 Daily SEC Form D Startup Funding API",
+    "version": "1.0.0",
+    "description": "Free, daily-updated U.S. SEC EDGAR Form D & Form D/A operating startup funding data (pooled funds & real-estate SPVs stripped, verified capital sold, SEC filing deltas, verified company domains, live ATS open roles, zero personal PII). Licensed CC BY 4.0.",
+    "contact": {
+      "name": "FundedThisWeek",
+      "url": "https://fundedthisweek.com",
+      "email": "research@fundedthisweek.com"
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://fundedthisweek.com",
+      "description": "FundedThisWeek Production CDN"
+    }
+  ],
+  "paths": {
+    "/data/newly-funded-this-week.json": {
+      "get": {
+        "operationId": "getWeeklyFundedStartups",
+        "summary": "Get this week's verified newly funded operating startups & benchmarks",
+        "description": "Returns the current 7-day rolling cohort of verified U.S. SEC EDGAR Form D operating startups (closed sales > $0, fund/SPV noise stripped), aggregate benchmarks (total capital sold, median raise, top states, top sectors), and enriched company records with capital deltas, verified domains, and ATS hiring counts.",
+        "responses": {
+          "200": {
+            "description": "Verified weekly startup funding digest (JSON)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/health.json": {
+      "get": {
+        "operationId": "getFeedStatus",
+        "summary": "Get live sync timestamp, cohort counts, and enrichment coverage",
+        "responses": {
+          "200": {
+            "description": "Live pipeline build status and counts",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

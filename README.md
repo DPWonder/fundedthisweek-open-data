@@ -64,7 +64,22 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 - **Clay / Apollo / HubSpot CSV (24 columns):** [`data/clay-ready-operating-raises.csv`](data/clay-ready-operating-raises.csv) | Live: `https://fundedthisweek.com/data/clay-ready-operating-raises.csv`
 - **Weekly JSON Benchmark + Raises:** [`data/newly-funded-this-week.json`](data/newly-funded-this-week.json) | Live: `https://fundedthisweek.com/data/newly-funded-this-week.json`
 - **RSS 2.0 Live Feeds:** [`https://fundedthisweek.com/feed.xml`](https://fundedthisweek.com/feed.xml) (All Raises) · [`https://fundedthisweek.com/ai-feed.xml`](https://fundedthisweek.com/ai-feed.xml) (AI & Software)
+- **OpenAPI 3.1 Spec (Custom GPTs & Agents):** [`https://fundedthisweek.com/openapi.json`](https://fundedthisweek.com/openapi.json)
+- **Zero-Dependency MCP Server (Claude / Cursor / Windsurf):** [`mcp/fundedthisweek_mcp.py`](mcp/fundedthisweek_mcp.py)
 - **AI Agent Context:** [`llms.txt`](llms.txt) · [`llms-full.txt`](llms-full.txt)
+
+### Quickstart: Plug Into Claude Desktop / Cursor (MCP Server)
+
+```json
+{
+  "mcpServers": {
+    "fundedthisweek": {
+      "command": "python3",
+      "args": ["/path/to/fundedthisweek-open-data/mcp/fundedthisweek_mcp.py"]
+    }
+  }
+}
+```
 
 ### Quickstart: Load in Python (`pandas`)
 

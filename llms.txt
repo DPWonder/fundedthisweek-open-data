@@ -11,7 +11,8 @@
 - [Live RSS 2.0 Feed](https://fundedthisweek.com/feed.xml): Daily RSS stream of verified newly funded startups.
 - [AI & Software Raises RSS Feed](https://fundedthisweek.com/ai-feed.xml): Filtered RSS 2.0 stream of newly funded AI and software startups.
 - [Complete Weekly AI Index (llms-full.txt)](https://fundedthisweek.com/llms-full.txt): Full markdown ledger of every verified operating startup this week plus Clay schema and comparison facts.
-- [Public GitHub Open-Data Mirror](https://github.com/DPWonder/fundedthisweek-open-data): Daily synced open CC BY 4.0 CSV & JSON mirror on GitHub.
+- [OpenAPI 3.1 Spec for Custom GPTs & AI Agents](https://fundedthisweek.com/openapi.json): Read-only JSON/CSV API schema for OpenAI GPT Actions, LangChain, and MCP tools.
+- [Public GitHub Open-Data Mirror & MCP Server](https://github.com/DPWonder/fundedthisweek-open-data): Daily synced open CC BY 4.0 CSV & JSON mirror plus MCP server on GitHub.
 
 ## Verified Benchmarks
 - Ingested Filing Window: 2026-12-08 through 2026-12-10 (UTC 2026-12-10T18:45:43Z)
