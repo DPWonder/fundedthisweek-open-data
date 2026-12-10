@@ -1,15 +1,15 @@
 # FundedThisWeek — Complete Weekly AI Context (llms-full.txt)
 
 > Canonical site: https://fundedthisweek.com | Public GitHub Open-Data Mirror: https://github.com/DPWonder/fundedthisweek-open-data | License: CC BY 4.0
-> Filing Window: 2026-12-09 through 2026-12-10 (generated 2026-12-10T23:35:43Z)
+> Filing Window: 2026-12-09 through 2026-12-10 (generated 2026-12-10T23:58:06Z)
 
 ## Executive Summary
 - Raw U.S. SEC EDGAR Form D & D/A filings scanned: 260
 - Pooled investment funds / VC funds / real estate SPVs stripped: 227 (87.3% noise)
 - Verified operating startups with closed capital sold (> $0): 31
-- Total verified capital sold: $445.3M ($445,323,645)
+- Total verified capital sold: $445.4M ($445,359,745)
 - Median verified closed raise: $512K
-- First-time Form D (stealth) filings: 19 | AI & Software raises: 17
+- First-time Form D (stealth) filings: 18 | AI & Software raises: 17
 - Zero personal PII guarantee: executive names, residential addresses, signatory blocks, and personal phones are discarded in memory.
 
 ## Complete Verified Operating Startup Ledger (Sorted by Closed Capital Sold)
@@ -25,14 +25,14 @@
 | Project1303, Inc. | $3.1M | Seed | Technology & Software | Denver, CO | 2026-12-10 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002166668 | https://www.sec.gov/Archives/edgar/data/2166668/000216666826000001/xslFormDX01/primary_doc.xml |
 | Luminary Therapeutics, Inc. | $3M | Seed | Biotech & Healthcare | Minneapolis, MN | 2026-12-10 | +$1.6M vs prior (2025-11) | luminary.com | 5 roles (Ashby) | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001793860 | https://www.sec.gov/Archives/edgar/data/1793860/000143774926039376/xslFormDX01/primary_doc.xml |
 | Pansynapse Labs, Inc. | $2.5M | Seed | Technology & Software | Missoula, MT | 2026-12-10 | First-ever SEC Form D | pansynapse.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002150869 | https://www.sec.gov/Archives/edgar/data/2150869/000215086926000001/xslFormDX01/primary_doc.xml |
-| Convex Research, Inc. | $2M | Seed | Technology & Software | Austin, TX | 2026-12-10 | Prior Form D: $7.3M (2026-12) | convexresearch.com.br | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002167352 | https://www.sec.gov/Archives/edgar/data/2167352/000216735226000002/xslFormDX01/primary_doc.xml |
-| Surgical Caregivers of Fort Worth, LLC | $1.2M | Seed | Biotech & Healthcare | Birmingham, AL | 2026-12-10 | +$664K vs prior (2026-10) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001463790 | https://www.sec.gov/Archives/edgar/data/1463790/000146379026000002/xslFormDX01/primary_doc.xml |
+| Convex Research, Inc. | $2M | Seed | Technology & Software | Austin, TX | 2026-12-10 | Prior Form D: $7.3M sold (2026-12) | convexresearch.com.br | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002167352 | https://www.sec.gov/Archives/edgar/data/2167352/000216735226000002/xslFormDX01/primary_doc.xml |
+| Surgical Caregivers of Fort Worth, LLC | $1.2M | Seed | Biotech & Healthcare | Birmingham, AL | 2026-12-10 | Prior Form D on 2026-10-09 | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001463790 | https://www.sec.gov/Archives/edgar/data/1463790/000146379026000002/xslFormDX01/primary_doc.xml |
 | SunFly Brands, Inc. | $911K | Pre-Seed | Other | Seattle, WA | 2026-12-10 | +$41K vs prior (2026-11) | sunflybrands.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001763164 | https://www.sec.gov/Archives/edgar/data/1763164/000176316426000005/xslFormDX01/primary_doc.xml |
-| Undeniable Health AI Inc. | $750K | Pre-Seed | Technology & Software | White Plains, NY | 2026-12-10 | +$150K vs prior (2026-06) | undeniablehealth.ai | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002130106 | https://www.sec.gov/Archives/edgar/data/2130106/000213010626000003/xslFormDX01/primary_doc.xml |
+| Undeniable Health AI Inc. | $750K | Pre-Seed | Technology & Software | White Plains, NY | 2026-12-10 | Prior Form D: $600K sold (2026-06) | undeniablehealth.ai | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002130106 | https://www.sec.gov/Archives/edgar/data/2130106/000213010626000003/xslFormDX01/primary_doc.xml |
 | Atropos composites, Inc | $578K | Pre-Seed | Industrial & Manufacturing | Hazelwood, MO | 2026-12-10 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169542 | https://www.sec.gov/Archives/edgar/data/2169542/000216954226000002/xslFormDX01/primary_doc.xml |
 | Mehu Inc. | $540K | Pre-Seed | Technology & Software | San Francisco, CA | 2026-12-10 | First-ever SEC Form D | mehu.ai | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002168730 | https://www.sec.gov/Archives/edgar/data/2168730/000216873026000001/xslFormDX01/primary_doc.xml |
 | I BUILD X, INC. | $512K | Pre-Seed | Technology & Software | Irvine, CA | 2026-12-10 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169641 | https://www.sec.gov/Archives/edgar/data/2169641/000216964126000001/xslFormDX01/primary_doc.xml |
-| Black Pearl Group Ltd | $483K | Pre-Seed | Technology & Software | Wellington, New Zealand | 2026-12-10 | Prior Form D: $483K (2026-12) | blackpearl.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002168192 | https://www.sec.gov/Archives/edgar/data/2168192/000216819226000002/xslFormDX01/primary_doc.xml |
+| Black Pearl Group Ltd | $483K | Pre-Seed | Technology & Software | Wellington, New Zealand | 2026-12-10 | Prior Form D: $483K sold (2026-12) | blackpearl.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002168192 | https://www.sec.gov/Archives/edgar/data/2168192/000216819226000002/xslFormDX01/primary_doc.xml |
 | dodo Island AI, Inc. | $320K | Pre-Seed | Technology & Software | Newark, DE | 2026-12-10 | +$220K vs prior (2026-10) | dodoisland.ai | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002158213 | https://www.sec.gov/Archives/edgar/data/2158213/000215821326000002/xslFormDX01/primary_doc.xml |
 | Chamberlain Group, LLC/MA | $315K | Pre-Seed | Biotech & Healthcare | Great Barrington, MA | 2026-12-10 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169759 | https://www.sec.gov/Archives/edgar/data/2169759/000216975926000001/xslFormDX01/primary_doc.xml |
 | Praeverus Corp | $300K | Pre-Seed | B2B & Business Services | Lewisville, TX | 2026-12-10 | First-ever SEC Form D | praeverus.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169732 | https://www.sec.gov/Archives/edgar/data/2169732/000216973226000001/xslFormDX01/primary_doc.xml |
@@ -41,9 +41,9 @@
 | Polt AI, Inc. | $215K | Pre-Seed | Technology & Software | Largo, FL | 2026-12-10 | +$20K vs prior (2026-11) | polt.ai | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002150777 | https://www.sec.gov/Archives/edgar/data/2150777/000215077726000004/xslFormDX01/primary_doc.xml |
 | FLXION MEDICAL, INC. | $168K | Pre-Seed | Biotech & Healthcare | Magnolia, TX | 2026-12-10 | +$147K vs prior (2025-09) | flxionmedical.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002084341 | https://www.sec.gov/Archives/edgar/data/2084341/000208434126000001/xslFormDX01/primary_doc.xml |
 | GNP Corp. /DE/ | $165K | Pre-Seed | Other | San Francisco, CA | 2026-12-10 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002168494 | https://www.sec.gov/Archives/edgar/data/2168494/000216849426000001/xslFormDX01/primary_doc.xml |
-| Coaster Media Inc. | $120K | Pre-Seed | Other | Brooklyn, NY | 2026-12-10 | Prior Form D: $120K (2025-12) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002102952 | https://www.sec.gov/Archives/edgar/data/2102952/000210295226000001/xslFormDX01/primary_doc.xml |
+| Coaster Media Inc. | $120K | Pre-Seed | Other | Brooklyn, NY | 2026-12-10 | Prior Form D: $120K sold (2025-12) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002102952 | https://www.sec.gov/Archives/edgar/data/2102952/000210295226000001/xslFormDX01/primary_doc.xml |
 | Withdrawal Film LLC | $110K | Pre-Seed | Other | Van Nuys, CA | 2026-12-10 | First-ever SEC Form D | withdrawalfilm.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169573 | https://www.sec.gov/Archives/edgar/data/2169573/000216957326000001/xslFormDX01/primary_doc.xml |
-| Apateu, Inc. | $64K | Pre-Seed | Technology & Software | Los Angeles, CA | 2026-12-10 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169294 | https://www.sec.gov/Archives/edgar/data/2169294/000216929426000001/xslFormDX01/primary_doc.xml |
+| Modal Motors Inc. | $100K | Pre-Seed | Technology & Software | Farmington Hills, MI | 2026-12-10 | Prior Form D: $1M sold (2026-10) | modalmotors.com | 63 roles (Ashby) | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002095109 | https://www.sec.gov/Archives/edgar/data/2095109/000209510926000004/xslFormDX01/primary_doc.xml |
 | Tipora Technologies Inc | $45K | Pre-Seed | Technology & Software | Chicago, IL | 2026-12-10 | First-ever SEC Form D | tipora.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002165661 | https://www.sec.gov/Archives/edgar/data/2165661/000216566126000001/xslFormDX01/primary_doc.xml |
 | Allen Wrench, Inc. | $35K | Pre-Seed | Technology & Software | Oklahoma City, OK | 2026-12-10 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002167253 | https://www.sec.gov/Archives/edgar/data/2167253/000216725326000001/xslFormDX01/primary_doc.xml |
 | Friend Analytico, Inc. | $25K | Pre-Seed | Technology & Software | New York, NY | 2026-12-10 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002166837 | https://www.sec.gov/Archives/edgar/data/2166837/000216683726000001/xslFormDX01/primary_doc.xml |
@@ -66,7 +66,7 @@ Columns: Company Name, Website Domain, Website URL, SEC CIK, HQ City, HQ State (
 - $5M–$20M (Series A) (3 verified): https://fundedthisweek.com/round/5m-20m-series-a/
 - Technology & Software (18 verified): https://fundedthisweek.com/sector/technology-and-software/
 - Biotech & Healthcare (4 verified): https://fundedthisweek.com/sector/biotech-and-healthcare/
-- California (6 verified): https://fundedthisweek.com/state/california/
+- California (5 verified): https://fundedthisweek.com/state/california/
 - New York (4 verified): https://fundedthisweek.com/state/new-york/
 - Texas (4 verified): https://fundedthisweek.com/state/texas/
 - Delaware (2 verified): https://fundedthisweek.com/state/delaware/
