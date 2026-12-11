@@ -3,7 +3,7 @@
 > Verified daily operating-company raises parsed from official U.S. SEC EDGAR Form D & D/A notices. Strips pooled fund noise, computes SEC filing history deltas, verifies company domains & public hiring boards, and publishes zero personal PII. Open weekly datasets licensed CC BY 4.0.
 
 ## Pinned Live Weekly Feeds (Updated Daily 6:00 AM ET)
-- [Newly Funded Startups This Week](https://fundedthisweek.com/live/newly-funded-startups-this-week/): Primary live brief (2026-12-09 to 2026-12-10) — 31 operating companies with $445.4M verified capital sold (87.3% fund noise stripped).
+- [Newly Funded Startups This Week](https://fundedthisweek.com/live/newly-funded-startups-this-week/): Primary live brief (2026-12-09 to 2026-12-10) — 31 operating companies with $445.3M verified capital sold (87.3% fund noise stripped).
 - [Newly Funded AI & Software Startups](https://fundedthisweek.com/live/newly-funded-ai-startups/): Focused brief of 17 AI and software startups filing raises.
 - [Stealth & First-Time Filings This Week](https://fundedthisweek.com/live/stealth-raises-this-week/): First-time Form D filings and major follow-on capital expansions.
 - [Weekly JSON Dataset (CC BY 4.0)](https://fundedthisweek.com/data/newly-funded-this-week.json): Compact JSON of verified weekly operating raises and benchmarks.
@@ -17,11 +17,11 @@
 - [Glama Verified MCP Listing](https://glama.ai/mcp/servers/DPWonder/fundedthisweek-open-data): Verified MCP server directory listing.
 
 ## Verified Benchmarks
-- Ingested Filing Window: 2026-12-09 through 2026-12-10 (UTC 2026-12-10T23:58:06Z)
+- Ingested Filing Window: 2026-12-09 through 2026-12-10 (UTC 2026-12-11T11:00:08Z)
 - Raw Form D Filings Scanned: 260 (227 funds/SPVs stripped = 87.3% noise)
-- Verified Operating Startups (Closed Sales > $0): 31 (18 first-time filings, 17 AI & Software)
-- Verified Capital Sold: $445.4M ($445,359,745); Median Closed Raise: $512K
-- Top States: California (5), New York (4), Texas (3), Illinois (2), Delaware (2), Michigan (2)
+- Verified Operating Startups (Closed Sales > $0): 31 (19 first-time filings, 17 AI & Software)
+- Verified Capital Sold: $445.3M ($445,323,645); Median Closed Raise: $512K
+- Top States: California (6), New York (4), Texas (3), Illinois (2), Delaware (2), North Dakota (1)
 - Top Sectors: Technology & Software (17), Other (6), Biotech & Healthcare (4), Industrial & Manufacturing (2), Energy & Climate (1), B2B & Business Services (1)
 
 ## Top Verified Operating Raises
@@ -63,7 +63,7 @@
 - [$5M–$20M (Series A) Funded Startups](https://fundedthisweek.com/round/5m-20m-series-a/): 3 verified operating company filings.
 - [Technology & Software Funded Startups](https://fundedthisweek.com/sector/technology-and-software/): 18 verified operating company filings.
 - [Biotech & Healthcare Funded Startups](https://fundedthisweek.com/sector/biotech-and-healthcare/): 4 verified operating company filings.
-- [California Funded Startups](https://fundedthisweek.com/state/california/): 5 verified operating company filings.
+- [California Funded Startups](https://fundedthisweek.com/state/california/): 6 verified operating company filings.
 - [New York Funded Startups](https://fundedthisweek.com/state/new-york/): 4 verified operating company filings.
 - [Texas Funded Startups](https://fundedthisweek.com/state/texas/): 4 verified operating company filings.
 - [Delaware Funded Startups](https://fundedthisweek.com/state/delaware/): 2 verified operating company filings.

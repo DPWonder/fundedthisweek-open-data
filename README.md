@@ -18,9 +18,9 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 | Raw SEC Form D / D/A Filings Scanned | **260** |
 | Pooled Funds & SPVs Stripped | **227 (87.3% noise removed)** |
 | Verified Operating Startups (Closed Sales > $0) | **31** |
-| Verified Capital Sold | **$445.4M** (`$445,359,745`) |
+| Verified Capital Sold | **$445.3M** (`$445,323,645`) |
 | Median Verified Closed Raise | **$512K** |
-| First-Time Form D (Stealth) Filings | **18** |
+| First-Time Form D (Stealth) Filings | **19** |
 | AI & Software Operating Raises | **17** |
 
 ---
