@@ -6,6 +6,7 @@
 - [Newly Funded Startups This Week](https://fundedthisweek.com/live/newly-funded-startups-this-week/): Primary live brief (2026-12-09 to 2026-12-11) — 35 operating companies with $61.4M verified capital sold (85.4% fund noise stripped).
 - [Newly Funded AI & Software Startups](https://fundedthisweek.com/live/newly-funded-ai-startups/): Focused brief of 17 AI and software startups filing raises.
 - [Stealth & First-Time Filings This Week](https://fundedthisweek.com/live/stealth-raises-this-week/): First-time Form D filings and major follow-on capital expansions.
+- [Newly Funded Startups Actively Hiring](https://fundedthisweek.com/funded-startups-hiring/): Verified SEC Form D operating startups with live open roles on Ashby, Greenhouse, Lever, Workable, and SmartRecruiters plus $1M+ hiring windows.
 - [Weekly JSON Dataset (CC BY 4.0)](https://fundedthisweek.com/data/newly-funded-this-week.json): Compact JSON of verified weekly operating raises and benchmarks.
 - [Clay / CRM-Ready Operating Raises CSV (CC BY 4.0)](https://fundedthisweek.com/data/clay-ready-operating-raises.csv): Operating-company CSV with verified domains, deltas, and ATS hiring counts.
 - [Live RSS 2.0 Feed](https://fundedthisweek.com/feed.xml): Daily RSS stream of verified newly funded startups.
