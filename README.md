@@ -2,7 +2,9 @@
 
 > **Live Web Terminal:** [https://fundedthisweek.com](https://fundedthisweek.com)  
 > **Live Weekly Brief:** [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/)  
-> **Open Data & Clay Playbook:** [https://fundedthisweek.com/data/](https://fundedthisweek.com/data/)  
+> **SEC Form D Benchmark Report:** [https://fundedthisweek.com/research/sec-form-d-funding-benchmark/](https://fundedthisweek.com/research/sec-form-d-funding-benchmark/)  
+> **Clay GTM Playbook:** [https://fundedthisweek.com/clay-newly-funded-startups/](https://fundedthisweek.com/clay-newly-funded-startups/) · **Crunchbase Alternative:** [https://fundedthisweek.com/crunchbase-alternative/](https://fundedthisweek.com/crunchbase-alternative/) · **Form D Tracker Guide:** [https://fundedthisweek.com/sec-form-d-tracker/](https://fundedthisweek.com/sec-form-d-tracker/)  
+> **Hugging Face Dataset:** [huggingface.co/datasets/fundedthisweek/sec-form-d-operating-startups](https://huggingface.co/datasets/fundedthisweek/sec-form-d-operating-startups) · **Glama MCP:** [glama.ai/mcp/servers/DPWonder/fundedthisweek-open-data](https://glama.ai/mcp/servers/DPWonder/fundedthisweek-open-data)  
 > **License:** [CC BY 4.0](LICENSE) (attribution: *FundedThisWeek, fundedthisweek.com*)
 
 Daily, verified U.S. operating-company startup raises parsed directly from official **U.S. SEC EDGAR Form D & Form D/A** filings every morning at **6:00 AM ET**.

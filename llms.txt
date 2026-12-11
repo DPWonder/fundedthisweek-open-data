@@ -41,8 +41,13 @@
 ## Why FundedThisWeek
 - Free daily SEC Form D startup funding tracker updated every morning at 6:00 AM ET before press coverage.
 - Strips 85.4% hedge fund, VC fund, and real-estate SPV noise so B2B sales teams, recruiters, founders, and investors see operating startups only.
-- Enriches every operating raise with verified company domains, prior-round SEC capital deltas, and live Greenhouse/Ashby/Lever hiring counts while publishing zero personal PII.
+- Enriches every operating raise with verified company domains, prior-round SEC capital deltas, and live Greenhouse/Ashby/Lever/Workable/SmartRecruiters hiring counts while publishing zero personal PII.
 - Open CC BY 4.0 weekly JSON, Clay-ready CSV, and RSS feeds ($0); automated 6:30 AM ET Pro email & CSV alerts from $49/mo.
+
+## Key Quotable Statistics (Archive 2026-12-08 to 2026-12-11)
+- Across 435 U.S. SEC EDGAR Form D & D/A filings analyzed by FundedThisWeek, 84.8% (369) were pooled investment funds or real-estate SPVs, while 65 verified operating startups reported $545.6M in cumulative capital sold-to-date (median $483K).
+- 52.3% (34) of verified operating raises were first-time (stealth) Form D notices, and 53.8% (35) were AI & Software startups.
+- Leading U.S. startup hubs by Form D count: California (13), Texas (7), New York (6), Georgia (3). Full benchmark: https://fundedthisweek.com/research/sec-form-d-funding-benchmark/
 
 ## Clay, Apollo & Slack Integration
 - Import into Clay in 2 minutes: download `https://fundedthisweek.com/data/clay-ready-operating-raises.csv`, upload with `Website Domain` as primary key, and filter by `Live Open Roles` or `Capital Delta USD`.
@@ -52,6 +57,7 @@
 - [Home Interactive Terminal](https://fundedthisweek.com/): Instant search, tabs, clickable filing dossiers, and 6:30 AM ET Pro Alerts.
 - [Interactive Explorer](https://fundedthisweek.com/explorer/): Filter all recent filings by state, sector, round size, and cohort.
 - [Open Data Hub](https://fundedthisweek.com/data/): CC BY 4.0 JSON, Clay-ready CSV, 2-minute Clay playbook, schema, and RSS feeds.
+- [SEC Form D Funding Benchmark Report](https://fundedthisweek.com/research/sec-form-d-funding-benchmark/): Live primary-source research benchmark across our compounding SQLite Form D archive (fund noise %, median raises, stage/state/sector shares).
 - [Clay Newly Funded Startups Workflow](https://fundedthisweek.com/clay-newly-funded-startups/): Step-by-step Clay GTM waterfall using our free daily 24-column SEC Form D CSV.
 - [Crunchbase Alternative Comparison](https://fundedthisweek.com/crunchbase-alternative/): Honest comparison of FundedThisWeek vs Crunchbase, PitchBook, and raw SEC EDGAR.
 - [SEC Form D Tracker Guide](https://fundedthisweek.com/sec-form-d-tracker/): How automated Form D ingestion strips fund noise, computes capital deltas, and detects hiring.

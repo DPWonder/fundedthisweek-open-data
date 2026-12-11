@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.dpwonder/fundedthisweek-open-data",
+  "description": "Live daily U.S. SEC EDGAR Form D operating startup raises (85% fund/SPV noise stripped, verified capital sold-to-date, Form D/A deltas, domains, and 5-ATS hiring counts).",
+  "repository": {
+    "url": "https://github.com/DPWonder/fundedthisweek-open-data",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://fundedthisweek.com"
+}

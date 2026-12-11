@@ -62,6 +62,7 @@
 Columns: Company Name, Website Domain, Website URL, SEC CIK, HQ City, HQ State (US), HQ Country, HQ Region, Sector, SEC Industry Group, Amount Sold USD, Amount Formatted, Round Band, Form Type, Filing Stage, Capital Delta USD, Capital Delta Note, Live Open Roles, ATS Provider, Careers Board URL, Filing Facts, Filing Date, Date Of First Sale, SEC Filing URL.
 
 ## Active Hubs & Resources
+- SEC Form D Funding Benchmark Report: https://fundedthisweek.com/research/sec-form-d-funding-benchmark/
 - Clay Newly Funded Startups Workflow: https://fundedthisweek.com/clay-newly-funded-startups/
 - Crunchbase Alternative: https://fundedthisweek.com/crunchbase-alternative/
 - SEC Form D Tracker Guide: https://fundedthisweek.com/sec-form-d-tracker/
