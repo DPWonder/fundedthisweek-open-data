@@ -1,14 +1,14 @@
 {
   "status": "ok",
   "site": "fundedthisweek.com",
-  "lastBuildUtc": "2026-12-14T11:00:05Z",
-  "windowStart": "2026-12-10",
-  "windowEnd": "2026-12-11",
+  "lastBuildUtc": "2026-12-14T19:39:38Z",
+  "windowStart": "2026-12-11",
+  "windowEnd": "2026-12-14",
   "totalFilings": 260,
-  "closedOperatingStartups": 40,
-  "verifiedCapitalSoldUsd": 228181110,
-  "verifiedDomainsMatched": 29,
-  "verifiedLocalLogos": 26,
-  "liveHiringBoardsMatched": 3,
-  "activeHubsCount": 19
+  "closedOperatingStartups": 22,
+  "verifiedCapitalSoldUsd": 86659017,
+  "verifiedDomainsMatched": 13,
+  "verifiedLocalLogos": 10,
+  "liveHiringBoardsMatched": 0,
+  "activeHubsCount": 20
 }
