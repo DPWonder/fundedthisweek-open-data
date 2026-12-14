@@ -1,7 +1,7 @@
 # FundedThisWeek — Complete Weekly AI Context (llms-full.txt)
 
 > Canonical site: https://fundedthisweek.com | Public GitHub Open-Data Mirror: https://github.com/DPWonder/fundedthisweek-open-data | License: CC BY 4.0
-> Filing Window: 2026-12-10 through 2026-12-11 (generated 2026-12-13T11:00:10Z)
+> Filing Window: 2026-12-10 through 2026-12-11 (generated 2026-12-14T11:00:05Z)
 
 ## Executive Summary
 - Raw U.S. SEC EDGAR Form D & D/A filings scanned: 260
