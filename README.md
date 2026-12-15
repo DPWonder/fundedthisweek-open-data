@@ -22,7 +22,7 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 | Verified Operating Startups (Closed Sales > $0) | **122** |
 | Verified Capital Sold | **$1.20B** (`$1,201,700,018`) |
 | Median Verified Closed Raise | **$750K** |
-| First-Time Form D (Stealth) Filings | **66** |
+| First-Time Form D (Stealth) Filings | **65** |
 | AI & Software Operating Raises | **61** |
 
 ---
@@ -50,7 +50,7 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 | [NVRO Metals Ltd](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001882236) | **$9.6M** | Series A | Other | Vancouver, British Columbia, Canada | 2026-12-11 | Prior Form D: $1 sold (2021-09) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/1882236/000188223626000004/xslFormDX01/primary_doc.xml) |
 | [Archimedes Vascular, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169698) | **$9.4M** | Series A | Biotech & Healthcare | Irvine, CA | 2026-12-14 | First-ever SEC Form D | `archimedesvascular.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2169698/000216969826000001/xslFormDX01/primary_doc.xml) |
 | [Stemonds Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169814) | **$7.3M** | Series A | Technology & Software | Irvine, CA | 2026-12-11 | First-ever SEC Form D | `stemonds.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2169814/000216981426000001/xslFormDX01/primary_doc.xml) |
-| [Convex Research, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002167352) | **$7.3M** | Series A | Technology & Software | Austin, TX | 2026-12-10 | First-ever SEC Form D | `convex.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2167352/000216735226000001/xslFormDX01/primary_doc.xml) |
+| [Convex Research, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002167352) | **$7.3M** | Series A | Technology & Software | Austin, TX | 2026-12-10 | Prior Form D: $2M sold (2026-12) | `convex.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2167352/000216735226000001/xslFormDX01/primary_doc.xml) |
 | [Nameplate Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002168775) | **$7.3M** | Series A | Industrial & Manufacturing | Anaheim, CA | 2026-12-09 | First-ever SEC Form D | `nameplate.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2168775/000216877526000001/xslFormDX01/primary_doc.xml) |
 | [Calihan Processing Cooperative](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002097450) | **$6.6M** | Series A | Industrial & Manufacturing | Carthage, IL | 2026-12-10 | +$612K vs prior (2025-11) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2097450/000143774926039345/xslFormDX01/primary_doc.xml) |
 | [Onfleet, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001690616) | **$6.5M** | Series A | Technology & Software | San Francisco, CA | 2026-12-11 | Prior Form D: $667K sold (2020-11) | `onfleet.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1690616/000169061626000003/xslFormDX01/primary_doc.xml) |

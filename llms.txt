@@ -20,9 +20,9 @@
 - [Glama Verified MCP Listing](https://glama.ai/mcp/servers/DPWonder/fundedthisweek-open-data): Verified MCP server directory listing.
 
 ## Verified Benchmarks
-- Ingested Filing Window: 2026-12-08 through 2026-12-14 (UTC 2026-12-15T11:00:46Z)
+- Ingested Filing Window: 2026-12-08 through 2026-12-14 (UTC 2026-12-15T10:20:48Z)
 - Raw Form D Filings Scanned: 1058 (917 funds/SPVs stripped = 86.7% noise)
-- Verified Operating Startups (Closed Sales > $0): 122 (66 first-time filings, 61 AI & Software)
+- Verified Operating Startups (Closed Sales > $0): 122 (65 first-time filings, 61 AI & Software)
 - Verified Capital Sold: $1.20B ($1,201,700,018); Median Closed Raise: $750K
 - Top States: California (27), New York (14), Texas (7), Delaware (5), Colorado (4), Ohio (4)
 - Top Sectors: Technology & Software (61), Other (27), Biotech & Healthcare (12), Industrial & Manufacturing (6), Fintech & Financial Services (4), B2B & Business Services (4)
@@ -49,7 +49,7 @@
 
 ## Key Quotable Statistics (Archive 2026-12-07 to 2026-12-14)
 - Across 1091 U.S. SEC EDGAR Form D & D/A filings analyzed by FundedThisWeek, 86.6% (945) were pooled investment funds or real-estate SPVs, while 135 verified operating startups reported $1.29B in cumulative capital sold-to-date (median $601K).
-- 49.6% (67) of verified operating raises were first-time (stealth) Form D notices, and 50.4% (68) were AI & Software startups.
+- 48.9% (66) of verified operating raises were first-time (stealth) Form D notices, and 50.4% (68) were AI & Software startups.
 - Leading U.S. startup hubs by Form D count: California (33), New York (14), Texas (9), British Columbia, Canada (6). Full benchmark: https://fundedthisweek.com/research/sec-form-d-funding-benchmark/
 
 ## Clay, Apollo & Slack Integration
