@@ -68,6 +68,7 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 - **RSS 2.0 Live Feeds:** [`https://fundedthisweek.com/feed.xml`](https://fundedthisweek.com/feed.xml) (All Raises) · [`https://fundedthisweek.com/ai-feed.xml`](https://fundedthisweek.com/ai-feed.xml) (AI & Software)
 - **OpenAPI 3.1 Spec (Custom GPTs & Agents):** [`https://fundedthisweek.com/openapi.json`](https://fundedthisweek.com/openapi.json)
 - **Zero-Dependency MCP Server (Claude / Cursor / Windsurf):** [`mcp/fundedthisweek_mcp.py`](mcp/fundedthisweek_mcp.py)
+- **Python Clay / Outbound Quickstart (stdlib only):** [`examples/clay_sec_form_d_quickstart.py`](examples/clay_sec_form_d_quickstart.py)
 - **AI Agent Context:** [`llms.txt`](llms.txt) · [`llms-full.txt`](llms-full.txt)
 
 ### Quickstart: Plug Into Claude Desktop / Cursor (MCP Server)
