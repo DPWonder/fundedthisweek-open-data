@@ -3,8 +3,8 @@
 > Verified daily operating-company raises parsed from official U.S. SEC EDGAR Form D & D/A notices. Strips pooled fund noise, computes SEC filing history deltas, verifies company domains & public hiring boards, and publishes zero personal PII. Open weekly datasets licensed CC BY 4.0.
 
 ## Pinned Live Weekly Feeds (Updated Daily 6:00 AM ET)
-- [Newly Funded Startups This Week](https://fundedthisweek.com/live/newly-funded-startups-this-week/): Primary live brief (2026-12-08 to 2026-12-15) — 147 operating companies with $980.1M verified capital sold (86.1% fund noise stripped).
-- [Newly Funded AI & Software Startups](https://fundedthisweek.com/live/newly-funded-ai-startups/): Focused brief of 68 AI and software startups filing raises.
+- [Newly Funded Startups This Week](https://fundedthisweek.com/live/newly-funded-startups-this-week/): Primary live brief (2026-12-09 to 2026-12-15) — 159 operating companies with $1.05B verified capital sold (85.0% fund noise stripped).
+- [Newly Funded AI & Software Startups](https://fundedthisweek.com/live/newly-funded-ai-startups/): Focused brief of 72 AI and software startups filing raises.
 - [Stealth & First-Time Filings This Week](https://fundedthisweek.com/live/stealth-raises-this-week/): First-time Form D filings and major follow-on capital expansions.
 - [Newly Funded Startups Actively Hiring](https://fundedthisweek.com/funded-startups-hiring/): Verified SEC Form D operating startups with live open roles on Ashby, Greenhouse, Lever, Workable, and SmartRecruiters plus $1M+ hiring windows.
 - [Funded Startup Leads for B2B Sales](https://fundedthisweek.com/funded-startup-leads-for-sales/): Verified $1M+ newly funded U.S. operating startups with domains, capital deltas, and 1-click Clay CSV for outbound AEs and SDRs.
@@ -20,12 +20,12 @@
 - [Glama Verified MCP Listing](https://glama.ai/mcp/servers/DPWonder/fundedthisweek-open-data): Verified MCP server directory listing.
 
 ## Verified Benchmarks
-- Ingested Filing Window: 2026-12-08 through 2026-12-15 (UTC 2026-12-15T18:53:05Z)
-- Raw Form D Filings Scanned: 1226 (1056 funds/SPVs stripped = 86.1% noise)
-- Verified Operating Startups (Closed Sales > $0): 147 (79 first-time filings, 68 AI & Software)
-- Verified Capital Sold: $980.1M ($980,094,944); Median Closed Raise: $578K
-- Top States: California (28), New York (18), Texas (8), Delaware (7), Georgia (6), Colorado (5)
-- Top Sectors: Technology & Software (68), Other (33), Biotech & Healthcare (18), Fintech & Financial Services (7), Industrial & Manufacturing (7), B2B & Business Services (5)
+- Ingested Filing Window: 2026-12-09 through 2026-12-15 (UTC 2026-12-16T11:01:35Z)
+- Raw Form D Filings Scanned: 1203 (1023 funds/SPVs stripped = 85.0% noise)
+- Verified Operating Startups (Closed Sales > $0): 159 (89 first-time filings, 72 AI & Software)
+- Verified Capital Sold: $1.05B ($1,046,546,722); Median Closed Raise: $578K
+- Top States: California (27), New York (18), Texas (10), Delaware (9), Georgia (6), Florida (5)
+- Top Sectors: Technology & Software (70), Other (37), Biotech & Healthcare (23), Fintech & Financial Services (7), B2B & Business Services (6), Industrial & Manufacturing (6)
 
 ## Top Verified Operating Raises
 - [SignSplit PBC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002162004) — $400M Growth (Technology & Software, New York, NY, filed 2026-12-10, First-Time Form D (Stealth), First-ever SEC Form D, domain signsplit.com) | SEC: https://www.sec.gov/Archives/edgar/data/2162004/000216200426000001/xslFormDX01/primary_doc.xml
@@ -34,23 +34,23 @@
 - [Outmarket AI, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002166940) — $40.7M Series B (Technology & Software, San Francisco, CA, filed 2026-12-11, First-Time Form D (Stealth), First-ever SEC Form D, domain outmarket.ai, 19 open roles on Ashby) | SEC: https://www.sec.gov/Archives/edgar/data/2166940/000216694026000001/xslFormDX01/primary_doc.xml
 - [Federated Biologics Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002130284) — $26.8M Series B (Biotech & Healthcare, Alexandria, Australia, filed 2026-12-15, Follow-On Form D (#3), Prior Form D: $2.5M sold (2026-05), domain federatedbiologics.com) | SEC: https://www.sec.gov/Archives/edgar/data/2130284/000213028426000003/xslFormDX01/primary_doc.xml
 - [Bicycle Health Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001812797) — $24M Series B (Technology & Software, Boston, MA, filed 2026-12-11, Follow-On Form D (#4), Prior Form D: $36M sold (2022-05), domain bicyclehealth.com, 8 open roles on Greenhouse) | SEC: https://www.sec.gov/Archives/edgar/data/1812797/000181279726000003/xslFormDX01/primary_doc.xml
-- [Nadhi AI, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002161778) — $21.1M Series B (Technology & Software, Fremont, CA, filed 2026-12-08, Follow-On Form D/A (#2), Prior Form D: $21.1M sold (2026-11), domain nadhi.ai) | SEC: https://www.sec.gov/Archives/edgar/data/2161778/000216177826000002/xslFormDX01/primary_doc.xml
+- [Beacon Photonics Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002164417) — $22.4M Series B (Technology & Software, Arlington, VA, filed 2026-12-15, First-Time Form D (Stealth), First-ever SEC Form D, domain beaconphotonics.com) | SEC: https://www.sec.gov/Archives/edgar/data/2164417/000216441726000001/xslFormDX01/primary_doc.xml
+- [Archer Lewis Group, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002159337) — $22.1M Series B (Other, Chicago, IL, filed 2026-12-15, Follow-On Form D/A (#2), +$9.7M vs prior (2026-10)) | SEC: https://www.sec.gov/Archives/edgar/data/2159337/000215933726000002/xslFormDX01/primary_doc.xml
 - [Superhuman Platform Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002033975) — $20M Series B (Technology & Software, San Francisco, CA, filed 2026-12-11, Follow-On Form D (#14), Prior Form D: $19.7M sold (2026-12), domain joinsuperhuman.io) | SEC: https://www.sec.gov/Archives/edgar/data/2033975/000203397526000007/xslFormDX01/primary_doc.xml
 - [Dream Lab AI, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002167449) — $19.6M Series A (Technology & Software, Alexandria, VA, filed 2026-12-09, First-Time Form D (Stealth), First-ever SEC Form D) | SEC: https://www.sec.gov/Archives/edgar/data/2167449/000216744926000001/xslFormDX01/primary_doc.xml
 - [Vp plc](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001797680) — $19.5M Series A (Other, Harrogate, United Kingdom, filed 2026-12-15, Follow-On Form D (#3), Prior Form D: $38.8M sold (2021-04), domain vpplc.com) | SEC: https://www.sec.gov/Archives/edgar/data/1797680/000179768026000002/xslFormDX01/primary_doc.xml
 - [Pneuma Respiratory, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001701794) — $18.9M Series A (Biotech & Healthcare, Boone, NC, filed 2026-12-11, Follow-On Form D/A (#22), +$15.3M vs prior (2026-07), domain pneumarespiratory.com) | SEC: https://www.sec.gov/Archives/edgar/data/1701794/000093583626000669/xslFormDX01/primary_doc.xml
-- [Vound AI Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002167592) — $15.2M Series A (Technology & Software, Stanford, CA, filed 2026-12-09, First-Time Form D (Stealth), First-ever SEC Form D, domain vound.ai, 1 open roles on Ashby) | SEC: https://www.sec.gov/Archives/edgar/data/2167592/000216759226000001/xslFormDX01/primary_doc.xml
 
 ## Why FundedThisWeek
 - Free daily SEC Form D startup funding tracker updated every morning at 6:00 AM ET before press coverage.
-- Strips 86.1% hedge fund, VC fund, and real-estate SPV noise so B2B sales teams, recruiters, founders, and investors see operating startups only.
+- Strips 85.0% hedge fund, VC fund, and real-estate SPV noise so B2B sales teams, recruiters, founders, and investors see operating startups only.
 - Enriches every operating raise with verified company domains, prior-round SEC capital deltas, and live Greenhouse/Ashby/Lever/Workable/SmartRecruiters hiring counts while publishing zero personal PII.
 - Open CC BY 4.0 weekly JSON, Clay-ready CSV, and RSS feeds ($0); automated 6:30 AM ET Pro email & CSV alerts from $49/mo.
 
 ## Key Quotable Statistics (Archive 2026-12-07 to 2026-12-15)
-- Across 1259 U.S. SEC EDGAR Form D & D/A filings analyzed by FundedThisWeek, 86.1% (1084) were pooled investment funds or real-estate SPVs, while 160 verified operating startups reported $1.07B in cumulative capital sold-to-date (median $563K).
-- 50.0% (80) of verified operating raises were first-time (stealth) Form D notices, and 46.9% (75) were AI & Software startups.
-- Leading U.S. startup hubs by Form D count: California (34), New York (18), Texas (10), Delaware (7). Full benchmark: https://fundedthisweek.com/research/sec-form-d-funding-benchmark/
+- Across 1348 U.S. SEC EDGAR Form D & D/A filings analyzed by FundedThisWeek, 85.8% (1156) were pooled investment funds or real-estate SPVs, while 176 verified operating startups reported $1.16B in cumulative capital sold-to-date (median $582K).
+- 51.1% (90) of verified operating raises were first-time (stealth) Form D notices, and 46.6% (82) were AI & Software startups.
+- Leading U.S. startup hubs by Form D count: California (35), New York (18), Texas (12), Delaware (9). Full benchmark: https://fundedthisweek.com/research/sec-form-d-funding-benchmark/
 
 ## Clay, Apollo & Slack Integration
 - Import into Clay in 2 minutes: download `https://fundedthisweek.com/data/clay-ready-operating-raises.csv`, upload with `Website Domain` as primary key, and filter by `Live Open Roles` or `Capital Delta USD`.
@@ -70,30 +70,34 @@
 - [Methodology & Zero-PII](https://fundedthisweek.com/methodology/): SEC EDGAR sourcing, operating-company filter, and zero-PII guarantee.
 
 ## Active State, Sector & Round Hubs
-- [Under $1M (Pre-Seed) Funded Startups](https://fundedthisweek.com/round/under-1m-pre-seed/): 87 verified operating company filings.
-- [$1M–$5M (Seed) Funded Startups](https://fundedthisweek.com/round/1m-5m-seed/): 38 verified operating company filings.
-- [$5M–$20M (Series A) Funded Startups](https://fundedthisweek.com/round/5m-20m-series-a/): 22 verified operating company filings.
-- [$20M–$50M (Series B) Funded Startups](https://fundedthisweek.com/round/20m-50m-series-b/): 5 verified operating company filings.
+- [Under $1M (Pre-Seed) Funded Startups](https://fundedthisweek.com/round/under-1m-pre-seed/): 92 verified operating company filings.
+- [$1M–$5M (Seed) Funded Startups](https://fundedthisweek.com/round/1m-5m-seed/): 40 verified operating company filings.
+- [$5M–$20M (Series A) Funded Startups](https://fundedthisweek.com/round/5m-20m-series-a/): 25 verified operating company filings.
+- [$20M–$50M (Series B) Funded Startups](https://fundedthisweek.com/round/20m-50m-series-b/): 6 verified operating company filings.
 - [$50M+ (Growth) Funded Startups](https://fundedthisweek.com/round/50m-plus-growth/): 3 verified operating company filings.
-- [Technology & Software Funded Startups](https://fundedthisweek.com/sector/technology-and-software/): 71 verified operating company filings.
-- [Biotech & Healthcare Funded Startups](https://fundedthisweek.com/sector/biotech-and-healthcare/): 18 verified operating company filings.
-- [Energy & Climate Funded Startups](https://fundedthisweek.com/sector/energy-and-climate/): 8 verified operating company filings.
-- [Industrial & Manufacturing Funded Startups](https://fundedthisweek.com/sector/industrial-and-manufacturing/): 8 verified operating company filings.
+- [Technology & Software Funded Startups](https://fundedthisweek.com/sector/technology-and-software/): 73 verified operating company filings.
+- [Biotech & Healthcare Funded Startups](https://fundedthisweek.com/sector/biotech-and-healthcare/): 23 verified operating company filings.
+- [Energy & Climate Funded Startups](https://fundedthisweek.com/sector/energy-and-climate/): 9 verified operating company filings.
 - [Fintech & Financial Services Funded Startups](https://fundedthisweek.com/sector/fintech-and-financial-services/): 7 verified operating company filings.
-- [B2B & Business Services Funded Startups](https://fundedthisweek.com/sector/b2b-and-business-services/): 5 verified operating company filings.
+- [B2B & Business Services Funded Startups](https://fundedthisweek.com/sector/b2b-and-business-services/): 6 verified operating company filings.
+- [Industrial & Manufacturing Funded Startups](https://fundedthisweek.com/sector/industrial-and-manufacturing/): 6 verified operating company filings.
 - [Consumer & Retail Funded Startups](https://fundedthisweek.com/sector/consumer-and-retail/): 3 verified operating company filings.
 - [Real Estate Funded Startups](https://fundedthisweek.com/sector/real-estate/): 1 verified operating company filings.
-- [California Funded Startups](https://fundedthisweek.com/state/california/): 32 verified operating company filings.
+- [California Funded Startups](https://fundedthisweek.com/state/california/): 31 verified operating company filings.
 - [New York Funded Startups](https://fundedthisweek.com/state/new-york/): 18 verified operating company filings.
-- [Texas Funded Startups](https://fundedthisweek.com/state/texas/): 9 verified operating company filings.
-- [Delaware Funded Startups](https://fundedthisweek.com/state/delaware/): 7 verified operating company filings.
-- [Colorado Funded Startups](https://fundedthisweek.com/state/colorado/): 6 verified operating company filings.
+- [Texas Funded Startups](https://fundedthisweek.com/state/texas/): 11 verified operating company filings.
+- [Delaware Funded Startups](https://fundedthisweek.com/state/delaware/): 9 verified operating company filings.
 - [Georgia Funded Startups](https://fundedthisweek.com/state/georgia/): 6 verified operating company filings.
+- [Florida Funded Startups](https://fundedthisweek.com/state/florida/): 5 verified operating company filings.
 - [Washington Funded Startups](https://fundedthisweek.com/state/washington/): 5 verified operating company filings.
+- [Colorado Funded Startups](https://fundedthisweek.com/state/colorado/): 4 verified operating company filings.
+- [Illinois Funded Startups](https://fundedthisweek.com/state/illinois/): 4 verified operating company filings.
 - [Massachusetts Funded Startups](https://fundedthisweek.com/state/massachusetts/): 4 verified operating company filings.
+- [Michigan Funded Startups](https://fundedthisweek.com/state/michigan/): 4 verified operating company filings.
+- [Minnesota Funded Startups](https://fundedthisweek.com/state/minnesota/): 4 verified operating company filings.
 - [Ohio Funded Startups](https://fundedthisweek.com/state/ohio/): 4 verified operating company filings.
 - [Wisconsin Funded Startups](https://fundedthisweek.com/state/wisconsin/): 4 verified operating company filings.
-- [Florida Funded Startups](https://fundedthisweek.com/state/florida/): 3 verified operating company filings.
-- [Illinois Funded Startups](https://fundedthisweek.com/state/illinois/): 3 verified operating company filings.
+- [Tennessee Funded Startups](https://fundedthisweek.com/state/tennessee/): 3 verified operating company filings.
+- [Virginia Funded Startups](https://fundedthisweek.com/state/virginia/): 3 verified operating company filings.
 - [Indiana Funded Startups](https://fundedthisweek.com/state/indiana/): 2 verified operating company filings.
 - [South Carolina Funded Startups](https://fundedthisweek.com/state/south-carolina/): 1 verified operating company filings.
