@@ -65,6 +65,8 @@
 - [SEC Form D Funding Benchmark Report](https://fundedthisweek.com/research/sec-form-d-funding-benchmark/): Live primary-source research benchmark across our compounding SQLite Form D archive (fund noise %, median raises, stage/state/sector shares).
 - [Clay Newly Funded Startups Workflow](https://fundedthisweek.com/clay-newly-funded-startups/): Step-by-step Clay GTM waterfall using our free daily 24-column SEC Form D CSV.
 - [Crunchbase Alternative Comparison](https://fundedthisweek.com/crunchbase-alternative/): Honest comparison of FundedThisWeek vs Crunchbase, PitchBook, and raw SEC EDGAR.
+- [PitchBook Alternative Comparison](https://fundedthisweek.com/pitchbook-alternative/): Free daily SEC Form D funding alerts vs PitchBook's $22k+/yr enterprise terminal.
+- [Harmonic AI Alternative Comparison](https://fundedthisweek.com/harmonic-alternative/): Zero-seat-fee SEC Form D startup cohort & Clay CSV vs Harmonic's $15k+/yr contract.
 - [SEC Form D Tracker Guide](https://fundedthisweek.com/sec-form-d-tracker/): How automated Form D ingestion strips fund noise, computes capital deltas, and detects hiring.
 - [Pricing](https://fundedthisweek.com/pricing/): $0 open feed, $49/mo Founding Rate Pro Alerts, and $99/mo Team & RevOps.
 - [Methodology & Zero-PII](https://fundedthisweek.com/methodology/): SEC EDGAR sourcing, operating-company filter, and zero-PII guarantee.

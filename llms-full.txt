@@ -194,6 +194,8 @@ Columns: Company Name, Website Domain, Website URL, SEC CIK, HQ City, HQ State (
 - SEC Form D Funding Benchmark Report: https://fundedthisweek.com/research/sec-form-d-funding-benchmark/
 - Clay Newly Funded Startups Workflow: https://fundedthisweek.com/clay-newly-funded-startups/
 - Crunchbase Alternative: https://fundedthisweek.com/crunchbase-alternative/
+- PitchBook Alternative: https://fundedthisweek.com/pitchbook-alternative/
+- Harmonic AI Alternative: https://fundedthisweek.com/harmonic-alternative/
 - SEC Form D Tracker Guide: https://fundedthisweek.com/sec-form-d-tracker/
 - Open Data & Clay Playbook: https://fundedthisweek.com/data/
 - Pricing: https://fundedthisweek.com/pricing/
