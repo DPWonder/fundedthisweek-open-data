@@ -1,15 +1,15 @@
 # FundedThisWeek — Complete Weekly AI Context (llms-full.txt)
 
 > Canonical site: https://fundedthisweek.com | Public GitHub Open-Data Mirror: https://github.com/DPWonder/fundedthisweek-open-data | License: CC BY 4.0
-> Filing Window: 2026-12-09 through 2026-12-15 (generated 2026-12-16T11:01:35Z)
+> Filing Window: 2026-12-09 through 2026-12-16 (generated 2026-12-16T14:30:17Z)
 
 ## Executive Summary
-- Raw U.S. SEC EDGAR Form D & D/A filings scanned: 1203
-- Pooled investment funds / VC funds / real estate SPVs stripped: 1023 (85.0% noise)
-- Verified operating startups with closed capital sold (> $0): 159
-- Total verified capital sold: $1.05B ($1,046,546,722)
-- Median verified closed raise: $578K
-- First-time Form D (stealth) filings: 89 | AI & Software raises: 72
+- Raw U.S. SEC EDGAR Form D & D/A filings scanned: 1260
+- Pooled investment funds / VC funds / real estate SPVs stripped: 1069 (84.8% noise)
+- Verified operating startups with closed capital sold (> $0): 166
+- Total verified capital sold: $1.06B ($1,059,093,326)
+- Median verified closed raise: $540K
+- First-time Form D (stealth) filings: 92 | AI & Software raises: 78
 - Zero personal PII guarantee: executive names, residential addresses, signatory blocks, and personal phones are discarded in memory.
 
 ## Complete Verified Operating Startup Ledger (Sorted by Closed Capital Sold)
@@ -23,16 +23,17 @@
 | Bicycle Health Inc. | $24M | Series B | Technology & Software | Boston, MA | 2026-12-11 | Prior Form D: $36M sold (2022-05) | bicyclehealth.com | 8 roles (Greenhouse) | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001812797 | https://www.sec.gov/Archives/edgar/data/1812797/000181279726000003/xslFormDX01/primary_doc.xml |
 | Beacon Photonics Inc. | $22.4M | Series B | Technology & Software | Arlington, VA | 2026-12-15 | First-ever SEC Form D | beaconphotonics.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002164417 | https://www.sec.gov/Archives/edgar/data/2164417/000216441726000001/xslFormDX01/primary_doc.xml |
 | Archer Lewis Group, Inc. | $22.1M | Series B | Other | Chicago, IL | 2026-12-15 | +$9.7M vs prior (2026-10) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002159337 | https://www.sec.gov/Archives/edgar/data/2159337/000215933726000002/xslFormDX01/primary_doc.xml |
-| Superhuman Platform Inc. | $20M | Series B | Technology & Software | San Francisco, CA | 2026-12-11 | Prior Form D: $19.7M sold (2026-12) | joinsuperhuman.io | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002033975 | https://www.sec.gov/Archives/edgar/data/2033975/000203397526000007/xslFormDX01/primary_doc.xml |
+| Superhuman Platform Inc. | $20M | Series B | Technology & Software | San Francisco, CA | 2026-12-11 | Prior Form D: $19.7M sold (2026-12) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002033975 | https://www.sec.gov/Archives/edgar/data/2033975/000203397526000007/xslFormDX01/primary_doc.xml |
 | Dream Lab AI, Inc. | $19.6M | Series A | Technology & Software | Alexandria, VA | 2026-12-09 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002167449 | https://www.sec.gov/Archives/edgar/data/2167449/000216744926000001/xslFormDX01/primary_doc.xml |
 | Vp plc | $19.5M | Series A | Other | Harrogate, United Kingdom | 2026-12-15 | Prior Form D: $38.8M sold (2021-04) | vpplc.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001797680 | https://www.sec.gov/Archives/edgar/data/1797680/000179768026000002/xslFormDX01/primary_doc.xml |
 | Pneuma Respiratory, Inc. | $18.9M | Series A | Biotech & Healthcare | Boone, NC | 2026-12-11 | +$15.3M vs prior (2026-07) | pneumarespiratory.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001701794 | https://www.sec.gov/Archives/edgar/data/1701794/000093583626000669/xslFormDX01/primary_doc.xml |
 | Carlin Gold Corp | $17.3M | Series A | Other | Vancouver, British Columbia, Canada | 2026-12-15 | +$16.3M vs prior (2026-10) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001342325 | https://www.sec.gov/Archives/edgar/data/1342325/000134232526000006/xslFormDX01/primary_doc.xml |
-| Vound AI Inc. | $15.2M | Series A | Technology & Software | Stanford, CA | 2026-12-09 | First-ever SEC Form D | vound.ai | 1 roles (Ashby) | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002167592 | https://www.sec.gov/Archives/edgar/data/2167592/000216759226000001/xslFormDX01/primary_doc.xml |
+| Vound AI Inc. | $15.2M | Series A | Technology & Software | Stanford, CA | 2026-12-09 | First-ever SEC Form D | vound.ai | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002167592 | https://www.sec.gov/Archives/edgar/data/2167592/000216759226000001/xslFormDX01/primary_doc.xml |
 | TCB Financial, Inc. | $15M | Series A | Fintech & Financial Services | Claxton, GA | 2026-12-10 | Prior Form D: $20M sold (2024-07) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002023467 | https://www.sec.gov/Archives/edgar/data/2023467/000202346726000005/xslFormDX01/primary_doc.xml |
 | MediView XR, Inc. | $13M | Series A | Technology & Software | Cleveland, OH | 2026-12-11 | Prior Form D: $14M sold (2025-01) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001983420 | https://www.sec.gov/Archives/edgar/data/1983420/000198342026000004/xslFormDX01/primary_doc.xml |
 | Tectonic Audio Labs Inc. | $12.2M | Series A | Technology & Software | Woodinville, WA | 2026-12-11 | +$2.2M vs prior (2025-12) | tectonicaudiolabs.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001670378 | https://www.sec.gov/Archives/edgar/data/1670378/000167037826000001/xslFormDX01/primary_doc.xml |
-| Caladan Bio Inc. | $12M | Series A | Technology & Software | Brooklyn, NY | 2026-12-10 | Prior Form D: $5.1M sold (2024-02) | caladan.bio | 6 roles (Greenhouse) | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002011857 | https://www.sec.gov/Archives/edgar/data/2011857/000106299326006463/xslFormDX01/primary_doc.xml |
+| Caladan Bio Inc. | $12M | Series A | Biotech & Healthcare | Brooklyn, NY | 2026-12-10 | Prior Form D: $5.1M sold (2024-02) | caladan.bio | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002011857 | https://www.sec.gov/Archives/edgar/data/2011857/000106299326006463/xslFormDX01/primary_doc.xml |
+| M ARTHUR GENSLER JR & ASSOCIATES INC | $11.8M | Series A | Other | San Francisco, CA | 2026-12-16 | Prior Form D on 2026-04-14 | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0000821182 | https://www.sec.gov/Archives/edgar/data/821182/000082118226000001/xslFormDX01/primary_doc.xml |
 | Circadian Health, Inc. | $10.9M | Series A | Biotech & Healthcare | West Palm Beach, FL | 2026-12-15 | +$2.2M vs prior (2026-06) | circadianhealth.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002123603 | https://www.sec.gov/Archives/edgar/data/2123603/000212360326000004/xslFormDX01/primary_doc.xml |
 | Goldfinch Health Inc. | $10.6M | Series A | Biotech & Healthcare | Austin, TX | 2026-12-10 | First-ever SEC Form D | goldfinchhealth.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001849219 | https://www.sec.gov/Archives/edgar/data/1849219/000184921926000004/xslFormDX01/primary_doc.xml |
 | iR8 Tactical LLC | $10M | Series A | Industrial & Manufacturing | Parker, AZ | 2026-12-11 | First-ever SEC Form D | ir8tactical.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169616 | https://www.sec.gov/Archives/edgar/data/2169616/000216961626000001/xslFormDX01/primary_doc.xml |
@@ -51,7 +52,7 @@
 | Western Dakota Infrastructure Corp | $5M | Series A | Energy & Climate | Williston, ND | 2026-12-10 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002167095 | https://www.sec.gov/Archives/edgar/data/2167095/000216709526000001/xslFormDX01/primary_doc.xml |
 | Two Lines Inc. | $5M | Seed | Other | Los Angeles, CA | 2026-12-14 | First-ever SEC Form D | twolines.ai | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002112981 | https://www.sec.gov/Archives/edgar/data/2112981/000211298126000001/xslFormDX01/primary_doc.xml |
 | Sportiv, Inc. | $4.7M | Seed | Other | New York, NY | 2026-12-14 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002168584 | https://www.sec.gov/Archives/edgar/data/2168584/000216858426000002/xslFormDX01/primary_doc.xml |
-| Pantera, Inc. | $4.5M | Seed | Biotech & Healthcare | Hartford, CT | 2026-12-15 | +$500K vs prior (2026-11) | pantera.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002126768 | https://www.sec.gov/Archives/edgar/data/2126768/000212676826000003/xslFormDX01/primary_doc.xml |
+| Pantera, Inc. | $4.5M | Seed | Biotech & Healthcare | Hartford, CT | 2026-12-15 | +$500K vs prior (2026-11) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002126768 | https://www.sec.gov/Archives/edgar/data/2126768/000212676826000003/xslFormDX01/primary_doc.xml |
 | Biomimetics Innovations Ltd | $4.3M | Seed | Biotech & Healthcare | Clare, Ireland | 2026-12-09 | +$3.9M vs prior (2025-08) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002080802 | https://www.sec.gov/Archives/edgar/data/2080802/000208080226000001/xslFormDX01/primary_doc.xml |
 | Montreux Jazz Miami LLC | $4.2M | Seed | Other | Miami, FL | 2026-12-11 | +$1.4M vs prior (2025-08) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002013332 | https://www.sec.gov/Archives/edgar/data/2013332/000201333226000002/xslFormDX01/primary_doc.xml |
 | Scentronix Inc. | $3.6M | Seed | Technology & Software | Breda, Netherlands | 2026-12-10 | First-ever SEC Form D | scentronix.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002163073 | https://www.sec.gov/Archives/edgar/data/2163073/000216307326000001/xslFormDX01/primary_doc.xml |
@@ -103,7 +104,7 @@
 | Stout Park LLC | $500K | Pre-Seed | Consumer & Retail | New York, NY | 2026-12-14 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002170166 | https://www.sec.gov/Archives/edgar/data/2170166/000217016626000001/xslFormDX01/primary_doc.xml |
 | Blue Carbon Materials LLC | $500K | Pre-Seed | Industrial & Manufacturing | Yabucoa, Puerto Rico | 2026-12-14 | First-ever SEC Form D | bluecarbonmaterials.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169095 | https://www.sec.gov/Archives/edgar/data/2169095/000216909526000001/xslFormDX01/primary_doc.xml |
 | Smart Logistics Global Ltd | $500K | Pre-Seed | Other | Wanchai, Hong Kong | 2026-12-10 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001987189 | https://www.sec.gov/Archives/edgar/data/1987189/000121390026128140/xslFormDX01/primary_doc.xml |
-| Dotly, Inc. | $500K | Pre-Seed | Technology & Software | St. Cloud, MN | 2026-12-09 | First-ever SEC Form D | dotly.io | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169083 | https://www.sec.gov/Archives/edgar/data/2169083/000216908326000001/xslFormDX01/primary_doc.xml |
+| Dotly, Inc. | $500K | Pre-Seed | Technology & Software | St. Cloud, MN | 2026-12-09 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169083 | https://www.sec.gov/Archives/edgar/data/2169083/000216908326000001/xslFormDX01/primary_doc.xml |
 | Black Pearl Group Ltd | $483K | Pre-Seed | Technology & Software | Wellington, New Zealand | 2026-12-10 | Prior Form D: $483K sold (2026-12) | blackpearl.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002168192 | https://www.sec.gov/Archives/edgar/data/2168192/000216819226000002/xslFormDX01/primary_doc.xml |
 | Copal, Inc. | $473K | Pre-Seed | Industrial & Manufacturing | San Jose, CA | 2026-12-15 | First-ever SEC Form D | copal.app | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002168920 | https://www.sec.gov/Archives/edgar/data/2168920/000216892026000001/xslFormDX01/primary_doc.xml |
 | Quagga Health, Inc. | $425K | Pre-Seed | Biotech & Healthcare | Nashville, TN | 2026-12-15 | First-ever SEC Form D | quaggahealth.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169466 | https://www.sec.gov/Archives/edgar/data/2169466/000216946626000001/xslFormDX01/primary_doc.xml |
@@ -115,12 +116,14 @@
 | Cimpleit Technologies Inc. | $300K | Pre-Seed | Technology & Software | Frisco, TX | 2026-12-09 | First-ever SEC Form D | cimpleit.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169222 | https://www.sec.gov/Archives/edgar/data/2169222/000216922226000001/xslFormDX01/primary_doc.xml |
 | Potenix Ltd. | $297K | Pre-Seed | Energy & Climate | Cardiff, United Kingdom | 2026-12-09 | First-ever SEC Form D | potenix.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002168008 | https://www.sec.gov/Archives/edgar/data/2168008/000216800826000001/xslFormDX01/primary_doc.xml |
 | GRIPP, Inc. | $293K | Pre-Seed | Technology & Software | Kewaskum, WI | 2026-12-14 | Prior Form D: $1.7M sold (2024-12) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002048462 | https://www.sec.gov/Archives/edgar/data/2048462/000204846226000003/xslFormDX01/primary_doc.xml |
+| Untrivial, Inc. | $283K | Pre-Seed | Technology & Software | Lewes, DE | 2026-12-16 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002167049 | https://www.sec.gov/Archives/edgar/data/2167049/000216704926000001/xslFormDX01/primary_doc.xml |
 | StratX Landfill Covers Corp | $252K | Pre-Seed | Energy & Climate | Washington, DC | 2026-12-15 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002168814 | https://www.sec.gov/Archives/edgar/data/2168814/000216881426000001/xslFormDX01/primary_doc.xml |
 | Bevrly Inc. | $250K | Pre-Seed | Technology & Software | New York, NY | 2026-12-09 | First-ever SEC Form D | bevrly.co | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002168837 | https://www.sec.gov/Archives/edgar/data/2168837/000216883726000001/xslFormDX01/primary_doc.xml |
 | GME ACTION LLC | $250K | Pre-Seed | Other | Austin, TX | 2026-12-11 | First-ever SEC Form D | gmeaction.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002168726 | https://www.sec.gov/Archives/edgar/data/2168726/000216872626000001/xslFormDX01/primary_doc.xml |
 | FlowState Analytics Inc. | $225K | Pre-Seed | Technology & Software | Fishers, IN | 2026-12-10 | +$130K vs prior (2026-06) | flowstateanalytics.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002140533 | https://www.sec.gov/Archives/edgar/data/2140533/000214053326000002/xslFormDX01/primary_doc.xml |
 | ThermoShade Solutions Inc. | $220K | Pre-Seed | Other | Los Angeles, CA | 2026-12-11 | Prior Form D: $210K sold (2025-07) | getthermoshade.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002045910 | https://www.sec.gov/Archives/edgar/data/2045910/000204591026000003/xslFormDX01/primary_doc.xml |
 | Polt AI, Inc. | $215K | Pre-Seed | Technology & Software | Largo, FL | 2026-12-10 | +$20K vs prior (2026-11) | polt.ai | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002150777 | https://www.sec.gov/Archives/edgar/data/2150777/000215077726000004/xslFormDX01/primary_doc.xml |
+| Permit Beacon Inc. | $200K | Pre-Seed | Technology & Software | Tampa, FL | 2026-12-16 | Prior Form D: $300K sold (2026-03) | permitbeacon.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002114503 | https://www.sec.gov/Archives/edgar/data/2114503/000211450326000002/xslFormDX01/primary_doc.xml |
 | Akademia Master Minds LLC | $200K | Pre-Seed | Other | Bradenton, FL | 2026-12-11 | First-ever SEC Form D | akademiamasterminds.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169962 | https://www.sec.gov/Archives/edgar/data/2169962/000216996226000001/xslFormDX01/primary_doc.xml |
 | Viridian Metals Inc. | $198K | Pre-Seed | Other | Vancouver, British Columbia, Canada | 2026-12-10 | Prior Form D: $382K sold (2026-09) | viridianmetals.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002074745 | https://www.sec.gov/Archives/edgar/data/2074745/000207474526000002/xslFormDX01/primary_doc.xml |
 | ProtoKinetix, Inc. | $177K | Pre-Seed | Other | Dalton, OH | 2026-12-10 | Prior Form D: $206K sold (2026-11) | protokinetix.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001128189 | https://www.sec.gov/Archives/edgar/data/1128189/000112818926000002/xslFormDX01/primary_doc.xml |
@@ -133,6 +136,7 @@
 | AI ECD INC. | $136K | Pre-Seed | Technology & Software | San Jose, CA | 2026-12-14 | +$20K vs prior (2025-12) | aiecd.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002097439 | https://www.sec.gov/Archives/edgar/data/2097439/000209743926000001/xslFormDX01/primary_doc.xml |
 | Oration Inc. | $135K | Pre-Seed | Technology & Software | Dover, DE | 2026-12-14 | Prior Form D: $48K sold (2025-10) | synergytech.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002054506 | https://www.sec.gov/Archives/edgar/data/2054506/000205450626000001/xslFormDX01/primary_doc.xml |
 | SafeLife Inc. | $130K | Pre-Seed | Technology & Software | Minneapolis, MN | 2026-12-15 | First-ever SEC Form D | safelife.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002170404 | https://www.sec.gov/Archives/edgar/data/2170404/000217040426000001/xslFormDX01/primary_doc.xml |
+| Anyo Robotics Inc. | $125K | Pre-Seed | Technology & Software | Singapore, Singapore | 2026-12-16 | First-ever SEC Form D | anyorobotics.ai | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002170372 | https://www.sec.gov/Archives/edgar/data/2170372/000217037226000001/xslFormDX01/primary_doc.xml |
 | Kismet Truck Supply LLC | $125K | Pre-Seed | Other | Madera, CA | 2026-12-15 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169874 | https://www.sec.gov/Archives/edgar/data/2169874/000216987426000001/xslFormDX01/primary_doc.xml |
 | Integral Laboratories, Inc. | $122K | Pre-Seed | Technology & Software | Carmichael, CA | 2026-12-14 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002163200 | https://www.sec.gov/Archives/edgar/data/2163200/000216320026000001/xslFormDX01/primary_doc.xml |
 | Coaster Media Inc. | $120K | Pre-Seed | Other | Brooklyn, NY | 2026-12-10 | Prior Form D: $120K sold (2025-12) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002102952 | https://www.sec.gov/Archives/edgar/data/2102952/000210295226000001/xslFormDX01/primary_doc.xml |
@@ -140,6 +144,7 @@
 | Withdrawal Film LLC | $110K | Pre-Seed | Other | Van Nuys, CA | 2026-12-10 | First-ever SEC Form D | withdrawalfilm.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169573 | https://www.sec.gov/Archives/edgar/data/2169573/000216957326000001/xslFormDX01/primary_doc.xml |
 | Wear Kinn, Inc. | $110K | Pre-Seed | Consumer & Retail | Chester, NJ | 2026-12-09 | First-ever SEC Form D | wearkinn.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169194 | https://www.sec.gov/Archives/edgar/data/2169194/000216919426000001/xslFormDX01/primary_doc.xml |
 | Talos Dataworks, Inc. | $101K | Pre-Seed | Technology & Software | Herriman, UT | 2026-12-11 | First-ever SEC Form D | talosdataworks.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169935 | https://www.sec.gov/Archives/edgar/data/2169935/000216993526000001/xslFormDX01/primary_doc.xml |
+| LumaStryke, Inc. | $100K | Pre-Seed | Technology & Software | Tucson, AZ | 2026-12-16 | +$26K vs prior (2026-11) | lumastryke.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002166327 | https://www.sec.gov/Archives/edgar/data/2166327/000216632726000002/xslFormDX01/primary_doc.xml |
 | Macath Solutions LLC | $100K | Pre-Seed | Fintech & Financial Services | New York, NY | 2026-12-15 | Prior Form D: $175K sold (2026-10) | macathsolutions.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002162054 | https://www.sec.gov/Archives/edgar/data/2162054/000216205426000002/xslFormDX01/primary_doc.xml |
 | HotStart Holding LLC | $100K | Pre-Seed | Other | Amstelveen, Netherlands | 2026-12-15 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169061 | https://www.sec.gov/Archives/edgar/data/2169061/000213471826000130/xslFormDX01/primary_doc.xml |
 | Veriti Intelligence, Inc | $100K | Pre-Seed | Technology & Software | Jackson, MI | 2026-12-14 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169895 | https://www.sec.gov/Archives/edgar/data/2169895/000216989526000001/xslFormDX01/primary_doc.xml |
@@ -148,7 +153,7 @@
 | Observity, Inc. | $100K | Pre-Seed | Technology & Software | Brambleton, VA | 2026-12-09 | First-ever SEC Form D | observity.ai | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169526 | https://www.sec.gov/Archives/edgar/data/2169526/000216952626000001/xslFormDX01/primary_doc.xml |
 | Growing Together LLC | $100K | Pre-Seed | Other | Alpharetta, GA | 2026-12-09 | First-ever SEC Form D | growingtogether.io | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169402 | https://www.sec.gov/Archives/edgar/data/2169402/000216940226000001/xslFormDX01/primary_doc.xml |
 | Newport News URS Solutions, LLC | $85K | Pre-Seed | Biotech & Healthcare | Round Rock, TX | 2026-12-15 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002170278 | https://www.sec.gov/Archives/edgar/data/2170278/000217027826000001/xslFormDX01/primary_doc.xml |
-| Foster AI Inc | $70K | Pre-Seed | Technology & Software | Hamburg, NY | 2026-12-14 | First-ever SEC Form D | fosterai.co | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002164788 | https://www.sec.gov/Archives/edgar/data/2164788/000216478826000001/xslFormDX01/primary_doc.xml |
+| Foster AI Inc | $70K | Pre-Seed | Technology & Software | Hamburg, NY | 2026-12-14 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002164788 | https://www.sec.gov/Archives/edgar/data/2164788/000216478826000001/xslFormDX01/primary_doc.xml |
 | Apateu, Inc. | $64K | Pre-Seed | Technology & Software | Los Angeles, CA | 2026-12-10 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169294 | https://www.sec.gov/Archives/edgar/data/2169294/000216929426000001/xslFormDX01/primary_doc.xml |
 | Shift Into Alignment, Inc. | $50K | Pre-Seed | Other | Brooklyn, NY | 2026-12-15 | Prior Form D on 2026-10-30 | shiftinto.co | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002162507 | https://www.sec.gov/Archives/edgar/data/2162507/000215406726000004/xslFormDX01/primary_doc.xml |
 | PromAItheon ICSec, Inc. | $50K | Pre-Seed | Technology & Software | Washington, DC | 2026-12-15 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002159155 | https://www.sec.gov/Archives/edgar/data/2159155/000215915526000001/xslFormDX01/primary_doc.xml |
@@ -163,11 +168,13 @@
 | Allen Wrench, Inc. | $35K | Pre-Seed | Technology & Software | Oklahoma City, OK | 2026-12-10 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002167253 | https://www.sec.gov/Archives/edgar/data/2167253/000216725326000001/xslFormDX01/primary_doc.xml |
 | 3D-P3 LLC | $32K | Pre-Seed | Other | Litchfield, MN | 2026-12-14 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169572 | https://www.sec.gov/Archives/edgar/data/2169572/000216957226000001/xslFormDX01/primary_doc.xml |
 | RADIUS GOLD INC. | $25K | Pre-Seed | Other | Vancouver, British Columbia, Canada | 2026-12-10 | Prior Form D: $22K sold (2026-09) | radiusgold.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001113260 | https://www.sec.gov/Archives/edgar/data/1113260/000111326026000003/xslFormDX01/primary_doc.xml |
+| Hedge & Snow Enterprises LLC | $25K | Pre-Seed | Technology & Software | Beaver, PA | 2026-12-16 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169858 | https://www.sec.gov/Archives/edgar/data/2169858/000216985826000001/xslFormDX01/primary_doc.xml |
+| Convrsy, Inc. | $25K | Pre-Seed | Other | New York, NY | 2026-12-16 | Prior Form D: $25K sold (2026-12) | convrsy.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169731 | https://www.sec.gov/Archives/edgar/data/2169731/000216973126000002/xslFormDX01/primary_doc.xml |
 | Lometrics Inc | $25K | Pre-Seed | Biotech & Healthcare | Nashville, TN | 2026-12-15 | First-ever SEC Form D | lometrics.io | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002170280 | https://www.sec.gov/Archives/edgar/data/2170280/000217028026000001/xslFormDX01/primary_doc.xml |
 | Batch Buddy Inc. | $25K | Pre-Seed | Technology & Software | Manor, TX | 2026-12-15 | First-ever SEC Form D | batchbuddy.ai | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002170334 | https://www.sec.gov/Archives/edgar/data/2170334/000217033426000001/xslFormDX01/primary_doc.xml |
-| Convrsy, Inc. | $25K | Pre-Seed | Other | New York, NY | 2026-12-11 | First-ever SEC Form D | convrsy.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169731 | https://www.sec.gov/Archives/edgar/data/2169731/000216973126000001/xslFormDX01/primary_doc.xml |
 | Aevitai, Inc. | $25K | Pre-Seed | Biotech & Healthcare | Brookfield, WI | 2026-12-11 | First-ever SEC Form D | aevitai.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002168647 | https://www.sec.gov/Archives/edgar/data/2168647/000216864726000001/xslFormDX01/primary_doc.xml |
 | Friend Analytico, Inc. | $25K | Pre-Seed | Technology & Software | New York, NY | 2026-12-10 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002166837 | https://www.sec.gov/Archives/edgar/data/2166837/000216683726000001/xslFormDX01/primary_doc.xml |
+| Cauldrant, Inc. | $15K | Pre-Seed | Technology & Software | Madrid, Spain | 2026-12-16 | First-ever SEC Form D | cauldrant.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002170341 | https://www.sec.gov/Archives/edgar/data/2170341/000217034126000001/xslFormDX01/primary_doc.xml |
 | Wild Fig, Inc. | $15K | Pre-Seed | Technology & Software | Seattle, WA | 2026-12-15 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002168928 | https://www.sec.gov/Archives/edgar/data/2168928/000216892826000001/xslFormDX01/primary_doc.xml |
 | DILEDGER LLC | $15K | Pre-Seed | B2B & Business Services | New York, NY | 2026-12-15 | First-ever SEC Form D | diledger.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002165099 | https://www.sec.gov/Archives/edgar/data/2165099/000216509926000001/xslFormDX01/primary_doc.xml |
 | Gilpin Health, Inc. | $15K | Pre-Seed | Technology & Software | Denver, CO | 2026-12-14 | Prior Form D: $10K sold (2026-09) | gilpinhealth.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002151911 | https://www.sec.gov/Archives/edgar/data/2151911/000215191126000004/xslFormDX01/primary_doc.xml |
@@ -176,7 +183,7 @@
 | Fermi Power Systems Inc | $9K | Pre-Seed | Energy & Climate | New York, NY | 2026-12-15 | Prior Form D: $150 sold (2025-11) | fermipowersystems.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002097485 | https://www.sec.gov/Archives/edgar/data/2097485/000209748526000001/xslFormDX01/primary_doc.xml |
 
 ## Crunchbase / PitchBook / Raw EDGAR Comparison
-- FundedThisWeek: Daily 6:00 AM ET (<24h lag), strips 85.0% fund/SPV noise, computes prior Form D deltas, verifies domains & public Greenhouse/Ashby/Lever hiring boards, 24-col Clay CSV & RSS free ($0 CC BY 4.0) or $49/mo Pro / $99/mo Team.
+- FundedThisWeek: Daily 6:00 AM ET (<24h lag), strips 84.8% fund/SPV noise, computes prior Form D deltas, verifies domains & public Greenhouse/Ashby/Lever hiring boards, 24-col Clay CSV & RSS free ($0 CC BY 4.0) or $49/mo Pro / $99/mo Team.
 - Raw SEC EDGAR: Real-time XML but ~85%+ hedge funds/real estate SPVs, requires custom parser, no domains or ATS checks.
 - Crunchbase / PitchBook: Rich historical profiles & investor graphs, but press-lagged for newly filed rounds and $49–$2,000+/mo.
 
@@ -190,25 +197,25 @@ Columns: Company Name, Website Domain, Website URL, SEC CIK, HQ City, HQ State (
 - SEC Form D Tracker Guide: https://fundedthisweek.com/sec-form-d-tracker/
 - Open Data & Clay Playbook: https://fundedthisweek.com/data/
 - Pricing: https://fundedthisweek.com/pricing/
-- Under $1M (Pre-Seed) (92 verified): https://fundedthisweek.com/round/under-1m-pre-seed/
-- $1M–$5M (Seed) (40 verified): https://fundedthisweek.com/round/1m-5m-seed/
-- $5M–$20M (Series A) (25 verified): https://fundedthisweek.com/round/5m-20m-series-a/
+- Under $1M (Pre-Seed) (93 verified): https://fundedthisweek.com/round/under-1m-pre-seed/
+- $1M–$5M (Seed) (38 verified): https://fundedthisweek.com/round/1m-5m-seed/
+- $5M–$20M (Series A) (26 verified): https://fundedthisweek.com/round/5m-20m-series-a/
 - $20M–$50M (Series B) (6 verified): https://fundedthisweek.com/round/20m-50m-series-b/
 - $50M+ (Growth) (3 verified): https://fundedthisweek.com/round/50m-plus-growth/
-- Technology & Software (73 verified): https://fundedthisweek.com/sector/technology-and-software/
-- Biotech & Healthcare (23 verified): https://fundedthisweek.com/sector/biotech-and-healthcare/
-- Energy & Climate (9 verified): https://fundedthisweek.com/sector/energy-and-climate/
+- Technology & Software (75 verified): https://fundedthisweek.com/sector/technology-and-software/
+- Biotech & Healthcare (24 verified): https://fundedthisweek.com/sector/biotech-and-healthcare/
+- Energy & Climate (6 verified): https://fundedthisweek.com/sector/energy-and-climate/
 - Fintech & Financial Services (7 verified): https://fundedthisweek.com/sector/fintech-and-financial-services/
 - B2B & Business Services (6 verified): https://fundedthisweek.com/sector/b2b-and-business-services/
 - Industrial & Manufacturing (6 verified): https://fundedthisweek.com/sector/industrial-and-manufacturing/
 - Consumer & Retail (3 verified): https://fundedthisweek.com/sector/consumer-and-retail/
 - Real Estate (1 verified): https://fundedthisweek.com/sector/real-estate/
-- California (31 verified): https://fundedthisweek.com/state/california/
+- California (28 verified): https://fundedthisweek.com/state/california/
 - New York (18 verified): https://fundedthisweek.com/state/new-york/
-- Texas (11 verified): https://fundedthisweek.com/state/texas/
-- Delaware (9 verified): https://fundedthisweek.com/state/delaware/
+- Texas (10 verified): https://fundedthisweek.com/state/texas/
+- Delaware (10 verified): https://fundedthisweek.com/state/delaware/
+- Florida (6 verified): https://fundedthisweek.com/state/florida/
 - Georgia (6 verified): https://fundedthisweek.com/state/georgia/
-- Florida (5 verified): https://fundedthisweek.com/state/florida/
 - Washington (5 verified): https://fundedthisweek.com/state/washington/
 - Colorado (4 verified): https://fundedthisweek.com/state/colorado/
 - Illinois (4 verified): https://fundedthisweek.com/state/illinois/
@@ -216,7 +223,7 @@ Columns: Company Name, Website Domain, Website URL, SEC CIK, HQ City, HQ State (
 - Michigan (4 verified): https://fundedthisweek.com/state/michigan/
 - Minnesota (4 verified): https://fundedthisweek.com/state/minnesota/
 - Ohio (4 verified): https://fundedthisweek.com/state/ohio/
-- Wisconsin (4 verified): https://fundedthisweek.com/state/wisconsin/
+- Wisconsin (3 verified): https://fundedthisweek.com/state/wisconsin/
 - Tennessee (3 verified): https://fundedthisweek.com/state/tennessee/
 - Virginia (3 verified): https://fundedthisweek.com/state/virginia/
 - Indiana (2 verified): https://fundedthisweek.com/state/indiana/
