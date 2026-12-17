@@ -17,11 +17,11 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 
 | Metric | Verified Value |
 | --- | --- |
-| Raw SEC Form D / D/A Filings Scanned | **1274** |
+| Raw SEC Form D / D/A Filings Scanned | **1273** |
 | Pooled Funds & SPVs Stripped | **1081 (84.9% noise removed)** |
-| Verified Operating Startups (Closed Sales > $0) | **169** |
-| Verified Capital Sold | **$3.50B** (`$3,500,768,294`) |
-| Median Verified Closed Raise | **$630K** |
+| Verified Operating Startups (Closed Sales > $0) | **168** |
+| Verified Capital Sold | **$1.30B** (`$1,301,299,397`) |
+| Median Verified Closed Raise | **$690K** |
 | First-Time Form D (Stealth) Filings | **87** |
 | AI & Software Operating Raises | **77** |
 
@@ -31,7 +31,6 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 
 | Company | Sold | Stage | Sector | HQ | Filed | Signal / Delta | Domain | Hiring | Filing |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Apollo Asset Backed Credit Co LLC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002000597) | **$2.21B** | Growth | Other | New York, NY | 2026-12-16 | +$617.6M vs prior (2025-12) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2000597/000200059726000001/xslFormDX01/primary_doc.xml) |
 | [SignSplit PBC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002162004) | **$400M** | Growth | Technology & Software | New York, NY | 2026-12-10 | First-ever SEC Form D | `signsplit.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2162004/000216200426000001/xslFormDX01/primary_doc.xml) |
 | [Forus Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169092) | **$176.6M** | Growth | Technology & Software | New York, NY | 2026-12-16 | First-ever SEC Form D | `forus.com` | 53 (Ashby) | [SEC](https://www.sec.gov/Archives/edgar/data/2169092/000216909226000001/xslFormDX01/primary_doc.xml) |
 | [Benevity Enterprise Ltd](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002037719) | **$61M** | Growth | Other | Vancouver, British Columbia, Canada | 2026-12-14 | Prior Form D: $90.1M sold (2025-12) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2037719/000095017226000265/xslFormDX01/primary_doc.xml) |
@@ -56,8 +55,9 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 | [Circadian Health, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002123603) | **$10.9M** | Series A | Biotech & Healthcare | West Palm Beach, FL | 2026-12-15 | +$2.2M vs prior (2026-06) | `circadianhealth.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2123603/000212360326000004/xslFormDX01/primary_doc.xml) |
 | [Goldfinch Health Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001849219) | **$10.6M** | Series A | Biotech & Healthcare | Austin, TX | 2026-12-10 | First-ever SEC Form D | `goldfinchhealth.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1849219/000184921926000004/xslFormDX01/primary_doc.xml) |
 | [iR8 Tactical LLC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169616) | **$10M** | Series A | Industrial & Manufacturing | Parker, AZ | 2026-12-11 | First-ever SEC Form D | `ir8tactical.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2169616/000216961626000001/xslFormDX01/primary_doc.xml) |
+| [NVRO Metals Ltd](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001882236) | **$9.6M** | Series A | Other | Vancouver, British Columbia, Canada | 2026-12-11 | Prior Form D: $1 sold (2021-09) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/1882236/000188223626000004/xslFormDX01/primary_doc.xml) |
 
-*View all 169 verified operating startups, interactive filters, and clickable filing dossiers at [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/).*
+*View all 168 verified operating startups, interactive filters, and clickable filing dossiers at [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/).*
 
 ---
 
