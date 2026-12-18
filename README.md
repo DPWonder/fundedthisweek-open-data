@@ -13,17 +13,17 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 
 ---
 
-## Latest Verified Cohort (`2026-12-11` to `2026-12-17`)
+## Latest Verified Cohort (`2026-12-11` to `2026-12-18`)
 
 | Metric | Verified Value |
 | --- | --- |
-| Raw SEC Form D / D/A Filings Scanned | **1274** |
-| Pooled Funds & SPVs Stripped | **1093 (85.7% noise removed)** |
-| Verified Operating Startups (Closed Sales > $0) | **152** |
-| Verified Capital Sold | **$930.3M** (`$930,329,071`) |
-| Median Verified Closed Raise | **$1000K** |
-| First-Time Form D (Stealth) Filings | **84** |
-| AI & Software Operating Raises | **70** |
+| Raw SEC Form D / D/A Filings Scanned | **1421** |
+| Pooled Funds & SPVs Stripped | **1215 (85.3% noise removed)** |
+| Verified Operating Startups (Closed Sales > $0) | **173** |
+| Verified Capital Sold | **$936.3M** (`$936,324,876`) |
+| Median Verified Closed Raise | **$500K** |
+| First-Time Form D (Stealth) Filings | **107** |
+| AI & Software Operating Raises | **83** |
 
 ---
 
@@ -32,32 +32,32 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 | Company | Sold | Stage | Sector | HQ | Filed | Signal / Delta | Domain | Hiring | Filing |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Forus Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169092) | **$176.6M** | Growth | Technology & Software | New York, NY | 2026-12-16 | First-ever SEC Form D | `forus.com` | 53 (Ashby) | [SEC](https://www.sec.gov/Archives/edgar/data/2169092/000216909226000001/xslFormDX01/primary_doc.xml) |
-| [Benevity Enterprise Ltd](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002037719) | **$61M** | Growth | Other | Vancouver, British Columbia, Canada | 2026-12-14 | Prior Form D: $90.1M sold (2025-12) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2037719/000095017226000265/xslFormDX01/primary_doc.xml) |
+| [Benevity Enterprise Ltd](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002037719) | **$61M** | Growth | Other | Vancouver, British Columbia, Canada | 2026-12-14 | Prior Form D: $90.1M sold (2025-12) | `benevity.com` | 20 (Ashby) | [SEC](https://www.sec.gov/Archives/edgar/data/2037719/000095017226000265/xslFormDX01/primary_doc.xml) |
 | [Better Life Health, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002060240) | **$50M** | Growth | Biotech & Healthcare | Dover, DE | 2026-12-15 | Prior Form D: $500K sold (2025-11) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2060240/000206024026000003/xslFormDX01/primary_doc.xml) |
 | [Outmarket AI, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002166940) | **$40.7M** | Series B | Technology & Software | San Francisco, CA | 2026-12-11 | First-ever SEC Form D | `outmarket.ai` | 19 (Ashby) | [SEC](https://www.sec.gov/Archives/edgar/data/2166940/000216694026000001/xslFormDX01/primary_doc.xml) |
 | [Tractian Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002165237) | **$40M** | Series B | Technology & Software | Atlanta, GA | 2026-12-17 | Prior Form D: $106.4M sold (2026-11) | `tractian.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2165237/000216523726000002/xslFormDX01/primary_doc.xml) |
+| [Electroflow Technologies, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002088806) | **$34.5M** | Series B | Other | San Bruno, CA | 2026-12-18 | Prior Form D: $12.8M sold (2025-10) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2088806/000208880626000001/xslFormDX01/primary_doc.xml) |
 | [Medley Therapeutics, Inc](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001907867) | **$33.2M** | Series B | Biotech & Healthcare | Laguna Hills, CA | 2026-12-16 | +$3.1M vs prior (2022-01) | `medleytx.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1907867/000190786726000002/xslFormDX01/primary_doc.xml) |
 | [Avvio Medical, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001672651) | **$28M** | Series B | Biotech & Healthcare | San Francisco, CA | 2026-12-17 | +$20.9M vs prior (2024-11) | `avviomedical.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1672651/000167265126000001/xslFormDX01/primary_doc.xml) |
 | [Federated Biologics Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002130284) | **$26.8M** | Series B | Biotech & Healthcare | Alexandria, Australia | 2026-12-15 | Prior Form D: $2.5M sold (2026-05) | `federatedbiologics.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2130284/000213028426000003/xslFormDX01/primary_doc.xml) |
-| [Diversified Government REIT II, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001901278) | **$25.5M** | Series B | Real Estate | Chicago, IL | 2026-12-16 | +$225K vs prior (2025-12) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/1901278/000190127826000001/xslFormDX01/primary_doc.xml) |
+| [Pageport Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002170416) | **$24.1M** | Series B | Technology & Software | Lehi, UT | 2026-12-18 | First-ever SEC Form D | `pageport.com` | 3 (Ashby) | [SEC](https://www.sec.gov/Archives/edgar/data/2170416/000217041626000001/xslFormDX01/primary_doc.xml) |
 | [Bicycle Health Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001812797) | **$24M** | Series B | Technology & Software | Boston, MA | 2026-12-11 | Prior Form D: $36M sold (2022-05) | `bicyclehealth.com` | 8 (Greenhouse) | [SEC](https://www.sec.gov/Archives/edgar/data/1812797/000181279726000003/xslFormDX01/primary_doc.xml) |
 | [Beacon Photonics Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002164417) | **$22.4M** | Series B | Technology & Software | Arlington, VA | 2026-12-15 | First-ever SEC Form D | `beaconphotonics.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2164417/000216441726000001/xslFormDX01/primary_doc.xml) |
 | [Archer Lewis Group, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002159337) | **$22.1M** | Series B | Other | Chicago, IL | 2026-12-15 | +$9.7M vs prior (2026-10) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2159337/000215933726000002/xslFormDX01/primary_doc.xml) |
+| [Immortal Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002094266) | **$21.7M** | Series B | Other | Los Angeles, CA | 2026-12-18 | Prior Form D: $20.5M sold (2025-11) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2094266/000209426626000001/xslFormDX01/primary_doc.xml) |
 | [Superhuman Platform Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002033975) | **$20M** | Series B | Technology & Software | San Francisco, CA | 2026-12-11 | Prior Form D: $19.7M sold (2026-12) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2033975/000203397526000007/xslFormDX01/primary_doc.xml) |
-| [Vp plc](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001797680) | **$19.5M** | Series A | Other | Harrogate, United Kingdom | 2026-12-15 | Prior Form D: $38.8M sold (2021-04) | `vpplc.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1797680/000179768026000002/xslFormDX01/primary_doc.xml) |
 | [Pneuma Respiratory, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001701794) | **$18.9M** | Series A | Biotech & Healthcare | Boone, NC | 2026-12-11 | +$15.3M vs prior (2026-07) | `pneumarespiratory.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1701794/000093583626000669/xslFormDX01/primary_doc.xml) |
-| [Carlin Gold Corp](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001342325) | **$17.3M** | Series A | Other | Vancouver, British Columbia, Canada | 2026-12-15 | +$16.3M vs prior (2026-10) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/1342325/000134232526000006/xslFormDX01/primary_doc.xml) |
-| [MediView XR, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001983420) | **$13M** | Series A | Technology & Software | Cleveland, OH | 2026-12-11 | Prior Form D: $14M sold (2025-01) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/1983420/000198342026000004/xslFormDX01/primary_doc.xml) |
+| [MediView XR, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001983420) | **$13M** | Series A | Technology & Software | Cleveland, OH | 2026-12-11 | Prior Form D: $14M sold (2025-01) | `mediview.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1983420/000198342026000004/xslFormDX01/primary_doc.xml) |
 | [SYNDEVRX INC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001455364) | **$13M** | Series A | Biotech & Healthcare | Cambridge, MA | 2026-12-17 | +$6.5M vs prior (2025-12) | `syndevrx.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1455364/000145536426000001/xslFormDX01/primary_doc.xml) |
 | [Tinfoil, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002165334) | **$12.5M** | Series A | Technology & Software | San Francisco, CA | 2026-12-16 | First-ever SEC Form D | `tinfoil.com` | 3 (Greenhouse) | [SEC](https://www.sec.gov/Archives/edgar/data/2165334/000216533426000001/xslFormDX01/primary_doc.xml) |
 | [Tectonic Audio Labs Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001670378) | **$12.2M** | Series A | Technology & Software | Woodinville, WA | 2026-12-11 | +$2.2M vs prior (2025-12) | `tectonicaudiolabs.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1670378/000167037826000001/xslFormDX01/primary_doc.xml) |
-| [M ARTHUR GENSLER JR & ASSOCIATES INC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0000821182) | **$11.8M** | Series A | Other | San Francisco, CA | 2026-12-16 | Prior Form D on 2026-04-14 | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/821182/000082118226000001/xslFormDX01/primary_doc.xml) |
+| [Mundane Systems, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002171043) | **$11M** | Series A | Technology & Software | Palo Alto, CA | 2026-12-18 | First-ever SEC Form D | `mundane.co` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2171043/000217104326000001/xslFormDX01/primary_doc.xml) |
 | [Circadian Health, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002123603) | **$10.9M** | Series A | Biotech & Healthcare | West Palm Beach, FL | 2026-12-15 | +$2.2M vs prior (2026-06) | `circadianhealth.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2123603/000212360326000004/xslFormDX01/primary_doc.xml) |
 | [iR8 Tactical LLC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169616) | **$10M** | Series A | Industrial & Manufacturing | Parker, AZ | 2026-12-11 | First-ever SEC Form D | `ir8tactical.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2169616/000216961626000001/xslFormDX01/primary_doc.xml) |
-| [NVRO Metals Ltd](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001882236) | **$9.6M** | Series A | Other | Vancouver, British Columbia, Canada | 2026-12-11 | Prior Form D: $1 sold (2021-09) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/1882236/000188223626000004/xslFormDX01/primary_doc.xml) |
 | [Archimedes Vascular, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169698) | **$9.4M** | Series A | Biotech & Healthcare | Irvine, CA | 2026-12-14 | First-ever SEC Form D | `archimedesvascular.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2169698/000216969826000001/xslFormDX01/primary_doc.xml) |
+| [Arrive Accounting, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002167472) | **$8.8M** | Series A | B2B & Business Services | Parkland, FL | 2026-12-15 | First-ever SEC Form D | `arrive.com` | 66 (Ashby) | [SEC](https://www.sec.gov/Archives/edgar/data/2167472/000216747226000002/xslFormDX01/primary_doc.xml) |
 
-*View all 152 verified operating startups, interactive filters, and clickable filing dossiers at [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/).*
+*View all 173 verified operating startups, interactive filters, and clickable filing dossiers at [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/).*
 
 ---
 
@@ -69,6 +69,7 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 - **OpenAPI 3.1 Spec (Custom GPTs & Agents):** [`https://fundedthisweek.com/openapi.json`](https://fundedthisweek.com/openapi.json)
 - **Zero-Dependency MCP Server (Claude / Cursor / Windsurf):** [`mcp/fundedthisweek_mcp.py`](mcp/fundedthisweek_mcp.py)
 - **Python Clay / Outbound Quickstart (stdlib only):** [`examples/clay_sec_form_d_quickstart.py`](examples/clay_sec_form_d_quickstart.py)
+- **n8n Slack / Clay Workflow Template:** [`examples/n8n_sec_form_d_slack_workflow.json`](examples/n8n_sec_form_d_slack_workflow.json)
 - **AI Agent Context:** [`llms.txt`](llms.txt) · [`llms-full.txt`](llms-full.txt)
 
 ### Quickstart: Plug Into Claude Desktop / Cursor (MCP Server)

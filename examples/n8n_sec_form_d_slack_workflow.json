@@ -1,0 +1,75 @@
+{
+  "name": "FundedThisWeek \u2014 Daily SEC Form D Startup Raises to Slack & Clay",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "triggerAtHour": 7
+            }
+          ]
+        }
+      },
+      "name": "Daily 7AM Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://fundedthisweek.com/data/newly-funded-this-week.json",
+        "options": {}
+      },
+      "name": "Fetch SEC Form D Operating Raises",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [
+        460,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const rows = items[0].json.topOperatingRaises || [];\nreturn rows.filter(r => (r.totalAmountSold || 0) >= 1000000 && r.websiteDomain).slice(0, 10).map(r => ({ json: r }));"
+      },
+      "name": "Filter $1M+ Verified Startups",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        680,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Daily 7AM Trigger": {
+      "main": [
+        [
+          {
+            "node": "Fetch SEC Form D Operating Raises",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch SEC Form D Operating Raises": {
+      "main": [
+        [
+          {
+            "node": "Filter $1M+ Verified Startups",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {}
+}
