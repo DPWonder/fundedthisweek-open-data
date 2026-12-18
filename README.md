@@ -17,11 +17,11 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 
 | Metric | Verified Value |
 | --- | --- |
-| Raw SEC Form D / D/A Filings Scanned | **1275** |
+| Raw SEC Form D / D/A Filings Scanned | **1274** |
 | Pooled Funds & SPVs Stripped | **1093 (85.7% noise removed)** |
-| Verified Operating Startups (Closed Sales > $0) | **153** |
-| Verified Capital Sold | **$962.3M** (`$962,253,227`) |
-| Median Verified Closed Raise | **$999K** |
+| Verified Operating Startups (Closed Sales > $0) | **152** |
+| Verified Capital Sold | **$930.3M** (`$930,329,071`) |
+| Median Verified Closed Raise | **$1000K** |
 | First-Time Form D (Stealth) Filings | **84** |
 | AI & Software Operating Raises | **70** |
 
@@ -36,7 +36,6 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 | [Better Life Health, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002060240) | **$50M** | Growth | Biotech & Healthcare | Dover, DE | 2026-12-15 | Prior Form D: $500K sold (2025-11) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2060240/000206024026000003/xslFormDX01/primary_doc.xml) |
 | [Outmarket AI, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002166940) | **$40.7M** | Series B | Technology & Software | San Francisco, CA | 2026-12-11 | First-ever SEC Form D | `outmarket.ai` | 19 (Ashby) | [SEC](https://www.sec.gov/Archives/edgar/data/2166940/000216694026000001/xslFormDX01/primary_doc.xml) |
 | [Tractian Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002165237) | **$40M** | Series B | Technology & Software | Atlanta, GA | 2026-12-17 | Prior Form D: $106.4M sold (2026-11) | `tractian.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2165237/000216523726000002/xslFormDX01/primary_doc.xml) |
-| [Nationwide Private Placement Variable Account PPLI - A](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002105471) | **$37.1M** | Series B | Fintech & Financial Services | Columbus, OH | 2026-12-17 | +$2.7M vs prior (2026-11) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2105471/000210547126000011/xslFormDX01/primary_doc.xml) |
 | [Medley Therapeutics, Inc](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001907867) | **$33.2M** | Series B | Biotech & Healthcare | Laguna Hills, CA | 2026-12-16 | +$3.1M vs prior (2022-01) | `medleytx.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1907867/000190786726000002/xslFormDX01/primary_doc.xml) |
 | [Avvio Medical, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001672651) | **$28M** | Series B | Biotech & Healthcare | San Francisco, CA | 2026-12-17 | +$20.9M vs prior (2024-11) | `avviomedical.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1672651/000167265126000001/xslFormDX01/primary_doc.xml) |
 | [Federated Biologics Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002130284) | **$26.8M** | Series B | Biotech & Healthcare | Alexandria, Australia | 2026-12-15 | Prior Form D: $2.5M sold (2026-05) | `federatedbiologics.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2130284/000213028426000003/xslFormDX01/primary_doc.xml) |
@@ -56,8 +55,9 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 | [Circadian Health, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002123603) | **$10.9M** | Series A | Biotech & Healthcare | West Palm Beach, FL | 2026-12-15 | +$2.2M vs prior (2026-06) | `circadianhealth.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2123603/000212360326000004/xslFormDX01/primary_doc.xml) |
 | [iR8 Tactical LLC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169616) | **$10M** | Series A | Industrial & Manufacturing | Parker, AZ | 2026-12-11 | First-ever SEC Form D | `ir8tactical.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2169616/000216961626000001/xslFormDX01/primary_doc.xml) |
 | [NVRO Metals Ltd](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001882236) | **$9.6M** | Series A | Other | Vancouver, British Columbia, Canada | 2026-12-11 | Prior Form D: $1 sold (2021-09) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/1882236/000188223626000004/xslFormDX01/primary_doc.xml) |
+| [Archimedes Vascular, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169698) | **$9.4M** | Series A | Biotech & Healthcare | Irvine, CA | 2026-12-14 | First-ever SEC Form D | `archimedesvascular.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2169698/000216969826000001/xslFormDX01/primary_doc.xml) |
 
-*View all 153 verified operating startups, interactive filters, and clickable filing dossiers at [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/).*
+*View all 152 verified operating startups, interactive filters, and clickable filing dossiers at [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/).*
 
 ---
 

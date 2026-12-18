@@ -4,11 +4,11 @@
 > Filing Window: 2026-12-11 through 2026-12-17 (generated 2026-12-18T11:03:31Z)
 
 ## Executive Summary
-- Raw U.S. SEC EDGAR Form D & D/A filings scanned: 1275
+- Raw U.S. SEC EDGAR Form D & D/A filings scanned: 1274
 - Pooled investment funds / VC funds / real estate SPVs stripped: 1093 (85.7% noise)
-- Verified operating startups with closed capital sold (> $0): 153
-- Total verified capital sold: $962.3M ($962,253,227)
-- Median verified closed raise: $999K
+- Verified operating startups with closed capital sold (> $0): 152
+- Total verified capital sold: $930.3M ($930,329,071)
+- Median verified closed raise: $1000K
 - First-time Form D (stealth) filings: 84 | AI & Software raises: 70
 - Zero personal PII guarantee: executive names, residential addresses, signatory blocks, and personal phones are discarded in memory.
 
@@ -20,7 +20,6 @@
 | Better Life Health, Inc. | $50M | Growth | Biotech & Healthcare | Dover, DE | 2026-12-15 | Prior Form D: $500K sold (2025-11) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002060240 | https://www.sec.gov/Archives/edgar/data/2060240/000206024026000003/xslFormDX01/primary_doc.xml |
 | Outmarket AI, Inc. | $40.7M | Series B | Technology & Software | San Francisco, CA | 2026-12-11 | First-ever SEC Form D | outmarket.ai | 19 roles (Ashby) | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002166940 | https://www.sec.gov/Archives/edgar/data/2166940/000216694026000001/xslFormDX01/primary_doc.xml |
 | Tractian Inc. | $40M | Series B | Technology & Software | Atlanta, GA | 2026-12-17 | Prior Form D: $106.4M sold (2026-11) | tractian.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002165237 | https://www.sec.gov/Archives/edgar/data/2165237/000216523726000002/xslFormDX01/primary_doc.xml |
-| Nationwide Private Placement Variable Account PPLI - A | $37.1M | Series B | Fintech & Financial Services | Columbus, OH | 2026-12-17 | +$2.7M vs prior (2026-11) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002105471 | https://www.sec.gov/Archives/edgar/data/2105471/000210547126000011/xslFormDX01/primary_doc.xml |
 | Medley Therapeutics, Inc | $33.2M | Series B | Biotech & Healthcare | Laguna Hills, CA | 2026-12-16 | +$3.1M vs prior (2022-01) | medleytx.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001907867 | https://www.sec.gov/Archives/edgar/data/1907867/000190786726000002/xslFormDX01/primary_doc.xml |
 | Avvio Medical, Inc. | $28M | Series B | Biotech & Healthcare | San Francisco, CA | 2026-12-17 | +$20.9M vs prior (2024-11) | avviomedical.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001672651 | https://www.sec.gov/Archives/edgar/data/1672651/000167265126000001/xslFormDX01/primary_doc.xml |
 | Federated Biologics Inc. | $26.8M | Series B | Biotech & Healthcare | Alexandria, Australia | 2026-12-15 | Prior Form D: $2.5M sold (2026-05) | federatedbiologics.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002130284 | https://www.sec.gov/Archives/edgar/data/2130284/000213028426000003/xslFormDX01/primary_doc.xml |
@@ -189,11 +188,11 @@ Columns: Company Name, Website Domain, Website URL, SEC CIK, HQ City, HQ State (
 - Under $1M (Pre-Seed) (77 verified): https://fundedthisweek.com/round/under-1m-pre-seed/
 - $1M–$5M (Seed) (36 verified): https://fundedthisweek.com/round/1m-5m-seed/
 - $5M–$20M (Series A) (26 verified): https://fundedthisweek.com/round/5m-20m-series-a/
-- $20M–$50M (Series B) (11 verified): https://fundedthisweek.com/round/20m-50m-series-b/
+- $20M–$50M (Series B) (10 verified): https://fundedthisweek.com/round/20m-50m-series-b/
 - $50M+ (Growth) (3 verified): https://fundedthisweek.com/round/50m-plus-growth/
 - Technology & Software (67 verified): https://fundedthisweek.com/sector/technology-and-software/
 - Biotech & Healthcare (24 verified): https://fundedthisweek.com/sector/biotech-and-healthcare/
-- Fintech & Financial Services (8 verified): https://fundedthisweek.com/sector/fintech-and-financial-services/
+- Fintech & Financial Services (7 verified): https://fundedthisweek.com/sector/fintech-and-financial-services/
 - Industrial & Manufacturing (7 verified): https://fundedthisweek.com/sector/industrial-and-manufacturing/
 - B2B & Business Services (5 verified): https://fundedthisweek.com/sector/b2b-and-business-services/
 - Consumer & Retail (4 verified): https://fundedthisweek.com/sector/consumer-and-retail/
@@ -209,13 +208,13 @@ Columns: Company Name, Website Domain, Website URL, SEC CIK, HQ City, HQ State (
 - Washington (5 verified): https://fundedthisweek.com/state/washington/
 - Michigan (4 verified): https://fundedthisweek.com/state/michigan/
 - Minnesota (3 verified): https://fundedthisweek.com/state/minnesota/
-- Ohio (4 verified): https://fundedthisweek.com/state/ohio/
 - Pennsylvania (4 verified): https://fundedthisweek.com/state/pennsylvania/
 - Wisconsin (3 verified): https://fundedthisweek.com/state/wisconsin/
 - Arizona (3 verified): https://fundedthisweek.com/state/arizona/
 - Illinois (3 verified): https://fundedthisweek.com/state/illinois/
 - Massachusetts (3 verified): https://fundedthisweek.com/state/massachusetts/
 - New Jersey (3 verified): https://fundedthisweek.com/state/new-jersey/
+- Ohio (3 verified): https://fundedthisweek.com/state/ohio/
 - Tennessee (3 verified): https://fundedthisweek.com/state/tennessee/
 - District of Columbia (2 verified): https://fundedthisweek.com/state/district-of-columbia/
 - Idaho (2 verified): https://fundedthisweek.com/state/idaho/
