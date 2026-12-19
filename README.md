@@ -74,12 +74,23 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 
 ### Quickstart: Plug Into Claude Desktop / Cursor (MCP Server)
 
+Run directly with `uvx` (zero clone required) or install via `pip`:
+
+```bash
+# Run via uvx (zero external dependencies)
+uvx git+https://github.com/DPWonder/fundedthisweek-open-data
+
+# Or install via pip
+pip install git+https://github.com/DPWonder/fundedthisweek-open-data
+fundedthisweek-mcp
+```
+
 ```json
 {
   "mcpServers": {
     "fundedthisweek": {
-      "command": "python3",
-      "args": ["/path/to/fundedthisweek-open-data/mcp/fundedthisweek_mcp.py"]
+      "command": "uvx",
+      "args": ["git+https://github.com/DPWonder/fundedthisweek-open-data"]
     }
   }
 }

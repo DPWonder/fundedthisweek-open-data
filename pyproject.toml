@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fundedthisweek-open-data"
+version = "1.0.0"
+description = "Zero-dependency Python stdio MCP server for FundedThisWeek daily SEC EDGAR Form D operating startup raises."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "CC-BY-4.0"}
+dependencies = []
+
+[project.urls]
+Homepage = "https://fundedthisweek.com"
+Repository = "https://github.com/DPWonder/fundedthisweek-open-data"
+
+[project.scripts]
+fundedthisweek-open-data = "fundedthisweek_mcp:main"
+fundedthisweek-mcp = "fundedthisweek_mcp:main"
+
+[tool.setuptools]
+package-dir = {"" = "mcp"}
+py-modules = ["fundedthisweek_mcp"]
