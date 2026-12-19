@@ -1,33 +1,32 @@
 # FundedThisWeek — Complete Weekly AI Context (llms-full.txt)
 
 > Canonical site: https://fundedthisweek.com | Public GitHub Open-Data Mirror: https://github.com/DPWonder/fundedthisweek-open-data | License: CC BY 4.0
-> Filing Window: 2026-12-14 through 2026-12-18 (generated 2026-12-19T11:01:45Z)
+> Filing Window: 2026-12-14 through 2026-12-18 (generated 2026-12-19T20:36:17Z)
 
 ## Executive Summary
-- Raw U.S. SEC EDGAR Form D & D/A filings scanned: 1304
-- Pooled investment funds / VC funds / real estate SPVs stripped: 1121 (86.0% noise)
-- Verified operating startups with closed capital sold (> $0): 152
-- Total verified capital sold: $928.7M ($928,688,438)
-- Median verified closed raise: $500K
-- First-time Form D (stealth) filings: 93 | AI & Software raises: 72
+- Raw U.S. SEC EDGAR Form D & D/A filings scanned: 1305
+- Pooled investment funds / VC funds / real estate SPVs stripped: 1122 (86.0% noise)
+- Verified operating startups with closed capital sold (> $0): 150
+- Total verified capital sold: $788.3M ($788,339,175)
+- Median verified closed raise: $473K
+- First-time Form D (stealth) filings: 92 | AI & Software raises: 72
 - Zero personal PII guarantee: executive names, residential addresses, signatory blocks, and personal phones are discarded in memory.
 
 ## Complete Verified Operating Startup Ledger (Sorted by Closed Capital Sold)
 | Company | Amount Sold | Stage | Sector | HQ | Filed | Signal & Delta | Verified Domain | Live Hiring | Profile | SEC Filing |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Forus Inc. | $176.6M | Growth | Technology & Software | New York, NY | 2026-12-16 | First-ever SEC Form D | forus.com | 53 roles (Ashby) | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169092 | https://www.sec.gov/Archives/edgar/data/2169092/000216909226000001/xslFormDX01/primary_doc.xml |
-| PDS Parent, Inc. | $138.3M | Growth | Other | Alpharetta, GA | 2026-12-18 | +$1.9M vs prior (2025-12) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001777997 | https://www.sec.gov/Archives/edgar/data/1777997/000177799726000001/xslFormDX01/primary_doc.xml |
 | Benevity Enterprise Ltd | $61M | Growth | Other | Vancouver, British Columbia, Canada | 2026-12-14 | Prior Form D: $90.1M sold (2025-12) | benevity.com | 20 roles (Ashby) | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002037719 | https://www.sec.gov/Archives/edgar/data/2037719/000095017226000265/xslFormDX01/primary_doc.xml |
 | Better Life Health, Inc. | $50M | Growth | Biotech & Healthcare | Dover, DE | 2026-12-15 | Prior Form D: $500K sold (2025-11) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002060240 | https://www.sec.gov/Archives/edgar/data/2060240/000206024026000003/xslFormDX01/primary_doc.xml |
 | Tractian Inc. | $40M | Series B | Technology & Software | Atlanta, GA | 2026-12-17 | Prior Form D: $106.4M sold (2026-11) | tractian.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002165237 | https://www.sec.gov/Archives/edgar/data/2165237/000216523726000002/xslFormDX01/primary_doc.xml |
-| Electroflow Technologies, Inc. | $34.5M | Series B | Other | San Bruno, CA | 2026-12-18 | Prior Form D: $12.8M sold (2025-10) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002088806 | https://www.sec.gov/Archives/edgar/data/2088806/000208880626000001/xslFormDX01/primary_doc.xml |
+| Electroflow Technologies, Inc. | $34.5M | Series B | Other | San Bruno, CA | 2026-12-18 | Prior Form D: $12.8M sold (2025-10) | eflowtech.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002088806 | https://www.sec.gov/Archives/edgar/data/2088806/000208880626000001/xslFormDX01/primary_doc.xml |
 | Medley Therapeutics, Inc | $33.2M | Series B | Biotech & Healthcare | Laguna Hills, CA | 2026-12-16 | +$3.1M vs prior (2022-01) | medleytx.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001907867 | https://www.sec.gov/Archives/edgar/data/1907867/000190786726000002/xslFormDX01/primary_doc.xml |
 | Avvio Medical, Inc. | $28M | Series B | Biotech & Healthcare | San Francisco, CA | 2026-12-17 | +$20.9M vs prior (2024-11) | avviomedical.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001672651 | https://www.sec.gov/Archives/edgar/data/1672651/000167265126000001/xslFormDX01/primary_doc.xml |
 | Federated Biologics Inc. | $26.8M | Series B | Biotech & Healthcare | Alexandria, Australia | 2026-12-15 | Prior Form D: $2.5M sold (2026-05) | federatedbiologics.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002130284 | https://www.sec.gov/Archives/edgar/data/2130284/000213028426000003/xslFormDX01/primary_doc.xml |
 | Pageport Inc. | $24.1M | Series B | Technology & Software | Lehi, UT | 2026-12-18 | First-ever SEC Form D | pageport.com | 3 roles (Ashby) | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002170416 | https://www.sec.gov/Archives/edgar/data/2170416/000217041626000001/xslFormDX01/primary_doc.xml |
 | Beacon Photonics Inc. | $22.4M | Series B | Technology & Software | Arlington, VA | 2026-12-15 | First-ever SEC Form D | beaconphotonics.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002164417 | https://www.sec.gov/Archives/edgar/data/2164417/000216441726000001/xslFormDX01/primary_doc.xml |
-| Archer Lewis Group, Inc. | $22.1M | Series B | Other | Chicago, IL | 2026-12-15 | +$9.7M vs prior (2026-10) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002159337 | https://www.sec.gov/Archives/edgar/data/2159337/000215933726000002/xslFormDX01/primary_doc.xml |
-| Immortal Inc. | $21.7M | Series B | Other | Los Angeles, CA | 2026-12-18 | Prior Form D: $20.5M sold (2025-11) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002094266 | https://www.sec.gov/Archives/edgar/data/2094266/000209426626000001/xslFormDX01/primary_doc.xml |
+| Archer Lewis Group, Inc. | $22.1M | Series B | Other | Chicago, IL | 2026-12-15 | +$9.7M vs prior (2026-10) | archerlewis.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002159337 | https://www.sec.gov/Archives/edgar/data/2159337/000215933726000002/xslFormDX01/primary_doc.xml |
+| Immortal Inc. | $21.7M | Series B | Other | Los Angeles, CA | 2026-12-18 | Prior Form D: $20.5M sold (2025-11) | immortal.software | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002094266 | https://www.sec.gov/Archives/edgar/data/2094266/000209426626000001/xslFormDX01/primary_doc.xml |
 | EdenRoc Sciences LLC | $20.4M | Series B | Biotech & Healthcare | Worcester, MA | 2026-12-18 | +$11.4M vs prior (2026-12) | edenrocsciences.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001685567 | https://www.sec.gov/Archives/edgar/data/1685567/000168556726000002/xslFormDX01/primary_doc.xml |
 | SYNDEVRX INC | $13M | Series A | Biotech & Healthcare | Cambridge, MA | 2026-12-17 | +$6.5M vs prior (2025-12) | syndevrx.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001455364 | https://www.sec.gov/Archives/edgar/data/1455364/000145536426000001/xslFormDX01/primary_doc.xml |
 | Tinfoil, Inc. | $12.5M | Series A | Technology & Software | San Francisco, CA | 2026-12-16 | First-ever SEC Form D | tinfoil.com | 3 roles (Greenhouse) | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002165334 | https://www.sec.gov/Archives/edgar/data/2165334/000216533426000001/xslFormDX01/primary_doc.xml |
@@ -60,7 +59,6 @@
 | Alita Technologies, Inc. | $2.5M | Seed | Technology & Software | Mount Pleasant, SC | 2026-12-14 | First-ever SEC Form D | alita.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002168396 | https://www.sec.gov/Archives/edgar/data/2168396/000216839626000001/xslFormDX01/primary_doc.xml |
 | Trulogik Inc. | $2.2M | Seed | Technology & Software | Baltimore, MD | 2026-12-17 | First-ever SEC Form D | trulogik.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002170440 | https://www.sec.gov/Archives/edgar/data/2170440/000217044026000001/xslFormDX01/primary_doc.xml |
 | Passive Platform LLC | $2.1M | Seed | Fintech & Financial Services | Morristown, NJ | 2026-12-15 | +$2.1M vs prior (2025-12) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002098112 | https://www.sec.gov/Archives/edgar/data/2098112/000209811226000001/xslFormDX01/primary_doc.xml |
-| Bolton Septic Parent, Inc. | $2M | Seed | Other | Ypsilanti, MI | 2026-12-15 | First-ever SEC Form D | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002170027 | https://www.sec.gov/Archives/edgar/data/2170027/000217002726000001/xslFormDX01/primary_doc.xml |
 | Audivi AI Inc. | $2M | Seed | Technology & Software | Milford, OH | 2026-12-14 | +$1.1M vs prior (2026-09) | audivi.ai | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002057538 | https://www.sec.gov/Archives/edgar/data/2057538/000205753826000004/xslFormDX01/primary_doc.xml |
 | Salon DAO LLC | $1.9M | Seed | Other | New York, NY | 2026-12-14 | +$1.7M vs prior (2022-08) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001938482 | https://www.sec.gov/Archives/edgar/data/1938482/000193848226000001/xslFormDX01/primary_doc.xml |
 | Duome LLC | $1.9M | Seed | Other | Minneapolis, MN | 2026-12-16 | Prior Form D: $1.9M sold (2026-12) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002127269 | https://www.sec.gov/Archives/edgar/data/2127269/000212726926000003/xslFormDX01/primary_doc.xml |
@@ -187,10 +185,10 @@ Columns: Company Name, Website Domain, Website URL, SEC CIK, HQ City, HQ State (
 - Open Data & Clay Playbook: https://fundedthisweek.com/data/
 - Pricing: https://fundedthisweek.com/pricing/
 - Under $1M (Pre-Seed) (91 verified): https://fundedthisweek.com/round/under-1m-pre-seed/
-- $1M–$5M (Seed) (31 verified): https://fundedthisweek.com/round/1m-5m-seed/
+- $1M–$5M (Seed) (30 verified): https://fundedthisweek.com/round/1m-5m-seed/
 - $5M–$20M (Series A) (16 verified): https://fundedthisweek.com/round/5m-20m-series-a/
 - $20M–$50M (Series B) (10 verified): https://fundedthisweek.com/round/20m-50m-series-b/
-- $50M+ (Growth) (4 verified): https://fundedthisweek.com/round/50m-plus-growth/
+- $50M+ (Growth) (3 verified): https://fundedthisweek.com/round/50m-plus-growth/
 - Technology & Software (69 verified): https://fundedthisweek.com/sector/technology-and-software/
 - Biotech & Healthcare (28 verified): https://fundedthisweek.com/sector/biotech-and-healthcare/
 - Industrial & Manufacturing (7 verified): https://fundedthisweek.com/sector/industrial-and-manufacturing/
@@ -206,11 +204,11 @@ Columns: Company Name, Website Domain, Website URL, SEC CIK, HQ City, HQ State (
 - Pennsylvania (6 verified): https://fundedthisweek.com/state/pennsylvania/
 - Washington (6 verified): https://fundedthisweek.com/state/washington/
 - Colorado (5 verified): https://fundedthisweek.com/state/colorado/
-- Georgia (4 verified): https://fundedthisweek.com/state/georgia/
-- Illinois (4 verified): https://fundedthisweek.com/state/illinois/
 - Massachusetts (4 verified): https://fundedthisweek.com/state/massachusetts/
-- Michigan (4 verified): https://fundedthisweek.com/state/michigan/
+- Illinois (4 verified): https://fundedthisweek.com/state/illinois/
 - Minnesota (3 verified): https://fundedthisweek.com/state/minnesota/
+- Georgia (3 verified): https://fundedthisweek.com/state/georgia/
+- Michigan (3 verified): https://fundedthisweek.com/state/michigan/
 - Tennessee (3 verified): https://fundedthisweek.com/state/tennessee/
 - Virginia (3 verified): https://fundedthisweek.com/state/virginia/
 - Arizona (1 verified): https://fundedthisweek.com/state/arizona/

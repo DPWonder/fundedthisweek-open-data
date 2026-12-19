@@ -101,7 +101,9 @@ def call_tool(name: str, args: dict[str, Any]) -> dict[str, Any]:
             })
         payload = {
             "source": "https://fundedthisweek.com/live/newly-funded-startups-this-week/",
-            "clayCsv": "https://fundedthisweek.com/data/clay-ready-operating-raises.csv",
+            "clayCsvSample10Rows": "https://fundedthisweek.com/data/clay-ready-operating-raises.csv",
+            "fullWeekly26ColCsvFree": "https://fundedthisweek.com/data/",
+            "officerNamesAnd30DayArchive": "https://fundedthisweek.com/pricing/ ($19 one-time Pack or $49/mo Pro daily 6:30 AM ET)",
             "window": f"{doc.get('windowStart')} to {doc.get('windowEnd')}",
             "matchedCount": len(out),
             "startups": out[:limit],
