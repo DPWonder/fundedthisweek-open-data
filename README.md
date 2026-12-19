@@ -45,7 +45,7 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 | [Immortal Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002094266) | **$21.7M** | Series B | Other | Los Angeles, CA | 2026-12-18 | Prior Form D: $20.5M sold (2025-11) | `immortal.software` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2094266/000209426626000001/xslFormDX01/primary_doc.xml) |
 | [EdenRoc Sciences LLC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001685567) | **$20.4M** | Series B | Biotech & Healthcare | Worcester, MA | 2026-12-18 | +$11.4M vs prior (2026-12) | `edenrocsciences.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1685567/000168556726000002/xslFormDX01/primary_doc.xml) |
 | [SYNDEVRX INC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001455364) | **$13M** | Series A | Biotech & Healthcare | Cambridge, MA | 2026-12-17 | +$6.5M vs prior (2025-12) | `syndevrx.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1455364/000145536426000001/xslFormDX01/primary_doc.xml) |
-| [Tinfoil, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002165334) | **$12.5M** | Series A | Technology & Software | San Francisco, CA | 2026-12-16 | First-ever SEC Form D | `tinfoil.com` | 3 (Greenhouse) | [SEC](https://www.sec.gov/Archives/edgar/data/2165334/000216533426000001/xslFormDX01/primary_doc.xml) |
+| [Tinfoil, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002165334) | **$12.5M** | Series A | Technology & Software | San Francisco, CA | 2026-12-16 | First-ever SEC Form D | `tinfoil.sh` | 3 (Greenhouse) | [SEC](https://www.sec.gov/Archives/edgar/data/2165334/000216533426000001/xslFormDX01/primary_doc.xml) |
 | [Mundane Systems, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002171043) | **$11M** | Series A | Technology & Software | Palo Alto, CA | 2026-12-18 | First-ever SEC Form D | `mundane.co` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2171043/000217104326000001/xslFormDX01/primary_doc.xml) |
 | [Circadian Health, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002123603) | **$10.9M** | Series A | Biotech & Healthcare | West Palm Beach, FL | 2026-12-15 | +$2.2M vs prior (2026-06) | `circadianhealth.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2123603/000212360326000004/xslFormDX01/primary_doc.xml) |
 | [Archimedes Vascular, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169698) | **$9.4M** | Series A | Biotech & Healthcare | Irvine, CA | 2026-12-14 | First-ever SEC Form D | `archimedesvascular.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2169698/000216969826000001/xslFormDX01/primary_doc.xml) |
@@ -74,23 +74,12 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 
 ### Quickstart: Plug Into Claude Desktop / Cursor (MCP Server)
 
-Run directly with `uvx` (zero clone required) or install via `pip`:
-
-```bash
-# Run via uvx (zero external dependencies)
-uvx git+https://github.com/DPWonder/fundedthisweek-open-data
-
-# Or install via pip
-pip install git+https://github.com/DPWonder/fundedthisweek-open-data
-fundedthisweek-mcp
-```
-
 ```json
 {
   "mcpServers": {
     "fundedthisweek": {
-      "command": "uvx",
-      "args": ["git+https://github.com/DPWonder/fundedthisweek-open-data"]
+      "command": "python3",
+      "args": ["/path/to/fundedthisweek-open-data/mcp/fundedthisweek_mcp.py"]
     }
   }
 }

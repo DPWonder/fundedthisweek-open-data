@@ -2,8 +2,8 @@
   "openapi": "3.1.0",
   "info": {
     "title": "FundedThisWeek \u2014 Daily SEC Form D Startup Funding API",
-    "version": "1.0.0",
-    "description": "Free, daily-updated U.S. SEC EDGAR Form D & Form D/A operating startup funding data (pooled funds & real-estate SPVs stripped, verified capital sold, SEC filing deltas, verified company domains, live ATS open roles, zero personal PII). Licensed CC BY 4.0.",
+    "version": "1.1.0",
+    "description": "Zero-auth, daily-updated (6:00 AM ET) U.S. SEC EDGAR Form D & Form D/A operating startup funding API (pooled funds & REITs stripped, verified capital sold, SEC deltas, verified domains, live ATS roles, CC BY 4.0). Public JSON endpoints return the Top 20 live preview + full 7-day summary benchmarks. Full weekly 150+ startup 26-col Clay CSV free by email at https://fundedthisweek.com/data/ ; 29-col CSV with SEC Officer First/Last Names + 30-day archive ($19 one-time) & 6:30 AM Pro ($49/mo) at https://fundedthisweek.com/pricing/.",
     "contact": {
       "name": "FundedThisWeek",
       "url": "https://fundedthisweek.com",
@@ -13,6 +13,10 @@
       "name": "CC BY 4.0",
       "url": "https://creativecommons.org/licenses/by/4.0/"
     }
+  },
+  "externalDocs": {
+    "description": "API Docs, MCP Server & Pricing ($0 / $19 Officer Pack / $49/mo Pro)",
+    "url": "https://fundedthisweek.com/startup-funding-api/"
   },
   "servers": [
     {
@@ -24,11 +28,47 @@
     "/data/newly-funded-this-week.json": {
       "get": {
         "operationId": "getWeeklyFundedStartups",
-        "summary": "Get this week's verified newly funded operating startups & benchmarks",
-        "description": "Returns the current 7-day rolling cohort of verified U.S. SEC EDGAR Form D operating startups (closed sales > $0, fund/SPV noise stripped), aggregate benchmarks (total capital sold, median raise, top states, top sectors), and enriched company records with capital deltas, verified domains, and ATS hiring counts.",
+        "summary": "Get Top 20 live verified newly funded startups & full 7-day benchmarks",
+        "description": "Returns aggregate 7-day SEC Form D cohort summary benchmarks plus topOperatingRaises (Top 20 preview), publicPreviewLimit, totalOperatingInFullCsv, and unlockFullCsvUrl.",
         "responses": {
           "200": {
             "description": "Verified weekly startup funding digest (JSON)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/WeeklyDigestResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/filings.json": {
+      "get": {
+        "operationId": "getNormalizedFilingsPreview",
+        "summary": "Get Top 20 normalized SEC Form D operating startup records",
+        "responses": {
+          "200": {
+            "description": "Top 20 normalized operating startup filings",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/daily-metrics.json": {
+      "get": {
+        "operationId": "getDailyFormDTimeSeries",
+        "summary": "Get day-by-day SQLite SEC Form D benchmark ledger (fund noise %, capital sold, ATS counts)",
+        "responses": {
+          "200": {
+            "description": "Compounding daily SEC Form D time-series benchmark JSON",
             "content": {
               "application/json": {
                 "schema": {
@@ -53,6 +93,104 @@
                   "type": "object"
                 }
               }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "StartupRaise": {
+        "type": "object",
+        "properties": {
+          "companyName": {
+            "type": "string"
+          },
+          "websiteDomain": {
+            "type": "string"
+          },
+          "totalAmountSold": {
+            "type": "integer"
+          },
+          "primaryAmountFormatted": {
+            "type": "string"
+          },
+          "roundBand": {
+            "type": "string"
+          },
+          "sector": {
+            "type": "string"
+          },
+          "locationDisplay": {
+            "type": "string"
+          },
+          "filingDate": {
+            "type": "string"
+          },
+          "filingStageLabel": {
+            "type": "string"
+          },
+          "capitalDeltaUsd": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "capitalDeltaLabel": {
+            "type": "string"
+          },
+          "openRolesCount": {
+            "type": "integer"
+          },
+          "atsProvider": {
+            "type": "string"
+          },
+          "careersBoardUrl": {
+            "type": "string"
+          },
+          "topOpenRoles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "companySummary": {
+            "type": "string"
+          },
+          "secFilingUrl": {
+            "type": "string"
+          },
+          "cik": {
+            "type": "string"
+          }
+        }
+      },
+      "WeeklyDigestResponse": {
+        "type": "object",
+        "properties": {
+          "windowStart": {
+            "type": "string"
+          },
+          "windowEnd": {
+            "type": "string"
+          },
+          "publicPreviewLimit": {
+            "type": "integer"
+          },
+          "totalOperatingInFullCsv": {
+            "type": "integer"
+          },
+          "unlockFullCsvUrl": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "object"
+          },
+          "topOperatingRaises": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/StartupRaise"
             }
           }
         }

@@ -1,7 +1,7 @@
 # FundedThisWeek — Complete Weekly AI Context (llms-full.txt)
 
-> Canonical site: https://fundedthisweek.com | Public GitHub Open-Data Mirror: https://github.com/DPWonder/fundedthisweek-open-data | License: CC BY 4.0
-> Filing Window: 2026-12-14 through 2026-12-18 (generated 2026-12-19T20:36:17Z)
+> Canonical site: https://fundedthisweek.com | Pricing ($0 / $19 SEC Officer Pack / $49/mo Pro / $99/mo Team): https://fundedthisweek.com/pricing/ | GitHub Open Data & MCP: https://github.com/DPWonder/fundedthisweek-open-data | License: CC BY 4.0
+> Filing Window: 2026-12-14 through 2026-12-18 (generated 2026-12-19T22:02:31Z)
 
 ## Executive Summary
 - Raw U.S. SEC EDGAR Form D & D/A filings scanned: 1305
@@ -29,7 +29,7 @@
 | Immortal Inc. | $21.7M | Series B | Other | Los Angeles, CA | 2026-12-18 | Prior Form D: $20.5M sold (2025-11) | immortal.software | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002094266 | https://www.sec.gov/Archives/edgar/data/2094266/000209426626000001/xslFormDX01/primary_doc.xml |
 | EdenRoc Sciences LLC | $20.4M | Series B | Biotech & Healthcare | Worcester, MA | 2026-12-18 | +$11.4M vs prior (2026-12) | edenrocsciences.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001685567 | https://www.sec.gov/Archives/edgar/data/1685567/000168556726000002/xslFormDX01/primary_doc.xml |
 | SYNDEVRX INC | $13M | Series A | Biotech & Healthcare | Cambridge, MA | 2026-12-17 | +$6.5M vs prior (2025-12) | syndevrx.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001455364 | https://www.sec.gov/Archives/edgar/data/1455364/000145536426000001/xslFormDX01/primary_doc.xml |
-| Tinfoil, Inc. | $12.5M | Series A | Technology & Software | San Francisco, CA | 2026-12-16 | First-ever SEC Form D | tinfoil.com | 3 roles (Greenhouse) | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002165334 | https://www.sec.gov/Archives/edgar/data/2165334/000216533426000001/xslFormDX01/primary_doc.xml |
+| Tinfoil, Inc. | $12.5M | Series A | Technology & Software | San Francisco, CA | 2026-12-16 | First-ever SEC Form D | tinfoil.sh | 3 roles (Greenhouse) | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002165334 | https://www.sec.gov/Archives/edgar/data/2165334/000216533426000001/xslFormDX01/primary_doc.xml |
 | Mundane Systems, Inc. | $11M | Series A | Technology & Software | Palo Alto, CA | 2026-12-18 | First-ever SEC Form D | mundane.co | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002171043 | https://www.sec.gov/Archives/edgar/data/2171043/000217104326000001/xslFormDX01/primary_doc.xml |
 | Circadian Health, Inc. | $10.9M | Series A | Biotech & Healthcare | West Palm Beach, FL | 2026-12-15 | +$2.2M vs prior (2026-06) | circadianhealth.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002123603 | https://www.sec.gov/Archives/edgar/data/2123603/000212360326000004/xslFormDX01/primary_doc.xml |
 | Archimedes Vascular, Inc. | $9.4M | Series A | Biotech & Healthcare | Irvine, CA | 2026-12-14 | First-ever SEC Form D | archimedesvascular.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169698 | https://www.sec.gov/Archives/edgar/data/2169698/000216969826000001/xslFormDX01/primary_doc.xml |
@@ -167,17 +167,19 @@
 | Fermi Power Systems Inc | $9K | Pre-Seed | Energy & Climate | New York, NY | 2026-12-15 | Prior Form D: $150 sold (2025-11) | fermipowersystems.com | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002097485 | https://www.sec.gov/Archives/edgar/data/2097485/000209748526000001/xslFormDX01/primary_doc.xml |
 | Cana Wedding Group Inc | $1 | Pre-Seed | Technology & Software | Dover, DE | 2026-12-18 | Prior Form D: $140K sold (2026-03) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002120725 | https://www.sec.gov/Archives/edgar/data/2120725/000212072526000002/xslFormDX01/primary_doc.xml |
 
-## Crunchbase / PitchBook / Raw EDGAR Comparison
-- FundedThisWeek: Daily 6:00 AM ET (<24h lag), strips 86.0% fund/SPV noise, computes prior Form D deltas, verifies domains & public Greenhouse/Ashby/Lever hiring boards, 24-col Clay CSV & RSS free ($0 CC BY 4.0) or $49/mo Pro / $99/mo Team.
+## Crunchbase / PitchBook / Harmonic / Raw EDGAR Comparison
+- FundedThisWeek: Daily 6:00 AM ET (<24h lag), strips 86.0% fund/SPV noise, computes prior Form D deltas, verifies domains & 5 public ATS hiring boards, 26-col Clay CSV & JSON/RSS/MCP free ($0), 29-col SEC Corporate Officer First/Last Names + 30-day archive for $19 once, or $49/mo Pro / $99/mo Team.
 - Raw SEC EDGAR: Real-time XML but ~85%+ hedge funds/real estate SPVs, requires custom parser, no domains or ATS checks.
-- Crunchbase / PitchBook: Rich historical profiles & investor graphs, but press-lagged for newly filed rounds and $49–$2,000+/mo.
+- Crunchbase / PitchBook / Harmonic: Rich historical investor graphs & cap tables, but press-lagged for newly filed rounds and $49–$2,000+/mo annual contracts.
 
-## Clay-Ready CSV Schema (`/data/clay-ready-operating-raises.csv`)
-Columns: Company Name, Website Domain, Website URL, SEC CIK, HQ City, HQ State (US), HQ Country, HQ Region, Sector, SEC Industry Group, Amount Sold USD, Amount Formatted, Round Band, Form Type, Filing Stage, Capital Delta USD, Capital Delta Note, Live Open Roles, ATS Provider, Careers Board URL, Filing Facts, Filing Date, Date Of First Sale, SEC Filing URL.
+## Clay-Ready CSV Schema (26 Free Columns + 3 Paid SEC Officer Columns = 29 Cols)
+Free 26 Columns: Company Name, Website Domain, Website URL, What They Do, Top Open Roles, SEC CIK, HQ City, HQ State (US), HQ Country, HQ Region, Sector, SEC Industry Group, Amount Sold USD, Amount Formatted, Round Band, Form Type, Filing Stage, Capital Delta USD, Capital Delta Note, Live Open Roles, ATS Provider, Careers Board URL, Filing Facts, Filing Date, Date Of First Sale, SEC Filing URL.
+Paid 29-Column Unlock ($19 Once or $49/mo Pro at /pricing/): Inserts Officer First Name, Officer Last Name, and Officer Role (SEC Form D) alongside Website URL + attaches Rolling 30-Day Archive CSV.
 
 ## Active Hubs & Resources
 - SEC Form D Funding Benchmark Report: https://fundedthisweek.com/research/sec-form-d-funding-benchmark/
 - Clay Newly Funded Startups Workflow: https://fundedthisweek.com/clay-newly-funded-startups/
+- Best Funding Trackers Comparison: https://fundedthisweek.com/best-tools-to-track-newly-funded-startups/
 - Crunchbase Alternative: https://fundedthisweek.com/crunchbase-alternative/
 - PitchBook Alternative: https://fundedthisweek.com/pitchbook-alternative/
 - Harmonic AI Alternative: https://fundedthisweek.com/harmonic-alternative/
