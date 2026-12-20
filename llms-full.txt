@@ -1,7 +1,7 @@
 # FundedThisWeek — Complete Weekly AI Context (llms-full.txt)
 
 > Canonical site: https://fundedthisweek.com | Pricing ($0 / $19 SEC Officer Pack / $49/mo Pro / $99/mo Team): https://fundedthisweek.com/pricing/ | GitHub Open Data & MCP: https://github.com/DPWonder/fundedthisweek-open-data | License: CC BY 4.0
-> Filing Window: 2026-12-14 through 2026-12-18 (generated 2026-12-19T22:02:31Z)
+> Filing Window: 2026-12-14 through 2026-12-18 (generated 2026-12-20T11:00:12Z)
 
 ## Executive Summary
 - Raw U.S. SEC EDGAR Form D & D/A filings scanned: 1305
