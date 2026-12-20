@@ -31,10 +31,16 @@ TOOLS = [
     {
         "name": "get_weekly_funded_startups",
         "description": (
-            "Return this week's verified newly funded U.S. operating startups from official SEC EDGAR Form D "
-            "filings (pooled funds & SPVs stripped), optionally filtered by sector, state, minimum amount sold USD, "
-            "stealth first-time filings, or active ATS hiring."
+            "Return up to the top 20 newly funded U.S. operating startups from the public weekly preview JSON "
+            "(derived from SEC EDGAR Form D filings with pooled funds & SPVs stripped; omits SEC corporate officer names), "
+            "optionally filtered by sector, state, minimum amount sold USD, stealth first-time filings, or active ATS hiring."
         ),
+        "annotations": {
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": True,
+        },
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -50,6 +56,12 @@ TOOLS = [
     {
         "name": "get_feed_status",
         "description": "Return FundedThisWeek live daily sync timestamp, filing window, total verified capital sold, and enrichment counts.",
+        "annotations": {
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": True,
+        },
         "inputSchema": {"type": "object", "properties": {}},
     },
 ]
@@ -101,9 +113,6 @@ def call_tool(name: str, args: dict[str, Any]) -> dict[str, Any]:
             })
         payload = {
             "source": "https://fundedthisweek.com/live/newly-funded-startups-this-week/",
-            "clayCsvSample10Rows": "https://fundedthisweek.com/data/clay-ready-operating-raises.csv",
-            "fullWeekly26ColCsvFree": "https://fundedthisweek.com/data/",
-            "officerNamesAnd30DayArchive": "https://fundedthisweek.com/pricing/ ($19 one-time Pack or $49/mo Pro daily 6:30 AM ET)",
             "window": f"{doc.get('windowStart')} to {doc.get('windowEnd')}",
             "matchedCount": len(out),
             "startups": out[:limit],

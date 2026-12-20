@@ -5,7 +5,7 @@
 > **SEC Form D Benchmark Report:** [https://fundedthisweek.com/research/sec-form-d-funding-benchmark/](https://fundedthisweek.com/research/sec-form-d-funding-benchmark/) · **Funded Startups Hiring:** [https://fundedthisweek.com/funded-startups-hiring/](https://fundedthisweek.com/funded-startups-hiring/) · **Sample 6:30 AM Alert:** [https://fundedthisweek.com/sample-alert/](https://fundedthisweek.com/sample-alert/)  
 > **Clay GTM Playbook:** [https://fundedthisweek.com/clay-newly-funded-startups/](https://fundedthisweek.com/clay-newly-funded-startups/) · **Crunchbase Alternative:** [https://fundedthisweek.com/crunchbase-alternative/](https://fundedthisweek.com/crunchbase-alternative/) · **Form D Tracker Guide:** [https://fundedthisweek.com/sec-form-d-tracker/](https://fundedthisweek.com/sec-form-d-tracker/)  
 > **Hugging Face Dataset:** [huggingface.co/datasets/fundedthisweek/sec-form-d-operating-startups](https://huggingface.co/datasets/fundedthisweek/sec-form-d-operating-startups) · **Glama MCP:** [glama.ai/mcp/servers/DPWonder/fundedthisweek-open-data](https://glama.ai/mcp/servers/DPWonder/fundedthisweek-open-data)  
-> **License:** [CC BY 4.0](LICENSE) (attribution: *FundedThisWeek, fundedthisweek.com*)
+> **Licenses:** Code ([`mcp/`](mcp/), [`examples/`](examples/)) under [MIT](mcp/LICENSE) · Datasets ([`data/`](data/), `llms.txt`, `openapi.json`) under [CC BY 4.0](LICENSE) (attribution: *FundedThisWeek, fundedthisweek.com*)
 
 Daily, verified U.S. operating-company startup raises parsed directly from official **U.S. SEC EDGAR Form D & Form D/A** filings every morning at **6:00 AM ET**.
 
@@ -73,6 +73,21 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 - **AI Agent Context:** [`llms.txt`](llms.txt) · [`llms-full.txt`](llms-full.txt)
 
 ### Quickstart: Plug Into Claude Desktop / Cursor (MCP Server)
+
+Run directly with [`uv`](https://docs.astral.sh/uv/) (no clone required; queries the public top-20 weekly preview JSON and feed status):
+
+```json
+{
+  "mcpServers": {
+    "fundedthisweek": {
+      "command": "uvx",
+      "args": ["git+https://github.com/DPWonder/fundedthisweek-open-data"]
+    }
+  }
+}
+```
+
+Or run the local stdlib script directly:
 
 ```json
 {
