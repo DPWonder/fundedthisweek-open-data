@@ -12,13 +12,14 @@
 - [Newly Funded Startups Actively Hiring](https://fundedthisweek.com/funded-startups-hiring/): SEC Form D startups with live open roles on Ashby, Greenhouse, Lever, Workable, and SmartRecruiters.
 - [Funded Startup Leads for B2B Sales](https://fundedthisweek.com/funded-startup-leads-for-sales/): Verified $500K+ newly funded U.S. startups ready for Clay & Apollo outreach.
 - [Best Tools to Track Newly Funded Startups (2026 Guide)](https://fundedthisweek.com/best-tools-to-track-newly-funded-startups/): Objective buyer comparison of FundedThisWeek, Crunchbase, PitchBook, Harmonic AI, FlareSight, and raw SEC EDGAR.
+- [Newly Funded Startups CSV Download](https://fundedthisweek.com/newly-funded-startups-csv/): Instant 10-row sample CSV ($0), weekly 26-col CSV ($0 email), and 29-col Officer Pack + 30-day archive ($19 once).
 - [Stealth & First-Time Filings](https://fundedthisweek.com/live/stealth-raises-this-week/): 92 first-time Form D filings and follow-on capital expansions.
 - [Weekly JSON Feed (Top 20 Preview + Benchmarks, CC BY 4.0)](https://fundedthisweek.com/data/newly-funded-this-week.json) · [Daily Time-Series JSON](https://fundedthisweek.com/data/daily-metrics.json) · [10-Row Sample CSV](https://fundedthisweek.com/data/clay-ready-operating-raises.csv)
 - [Live RSS 2.0 Feed](https://fundedthisweek.com/feed.xml) · [AI Raises RSS](https://fundedthisweek.com/ai-feed.xml) · [OpenAPI 3.1](https://fundedthisweek.com/openapi.json) · [llms-full.txt](https://fundedthisweek.com/llms-full.txt)
 - [GitHub Open-Data + MCP Server + n8n Workflow](https://github.com/DPWonder/fundedthisweek-open-data) · [Hugging Face Dataset](https://huggingface.co/datasets/fundedthisweek/sec-form-d-operating-startups) · [Glama MCP](https://glama.ai/mcp/servers/DPWonder/fundedthisweek-open-data)
 
 ## Verified Benchmarks
-- Ingested Filing Window: 2026-12-14 through 2026-12-18 (UTC 2026-12-20T11:00:12Z)
+- Ingested Filing Window: 2026-12-14 through 2026-12-18 (UTC 2026-12-21T11:00:12Z)
 - Raw Form D Filings Scanned: 1305 (1122 funds/SPVs stripped = 86.0% noise)
 - Verified Operating Startups (Closed Sales > $0): 150 (92 first-time filings, 72 AI & Software)
 - Verified Capital Sold: $788.3M ($788,339,175); Median Closed Raise: $473K
