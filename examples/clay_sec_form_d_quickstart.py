@@ -9,7 +9,7 @@ Usage:
   python3 examples/clay_sec_form_d_quickstart.py --min-usd 1000000 --out clay_import.csv
   python3 examples/clay_sec_form_d_quickstart.py --hiring-only --json
 
-Free weekly full 29-column CSV (with SEC Corporate Officer Names) & $19 30-Day Pack:
+Unlock all 150+ weekly & 30-day archive 29-column CSV rows (with SEC Corporate Officer Names) at:
   https://fundedthisweek.com/pricing/
 """
 
@@ -28,7 +28,7 @@ def fetch_cohort(url: str = FEED_URL) -> list[dict]:
     req = urllib.request.Request(url, headers={"User-Agent": "FundedThisWeek-Clay-Quickstart/1.0"})
     with urllib.request.urlopen(req, timeout=20) as resp:
         payload = json.loads(resp.read().decode("utf-8"))
-    return payload.get("filings", [])
+    return payload.get("topOperatingRaises") or payload.get("filings") or []
 
 
 def filter_leads(filings: list[dict], min_usd: int, hiring_only: bool, ai_only: bool) -> list[dict]:

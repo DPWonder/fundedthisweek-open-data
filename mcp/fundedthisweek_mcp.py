@@ -79,7 +79,7 @@ def call_tool(name: str, args: dict[str, Any]) -> dict[str, Any]:
         min_amt = int(args.get("min_amount_usd") or 0)
         first_only = bool(args.get("first_filing_only"))
         hire_only = bool(args.get("hiring_only"))
-        limit = max(1, min(50, int(args.get("limit") or 15)))
+        limit = max(1, min(10, int(args.get("limit") or 10)))
 
         out = []
         for r in rows:

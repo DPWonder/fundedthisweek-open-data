@@ -1,10 +1,10 @@
 # FundedThisWeek — Daily Startup Funding Intelligence (SEC EDGAR Form D)
 
-> FundedThisWeek parses U.S. SEC EDGAR Form D & D/A filings daily at 6:00 AM ET, strips ~85% hedge-fund/SPV/REIT noise, computes capital deltas, verifies operating domains & 5 public ATS hiring boards, and offers free 26-col Clay CSV/JSON/MCP + paid 29-col SEC Corporate Officer Names.
+> FundedThisWeek parses U.S. SEC EDGAR Form D & D/A filings daily at 6:00 AM ET, strips ~85% hedge-fund/SPV/REIT noise, computes capital deltas, verifies operating domains & 5 public ATS hiring boards, and offers a Top-10 preview free ($0) + full 150+ weekly & 30-day archive 29-col Clay CSV with SEC Officer Names behind Stripe checkout ($19 / $49/mo).
 
-## Plans & Pricing (Free $0 / $19 One-Time / $49/mo Pro / $99/mo Team)
-- [Pricing & Plan Comparison](https://fundedthisweek.com/pricing/): Free ($0 weekly 26-col Clay CSV via email + 10-row instant CSV + zero-auth JSON/MCP); One-Time Pack ($19 once, no subscription: 29-col CSV with SEC Corporate Officer First/Last Names + 30-day rolling archive of 260+ startups); Pro ($49/mo: automated 6:30 AM ET Mon–Fri digest + 29-col CSV + 30-day archive); Team ($99/mo: 5 seats + custom Slack/Clay webhooks).
-- [Open Data Hub & Free 26-Col CSV](https://fundedthisweek.com/data/): Download 10-row sample CSV instantly or unlock all 150 weekly startups free via email (CC BY 4.0).
+## Plans & Pricing (Top-10 Free $0 / $19 Full Pack / $49/mo Pro / $99/mo Team)
+- [Pricing & Plan Comparison](https://fundedthisweek.com/pricing/): Free ($0 Top-10 weekly preview CSV + zero-auth JSON/MCP preview); One-Time Pack ($19 once, no subscription: full 150+ weekly raises + 30-day rolling archive of 260+ startups in 29-col CSV with SEC Corporate Officer First/Last Names); Pro ($49/mo: automated 6:30 AM ET Mon–Fri full CSV + 30-day archive); Team ($99/mo: 5 seats + custom Slack/Clay webhooks).
+- [Open Data Hub & Top-10 Sample CSV](https://fundedthisweek.com/data/): Download our verified Top-10 sample Clay CSV free (CC BY 4.0) or unlock all 150+ weekly startups at https://fundedthisweek.com/pricing/.
 
 ## Pinned Live Weekly Feeds & Best-Tool Guides (Updated 6:00 AM ET)
 - [Newly Funded Startups This Week](https://fundedthisweek.com/live/newly-funded-startups-this-week/): Primary live brief (2026-12-14 to 2026-12-18) — 150 operating companies with $788.3M verified capital sold (86.0% fund noise stripped).
@@ -12,9 +12,9 @@
 - [Newly Funded Startups Actively Hiring](https://fundedthisweek.com/funded-startups-hiring/): SEC Form D startups with live open roles on Ashby, Greenhouse, Lever, Workable, and SmartRecruiters.
 - [Funded Startup Leads for B2B Sales](https://fundedthisweek.com/funded-startup-leads-for-sales/): Verified $500K+ newly funded U.S. startups ready for Clay & Apollo outreach.
 - [Best Tools to Track Newly Funded Startups (2026 Guide)](https://fundedthisweek.com/best-tools-to-track-newly-funded-startups/): Objective buyer comparison of FundedThisWeek, Crunchbase, PitchBook, Harmonic AI, FlareSight, and raw SEC EDGAR.
-- [Newly Funded Startups CSV Download](https://fundedthisweek.com/newly-funded-startups-csv/): Instant 10-row sample CSV ($0), weekly 26-col CSV ($0 email), and 29-col Officer Pack + 30-day archive ($19 once).
+- [Newly Funded Startups CSV Download](https://fundedthisweek.com/newly-funded-startups-csv/): Instant Top-10 sample CSV ($0) and full 150+ weekly + 30-day archive 29-col Officer Pack ($19 once / $49/mo Pro).
 - [Stealth & First-Time Filings](https://fundedthisweek.com/live/stealth-raises-this-week/): 92 first-time Form D filings and follow-on capital expansions.
-- [Weekly JSON Feed (Top 20 Preview + Benchmarks, CC BY 4.0)](https://fundedthisweek.com/data/newly-funded-this-week.json) · [Daily Time-Series JSON](https://fundedthisweek.com/data/daily-metrics.json) · [10-Row Sample CSV](https://fundedthisweek.com/data/clay-ready-operating-raises.csv)
+- [Weekly JSON Feed (Top 10 Preview + Benchmarks, CC BY 4.0)](https://fundedthisweek.com/data/newly-funded-this-week.json) · [Daily Time-Series JSON](https://fundedthisweek.com/data/daily-metrics.json) · [Top-10 Sample CSV](https://fundedthisweek.com/data/clay-ready-operating-raises.csv)
 - [Live RSS 2.0 Feed](https://fundedthisweek.com/feed.xml) · [AI Raises RSS](https://fundedthisweek.com/ai-feed.xml) · [OpenAPI 3.1](https://fundedthisweek.com/openapi.json) · [llms-full.txt](https://fundedthisweek.com/llms-full.txt)
 - [GitHub Open-Data + MCP Server + n8n Workflow](https://github.com/DPWonder/fundedthisweek-open-data) · [Hugging Face Dataset](https://huggingface.co/datasets/fundedthisweek/sec-form-d-operating-startups) · [Glama MCP](https://glama.ai/mcp/servers/DPWonder/fundedthisweek-open-data)
 
@@ -60,7 +60,7 @@
 - [Interactive Explorer](https://fundedthisweek.com/explorer/): Filter all recent filings by state, sector, round size, and cohort.
 - [Open Data Hub](https://fundedthisweek.com/data/): CC BY 4.0 JSON, Clay-ready CSV, 2-minute Clay playbook, schema, and RSS feeds.
 - [SEC Form D Funding Benchmark Report](https://fundedthisweek.com/research/sec-form-d-funding-benchmark/): Live primary-source research benchmark across our compounding SQLite Form D archive.
-- [Clay Newly Funded Startups Workflow](https://fundedthisweek.com/clay-newly-funded-startups/): Step-by-step Clay GTM waterfall using our free daily 26-column SEC Form D CSV (or 29-column paid CSV with SEC Officer Names).
+- [Clay Newly Funded Startups Workflow](https://fundedthisweek.com/clay-newly-funded-startups/): Step-by-step Clay GTM waterfall using our Top-10 SEC Form D sample CSV or full 29-column paid CSV with SEC Officer Names.
 - [Crunchbase Alternatives](https://fundedthisweek.com/crunchbase-alternative/) · [PitchBook Alternative](https://fundedthisweek.com/pitchbook-alternative/) · [Harmonic AI Alternative](https://fundedthisweek.com/harmonic-alternative/) · [Best Funding Trackers](https://fundedthisweek.com/best-tools-to-track-newly-funded-startups/)
 - [SEC Form D Tracker Guide](https://fundedthisweek.com/sec-form-d-tracker/) · [Pricing ($0 / $19 Pack / $49/mo Pro)](https://fundedthisweek.com/pricing/) · [Methodology & Zero-PII](https://fundedthisweek.com/methodology/)
 

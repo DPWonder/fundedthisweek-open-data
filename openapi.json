@@ -3,7 +3,9 @@
   "info": {
     "title": "FundedThisWeek \u2014 Daily SEC Form D Startup Funding API",
     "version": "1.1.0",
-    "description": "Zero-auth, daily-updated (6:00 AM ET) U.S. SEC EDGAR Form D & Form D/A operating startup funding API (pooled funds & REITs stripped, verified capital sold, SEC deltas, verified domains, live ATS roles, CC BY 4.0). Public JSON endpoints return the Top 20 live preview + full 7-day summary benchmarks. Full weekly 150+ startup 26-col Clay CSV free by email at https://fundedthisweek.com/data/ ; 29-col CSV with SEC Officer First/Last Names + 30-day archive ($19 one-time) & 6:30 AM Pro ($49/mo) at https://fundedthisweek.com/pricing/.",
+    "description": [
+      "Zero-auth, daily-updated (6:00 AM ET) U.S. SEC EDGAR Form D & Form D/A operating startup funding API (pooled funds & REITs stripped, verified capital sold, SEC deltas, verified domains, live ATS roles, CC BY 4.0). Public JSON endpoints return the Top 10 live preview + full 7-day summary benchmarks. Full 150+ weekly + 30-day archive 29-col Clay CSV with verified domains, ATS hiring signals & SEC Officer First/Last Names ($19 one-time / $49/mo Pro) at https://fundedthisweek.com/pricing/."
+    ],
     "contact": {
       "name": "FundedThisWeek",
       "url": "https://fundedthisweek.com",
@@ -15,7 +17,7 @@
     }
   },
   "externalDocs": {
-    "description": "API Docs, MCP Server & Pricing ($0 / $19 Officer Pack / $49/mo Pro)",
+    "description": "API Docs, MCP Server & Pricing ($0 Top-10 Preview / $19 Full Pack / $49/mo Pro)",
     "url": "https://fundedthisweek.com/startup-funding-api/"
   },
   "servers": [
@@ -28,8 +30,8 @@
     "/data/newly-funded-this-week.json": {
       "get": {
         "operationId": "getWeeklyFundedStartups",
-        "summary": "Get Top 20 live verified newly funded startups & full 7-day benchmarks",
-        "description": "Returns aggregate 7-day SEC Form D cohort summary benchmarks plus topOperatingRaises (Top 20 preview), publicPreviewLimit, totalOperatingInFullCsv, and unlockFullCsvUrl.",
+        "summary": "Get Top 10 live verified newly funded startups & full 7-day benchmarks",
+        "description": "Returns aggregate 7-day SEC Form D cohort summary benchmarks plus topOperatingRaises (Top 10 preview), publicPreviewLimit, totalOperatingInFullCsv, and unlockFullCsvUrl.",
         "responses": {
           "200": {
             "description": "Verified weekly startup funding digest (JSON)",
@@ -47,10 +49,10 @@
     "/data/filings.json": {
       "get": {
         "operationId": "getNormalizedFilingsPreview",
-        "summary": "Get Top 20 normalized SEC Form D operating startup records",
+        "summary": "Get Top 10 normalized SEC Form D operating startup records",
         "responses": {
           "200": {
-            "description": "Top 20 normalized operating startup filings",
+            "description": "Top 10 normalized operating startup filings",
             "content": {
               "application/json": {
                 "schema": {

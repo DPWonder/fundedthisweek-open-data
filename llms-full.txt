@@ -168,13 +168,13 @@
 | Cana Wedding Group Inc | $1 | Pre-Seed | Technology & Software | Dover, DE | 2026-12-18 | Prior Form D: $140K sold (2026-03) | — | — | https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002120725 | https://www.sec.gov/Archives/edgar/data/2120725/000212072526000002/xslFormDX01/primary_doc.xml |
 
 ## Crunchbase / PitchBook / Harmonic / Raw EDGAR Comparison
-- FundedThisWeek: Daily 6:00 AM ET (<24h lag), strips 86.0% fund/SPV noise, computes prior Form D deltas, verifies domains & 5 public ATS hiring boards, 26-col Clay CSV & JSON/RSS/MCP free ($0), 29-col SEC Corporate Officer First/Last Names + 30-day archive for $19 once, or $49/mo Pro / $99/mo Team.
+- FundedThisWeek: Daily 6:00 AM ET (<24h lag), strips 86.0% fund/SPV noise, computes prior Form D deltas, verifies domains & 5 public ATS hiring boards, Top-10 CSV/JSON/RSS/MCP free ($0), full 150+ weekly + 30-day archive & SEC Corporate Officer First/Last Names for $19 once, or $49/mo Pro / $99/mo Team.
 - Raw SEC EDGAR: Real-time XML but ~85%+ hedge funds/real estate SPVs, requires custom parser, no domains or ATS checks.
 - Crunchbase / PitchBook / Harmonic: Rich historical investor graphs & cap tables, but press-lagged for newly filed rounds and $49–$2,000+/mo annual contracts.
 
-## Clay-Ready CSV Schema (26 Free Columns + 3 Paid SEC Officer Columns = 29 Cols)
-Free 26 Columns: Company Name, Website Domain, Website URL, What They Do, Top Open Roles, SEC CIK, HQ City, HQ State (US), HQ Country, HQ Region, Sector, SEC Industry Group, Amount Sold USD, Amount Formatted, Round Band, Form Type, Filing Stage, Capital Delta USD, Capital Delta Note, Live Open Roles, ATS Provider, Careers Board URL, Filing Facts, Filing Date, Date Of First Sale, SEC Filing URL.
-Paid 29-Column Unlock ($19 Once or $49/mo Pro at /pricing/): Inserts Officer First Name, Officer Last Name, and Officer Role (SEC Form D) alongside Website URL + attaches Rolling 30-Day Archive CSV.
+## Clay-Ready CSV Schema (Top-10 Free Preview + Paid 29-Column Full Cohort)
+Top-10 Sample Columns ($0): Company Name, Website Domain, Website URL, What They Do, Top Open Roles, SEC CIK, HQ City, HQ State (US), HQ Country, HQ Region, Sector, SEC Industry Group, Amount Sold USD, Amount Formatted, Round Band, Form Type, Filing Stage, Capital Delta USD, Capital Delta Note, Live Open Roles, ATS Provider, Careers Board URL, Filing Facts, Filing Date, Date Of First Sale, SEC Filing URL.
+Full Paid 29-Column CSV ($19 Once or $49/mo Pro at /pricing/): All 150+ weekly startups + Rolling 30-Day Archive CSV + SEC Officer First Name, Officer Last Name, and Officer Role.
 
 ## Active Hubs & Resources
 - SEC Form D Funding Benchmark Report: https://fundedthisweek.com/research/sec-form-d-funding-benchmark/
