@@ -19,7 +19,7 @@
 - [GitHub Open-Data + MCP Server + n8n Workflow](https://github.com/DPWonder/fundedthisweek-open-data) · [Hugging Face Dataset](https://huggingface.co/datasets/fundedthisweek/sec-form-d-operating-startups) · [Glama MCP](https://glama.ai/mcp/servers/DPWonder/fundedthisweek-open-data)
 
 ## Verified Benchmarks
-- Ingested Filing Window: 2026-12-21 through 2026-12-23 (UTC 2026-12-26T11:00:23Z)
+- Ingested Filing Window: 2026-12-21 through 2026-12-23 (UTC 2026-12-27T11:00:11Z)
 - Raw Form D Filings Scanned: 718 (592 funds/SPVs stripped = 82.5% noise)
 - Verified Operating Startups (Closed Sales > $0): 110 (65 first-time filings, 47 AI & Software)
 - Verified Capital Sold: $434.7M ($434,691,458); Median Closed Raise: $500K
