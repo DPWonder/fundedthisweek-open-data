@@ -13,17 +13,17 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 
 ---
 
-## Latest Verified Cohort (`2026-12-21` to `2026-12-23`)
+## Latest Verified Cohort (`2026-12-22` to `2026-12-28`)
 
 | Metric | Verified Value |
 | --- | --- |
-| Raw SEC Form D / D/A Filings Scanned | **718** |
-| Pooled Funds & SPVs Stripped | **592 (82.5% noise removed)** |
-| Verified Operating Startups (Closed Sales > $0) | **110** |
-| Verified Capital Sold | **$434.7M** (`$434,691,458`) |
-| Median Verified Closed Raise | **$500K** |
-| First-Time Form D (Stealth) Filings | **65** |
-| AI & Software Operating Raises | **47** |
+| Raw SEC Form D / D/A Filings Scanned | **754** |
+| Pooled Funds & SPVs Stripped | **603 (80.0% noise removed)** |
+| Verified Operating Startups (Closed Sales > $0) | **122** |
+| Verified Capital Sold | **$773.1M** (`$773,140,303`) |
+| Median Verified Closed Raise | **$600K** |
+| First-Time Form D (Stealth) Filings | **75** |
+| AI & Software Operating Raises | **51** |
 
 ---
 
@@ -31,18 +31,18 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 
 | Company | Sold | Stage | Sector | HQ | Filed | Signal / Delta | Domain | Hiring | Filing |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Tops Foods Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002169988) | **$38.2M** | Series B | Consumer & Retail | Southlake, TX | 2026-12-21 | First-ever SEC Form D | `topsfoods.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2169988/000216998826000001/xslFormDX01/primary_doc.xml) |
+| [Bombas LLC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001617078) | **$109.8M** | Growth | Consumer & Retail | New York, NY | 2026-12-28 | +$13.1M vs prior (2025-07) | — | 8 (Greenhouse) | [SEC](https://www.sec.gov/Archives/edgar/data/1617078/000161707826000002/xslFormDX01/primary_doc.xml) |
+| [NIMBLE PRECISION, INC.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002008251) | **$65.8M** | Growth | Technology & Software | Middletown, DE | 2026-12-28 | +$29.8M vs prior (2026-11) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2008251/000200825126000003/xslFormDX01/primary_doc.xml) |
+| [CURADEL SURGICAL INNOVATIONS, INC.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001976619) | **$56.8M** | Growth | Biotech & Healthcare | Bonita Springs, FL | 2026-12-28 | +$6.9M vs prior (2026-10) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/1976619/000197661926000002/xslFormDX01/primary_doc.xml) |
+| [C5R Corp.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002172235) | **$56M** | Growth | Technology & Software | San Francisco, CA | 2026-12-28 | First-ever SEC Form D | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2172235/000217223526000002/xslFormDX01/primary_doc.xml) |
+| [Deployable Energy Ltd](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002170949) | **$40.1M** | Series B | Energy & Climate | Houston, TX | 2026-12-28 | First-ever SEC Form D | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2170949/000217094926000001/xslFormDX01/primary_doc.xml) |
+| [Substrate Biotechnologies Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002172205) | **$38.4M** | Series B | Biotech & Healthcare | London, United Kingdom | 2026-12-28 | First-ever SEC Form D | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2172205/000217220526000001/xslFormDX01/primary_doc.xml) |
 | [Mediar Therapeutics, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001766784) | **$37.8M** | Series B | Biotech & Healthcare | Boston, MA | 2026-12-22 | Prior Form D: $37.8M sold (2025-12) | `mediartx.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1766784/000176678426000003/xslFormDX01/primary_doc.xml) |
 | [Kayak Therapeutics, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002088831) | **$37.7M** | Series B | Biotech & Healthcare | Austin, TX | 2026-12-23 | Prior Form D: $37.7M sold (2026-12) | `kayaktherapeutics.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2088831/000208883126000004/xslFormDX01/primary_doc.xml) |
 | [Kayak Therapeutics, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002088831) | **$37.7M** | Series B | Biotech & Healthcare | Austin, TX | 2026-12-23 | Prior Form D: $37.7M sold (2026-12) | `kayaktherapeutics.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2088831/000208883126000003/xslFormDX01/primary_doc.xml) |
 | [Payward, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001785695) | **$35.1M** | Series B | Technology & Software | Cheyenne, WY | 2026-12-22 | +$34.2M vs prior (2026-12) | `payward.com` | 53 (Ashby) | [SEC](https://www.sec.gov/Archives/edgar/data/1785695/000119312526505818/xslFormDX01/primary_doc.xml) |
-| [Phantom Space Corp](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001824296) | **$32.4M** | Series B | Technology & Software | Tucson, AZ | 2026-12-21 | Prior Form D on 2023-07-17 | `phantomspace.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1824296/000182429626000001/xslFormDX01/primary_doc.xml) |
-| [Auron Therapeutics, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001746139) | **$27.3M** | Series B | Biotech & Healthcare | Wellesley, MA | 2026-12-22 | +$20.2M vs prior (2026-08) | `aurontx.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1746139/000174613926000003/xslFormDX01/primary_doc.xml) |
-| [Lafayette Square Holding Company, LLC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001854864) | **$24.6M** | Series B | Fintech & Financial Services | Miami, FL | 2026-12-22 | +$1.5M vs prior (2025-12) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/1854864/000185486426000002/xslFormDX01/primary_doc.xml) |
-| [Immortal Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002094266) | **$21.7M** | Series B | Other | Los Angeles, CA | 2026-12-22 | Prior Form D: $21.7M sold (2026-12) | `immortal.software` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2094266/000209426626000002/xslFormDX01/primary_doc.xml) |
-| [Rado Royalties III, LLC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002163201) | **$19.4M** | Series A | Other | Englewood, CO | 2026-12-21 | First-ever SEC Form D | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2163201/000216320126000001/xslFormDX01/primary_doc.xml) |
 
-*View all 110 verified operating startups, interactive filters, and clickable filing dossiers at [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/).*
+*View all 122 verified operating startups, interactive filters, and clickable filing dossiers at [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/).*
 
 ---
 
