@@ -1,5 +1,7 @@
 # FundedThisWeek Open Data — Daily SEC Form D Operating Startup Raises
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dpwonder-fundedthisweek-open-data-b6e72651/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dpwonder-fundedthisweek-open-data-b6e72651)
+
 > **Live Web Terminal:** [https://fundedthisweek.com](https://fundedthisweek.com)  
 > **Live Weekly Brief:** [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/)  
 > **SEC Form D Benchmark Report:** [https://fundedthisweek.com/research/sec-form-d-funding-benchmark/](https://fundedthisweek.com/research/sec-form-d-funding-benchmark/) · **Funded Startups Hiring:** [https://fundedthisweek.com/funded-startups-hiring/](https://fundedthisweek.com/funded-startups-hiring/) · **Sample 6:30 AM Alert:** [https://fundedthisweek.com/sample-alert/](https://fundedthisweek.com/sample-alert/)  
