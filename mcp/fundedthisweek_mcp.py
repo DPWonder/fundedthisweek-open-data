@@ -11,6 +11,7 @@ Run locally:
 
 from __future__ import annotations
 
+import csv
 import json
 import sys
 import urllib.request
@@ -31,7 +32,7 @@ TOOLS = [
     {
         "name": "get_weekly_funded_startups",
         "description": (
-            "Return up to the top 20 newly funded U.S. operating startups from the public weekly preview JSON "
+            "Return up to the top 10 newly funded U.S. operating startups from the public weekly preview JSON "
             "(derived from SEC EDGAR Form D filings with pooled funds & SPVs stripped; omits SEC corporate officer names), "
             "optionally filtered by sector, state, minimum amount sold USD, stealth first-time filings, or active ATS hiring."
         ),
@@ -116,6 +117,12 @@ def call_tool(name: str, args: dict[str, Any]) -> dict[str, Any]:
             "window": f"{doc.get('windowStart')} to {doc.get('windowEnd')}",
             "matchedCount": len(out),
             "startups": out[:limit],
+            "fullDataset": {
+                "note": "Public preview caps at 10 rows and omits SEC Corporate Officer names.",
+                "includedInPaidCsv": "All 155+ weekly & 460+ 30-day archive startups + 29-col Clay CSV + SEC Officer First/Last/Role",
+                "priceUsd": 19,
+                "url": "https://fundedthisweek.com/pricing/?utm_source=mcp&utm_medium=tool_response#csv-preview",
+            },
         }
         return {"content": [{"type": "text", "text": json.dumps(payload, indent=2)}]}
     return {"isError": True, "content": [{"type": "text", "text": f"Unknown tool: {name}"}]}

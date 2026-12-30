@@ -1,7 +1,23 @@
 # FundedThisWeek Open Data — Daily SEC Form D Operating Startup Raises
 
-> **Live Web Terminal:** [https://fundedthisweek.com](https://fundedthisweek.com)  
-> **Live Weekly Brief:** [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/)  
+> ### Preview Stops at 10 Rows — Unlock All 155+ Weekly + 462+ 30-Day Raises ($19 Once)
+>
+> Sales, Clay, RevOps, and Recruiting teams use the complete **29-column enriched CSV** (155+ this week + **462+ rolling 30-day archive**, verified domains, live ATS hiring boards, and **SEC Corporate Officer First Name / Last Name / Role**):
+>
+> - **[Preview 3 Live SEC Officer Samples & Unlock Full CSV ($19 Once)](https://fundedthisweek.com/pricing/?utm_source=github&utm_medium=readme&utm_campaign=hero_cta#csv-preview)**
+> - **[Direct Stripe Checkout — $19 One-Time (Auto-Emailed <2 Min, 7-Day Refund)](https://buy.stripe.com/9B6bJ03Ft9Bqcjy0c1f7i02)**
+
+### Live 5-Row Sample From Today's Paid 29-Column Cohort (2026-12-23 to 2026-12-30)
+
+| Company | Closed Raise | Verified Domain | Live Hiring / ATS Signal | Officer Names (Cols 4–6) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Bombas LLC** | $109.8M | `bombas.com` | 8 roles (Greenhouse) | First / Last / Role in **$19 CSV** |
+| **BluePond Ai, Inc.** | $8.2M | `bluepond.ai` | 10 roles (Direct Careers) | First / Last / Role in **$19 CSV** |
+| **Better Meat Co.** | $7.2M | `bmcingredients.com` | 1 roles (Direct Careers) | First / Last / Role in **$19 CSV** |
+| **Testudo Global, Inc.** | $5.7M | `testudo.co` | 3 roles (Direct Careers) | First / Last / Role in **$19 CSV** |
+| **BusRight, Inc.** | $5M | `busright.com` | 8 roles (Workable) | First / Last / Role in **$19 CSV** |
+
+> **Live Web Terminal:** [https://fundedthisweek.com](https://fundedthisweek.com) · **Live Weekly Brief:** [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/)  
 > **SEC Form D Benchmark Report:** [https://fundedthisweek.com/research/sec-form-d-funding-benchmark/](https://fundedthisweek.com/research/sec-form-d-funding-benchmark/) · **Funded Startups Hiring:** [https://fundedthisweek.com/funded-startups-hiring/](https://fundedthisweek.com/funded-startups-hiring/) · **Sample 6:30 AM Alert:** [https://fundedthisweek.com/sample-alert/](https://fundedthisweek.com/sample-alert/)  
 > **Clay GTM Playbook:** [https://fundedthisweek.com/clay-newly-funded-startups/](https://fundedthisweek.com/clay-newly-funded-startups/) · **Crunchbase Alternative:** [https://fundedthisweek.com/crunchbase-alternative/](https://fundedthisweek.com/crunchbase-alternative/) · **Form D Tracker Guide:** [https://fundedthisweek.com/sec-form-d-tracker/](https://fundedthisweek.com/sec-form-d-tracker/)  
 > **Hugging Face Dataset:** [huggingface.co/datasets/fundedthisweek/sec-form-d-operating-startups](https://huggingface.co/datasets/fundedthisweek/sec-form-d-operating-startups) · **Glama MCP:** [glama.ai/mcp/servers/DPWonder/fundedthisweek-open-data](https://glama.ai/mcp/servers/DPWonder/fundedthisweek-open-data)  
@@ -13,17 +29,17 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 
 ---
 
-## Latest Verified Cohort (`2026-12-23` to `2026-12-29`)
+## Latest Verified Cohort (`2026-12-23` to `2026-12-30`)
 
 | Metric | Verified Value |
 | --- | --- |
-| Raw SEC Form D / D/A Filings Scanned | **814** |
-| Pooled Funds & SPVs Stripped | **639 (78.5% noise removed)** |
-| Verified Operating Startups (Closed Sales > $0) | **140** |
-| Verified Capital Sold | **$655.7M** (`$655,679,450`) |
-| Median Verified Closed Raise | **$402K** |
-| First-Time Form D (Stealth) Filings | **89** |
-| AI & Software Operating Raises | **62** |
+| Raw SEC Form D / D/A Filings Scanned | **886** |
+| Pooled Funds & SPVs Stripped | **700 (79.0% noise removed)** |
+| Verified Operating Startups (Closed Sales > $0) | **155** |
+| Verified Capital Sold | **$699.7M** (`$699,673,263`) |
+| Median Verified Closed Raise | **$500K** |
+| First-Time Form D (Stealth) Filings | **97** |
+| AI & Software Operating Raises | **68** |
 
 ---
 
@@ -42,7 +58,7 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 | [USM Procurement 10 LLC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002171975) | **$25M** | Series B | Energy & Climate | Windermere, FL | 2026-12-28 | First-ever SEC Form D | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2171975/000217197526000001/xslFormDX01/primary_doc.xml) |
 | [Lirio, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001696371) | **$18.9M** | Series A | Technology & Software | Knoxville, TN | 2026-12-23 | +$17.3M vs prior (2026-05) | `lirio.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1696371/000169637126000005/xslFormDX01/primary_doc.xml) |
 
-*View all 140 verified operating startups, interactive filters, and clickable filing dossiers at [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/).*
+*View all 155 verified operating startups, interactive filters, and clickable filing dossiers at [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/).*
 
 ---
 
