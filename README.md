@@ -13,17 +13,17 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 
 ---
 
-## Latest Verified Cohort (`2026-12-22` to `2026-12-28`)
+## Latest Verified Cohort (`2026-12-23` to `2026-12-29`)
 
 | Metric | Verified Value |
 | --- | --- |
-| Raw SEC Form D / D/A Filings Scanned | **754** |
-| Pooled Funds & SPVs Stripped | **603 (80.0% noise removed)** |
-| Verified Operating Startups (Closed Sales > $0) | **122** |
-| Verified Capital Sold | **$773.1M** (`$773,140,303`) |
-| Median Verified Closed Raise | **$600K** |
-| First-Time Form D (Stealth) Filings | **75** |
-| AI & Software Operating Raises | **51** |
+| Raw SEC Form D / D/A Filings Scanned | **814** |
+| Pooled Funds & SPVs Stripped | **639 (78.5% noise removed)** |
+| Verified Operating Startups (Closed Sales > $0) | **140** |
+| Verified Capital Sold | **$655.7M** (`$655,679,450`) |
+| Median Verified Closed Raise | **$402K** |
+| First-Time Form D (Stealth) Filings | **89** |
+| AI & Software Operating Raises | **62** |
 
 ---
 
@@ -31,18 +31,18 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 
 | Company | Sold | Stage | Sector | HQ | Filed | Signal / Delta | Domain | Hiring | Filing |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Bombas LLC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001617078) | **$109.8M** | Growth | Consumer & Retail | New York, NY | 2026-12-28 | +$13.1M vs prior (2025-07) | — | 8 (Greenhouse) | [SEC](https://www.sec.gov/Archives/edgar/data/1617078/000161707826000002/xslFormDX01/primary_doc.xml) |
-| [NIMBLE PRECISION, INC.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002008251) | **$65.8M** | Growth | Technology & Software | Middletown, DE | 2026-12-28 | +$29.8M vs prior (2026-11) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2008251/000200825126000003/xslFormDX01/primary_doc.xml) |
+| [Bombas LLC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001617078) | **$109.8M** | Growth | Consumer & Retail | New York, NY | 2026-12-28 | +$13.1M vs prior (2025-07) | `bombas.com` | 8 (Greenhouse) | [SEC](https://www.sec.gov/Archives/edgar/data/1617078/000161707826000002/xslFormDX01/primary_doc.xml) |
+| [NIMBLE PRECISION, INC.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002008251) | **$65.8M** | Growth | Technology & Software | Middletown, DE | 2026-12-28 | +$29.8M vs prior (2026-11) | `nimbleprecision.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2008251/000200825126000003/xslFormDX01/primary_doc.xml) |
 | [CURADEL SURGICAL INNOVATIONS, INC.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001976619) | **$56.8M** | Growth | Biotech & Healthcare | Bonita Springs, FL | 2026-12-28 | +$6.9M vs prior (2026-10) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/1976619/000197661926000002/xslFormDX01/primary_doc.xml) |
 | [C5R Corp.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002172235) | **$56M** | Growth | Technology & Software | San Francisco, CA | 2026-12-28 | First-ever SEC Form D | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2172235/000217223526000002/xslFormDX01/primary_doc.xml) |
-| [Deployable Energy Ltd](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002170949) | **$40.1M** | Series B | Energy & Climate | Houston, TX | 2026-12-28 | First-ever SEC Form D | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2170949/000217094926000001/xslFormDX01/primary_doc.xml) |
+| [Deployable Energy Ltd](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002170949) | **$40.1M** | Series B | Energy & Climate | Houston, TX | 2026-12-28 | First-ever SEC Form D | `deployable.energy` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2170949/000217094926000001/xslFormDX01/primary_doc.xml) |
 | [Substrate Biotechnologies Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002172205) | **$38.4M** | Series B | Biotech & Healthcare | London, United Kingdom | 2026-12-28 | First-ever SEC Form D | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2172205/000217220526000001/xslFormDX01/primary_doc.xml) |
-| [Mediar Therapeutics, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001766784) | **$37.8M** | Series B | Biotech & Healthcare | Boston, MA | 2026-12-22 | Prior Form D: $37.8M sold (2025-12) | `mediartx.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1766784/000176678426000003/xslFormDX01/primary_doc.xml) |
 | [Kayak Therapeutics, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002088831) | **$37.7M** | Series B | Biotech & Healthcare | Austin, TX | 2026-12-23 | Prior Form D: $37.7M sold (2026-12) | `kayaktherapeutics.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2088831/000208883126000004/xslFormDX01/primary_doc.xml) |
 | [Kayak Therapeutics, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002088831) | **$37.7M** | Series B | Biotech & Healthcare | Austin, TX | 2026-12-23 | Prior Form D: $37.7M sold (2026-12) | `kayaktherapeutics.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2088831/000208883126000003/xslFormDX01/primary_doc.xml) |
-| [Payward, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001785695) | **$35.1M** | Series B | Technology & Software | Cheyenne, WY | 2026-12-22 | +$34.2M vs prior (2026-12) | `payward.com` | 53 (Ashby) | [SEC](https://www.sec.gov/Archives/edgar/data/1785695/000119312526505818/xslFormDX01/primary_doc.xml) |
+| [USM Procurement 10 LLC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002171975) | **$25M** | Series B | Energy & Climate | Windermere, FL | 2026-12-28 | First-ever SEC Form D | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2171975/000217197526000001/xslFormDX01/primary_doc.xml) |
+| [Lirio, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001696371) | **$18.9M** | Series A | Technology & Software | Knoxville, TN | 2026-12-23 | +$17.3M vs prior (2026-05) | `lirio.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1696371/000169637126000005/xslFormDX01/primary_doc.xml) |
 
-*View all 122 verified operating startups, interactive filters, and clickable filing dossiers at [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/).*
+*View all 140 verified operating startups, interactive filters, and clickable filing dossiers at [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/).*
 
 ---
 
