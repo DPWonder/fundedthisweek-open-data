@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.dpwonder/fundedthisweek-open-data",
+  "name": "io.github.DPWonder/fundedthisweek-open-data",
   "description": "Daily SEC Form D startup raises: fund noise stripped, verified domains & live ATS hiring.",
   "repository": {
     "url": "https://github.com/DPWonder/fundedthisweek-open-data",
