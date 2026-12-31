@@ -14,8 +14,11 @@
 | **Eyconis, Inc.** | $214.7M | `eyconis.com` | 2 roles (Workable) | First / Last / Role in **$19 CSV** |
 | **All Purpose AI Holdings, PBC** | $182M | `allpurpose.com` | 5 roles (Ashby) | First / Last / Role in **$19 CSV** |
 | **Bombas LLC** | $109.8M | `bombas.com` | 8 roles (Greenhouse) | First / Last / Role in **$19 CSV** |
-| **Better Meat Co.** | $7.2M | `bmcingredients.com` | 1 roles (Direct Careers) | First / Last / Role in **$19 CSV** |
+| **Better Meat Co.** | $7.2M | `bmcingredients.com` | 1 role (Direct Careers) | First / Last / Role in **$19 CSV** |
 | **Testudo Global, Inc.** | $5.7M | `testudo.co` | 3 roles (Direct Careers) | First / Last / Role in **$19 CSV** |
+
+- **Full Paid Pack Breakdown:** **61 AI & Software** · **89 First-Time Stealth** · Technology & Software: **60** · Other: **33** · Biotech & Healthcare: **20** · Industrial & Manufacturing: **14**
+- **Top States:** California: **27** · Florida: **22** · Texas: **14** · New York: **13** · Colorado: **6** (+ **495+** rolling 30-day archive)
 
 > **Live Web Terminal:** [https://fundedthisweek.com](https://fundedthisweek.com) · **Live Weekly Brief:** [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/)  
 > **SEC Form D Benchmark Report:** [https://fundedthisweek.com/research/sec-form-d-funding-benchmark/](https://fundedthisweek.com/research/sec-form-d-funding-benchmark/) · **Funded Startups Hiring:** [https://fundedthisweek.com/funded-startups-hiring/](https://fundedthisweek.com/funded-startups-hiring/) · **Sample 6:30 AM Alert:** [https://fundedthisweek.com/sample-alert/](https://fundedthisweek.com/sample-alert/)  
