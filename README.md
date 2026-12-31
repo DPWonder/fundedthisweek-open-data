@@ -11,11 +11,11 @@
 
 | Company | Closed Raise | Verified Domain | Live Hiring / ATS Signal | Officer Names (Cols 4–6) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Eyconis, Inc.** | $214.7M | `eyconis.com` | 2 roles (Workable) | First / Last / Role in **$19 CSV** |
-| **All Purpose AI Holdings, PBC** | $182M | `allpurpose.com` | 5 roles (Ashby) | First / Last / Role in **$19 CSV** |
-| **Bombas LLC** | $109.8M | `bombas.com` | 8 roles (Greenhouse) | First / Last / Role in **$19 CSV** |
 | **Better Meat Co.** | $7.2M | `bmcingredients.com` | 1 role (Direct Careers) | First / Last / Role in **$19 CSV** |
 | **Testudo Global, Inc.** | $5.7M | `testudo.co` | 3 roles (Direct Careers) | First / Last / Role in **$19 CSV** |
+| **BusRight, Inc.** | $5M | `busright.com` | 8 roles (Workable) | First / Last / Role in **$19 CSV** |
+| **Small Step, Inc.** | $2.1M | `smallstep.com` | 2 roles (Ashby) | First / Last / Role in **$19 CSV** |
+| **SPINEOLOGY INC** | $16.6M | `spineology.com` | Follow-On Form D/A (#9) | First / Last / Role in **$19 CSV** |
 
 - **Full Paid Pack Breakdown:** **61 AI & Software** · **89 First-Time Stealth** · Technology & Software: **60** · Other: **33** · Biotech & Healthcare: **20** · Industrial & Manufacturing: **14**
 - **Top States:** California: **27** · Florida: **22** · Texas: **14** · New York: **13** · Colorado: **6** (+ **495+** rolling 30-day archive)

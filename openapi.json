@@ -3,9 +3,7 @@
   "info": {
     "title": "FundedThisWeek \u2014 Daily SEC Form D Startup Funding API",
     "version": "1.1.0",
-    "description": [
-      "Zero-auth, daily-updated (6:00 AM ET) U.S. SEC EDGAR Form D & Form D/A operating startup funding API (pooled funds & REITs stripped, verified capital sold, SEC deltas, verified domains, live ATS roles, CC BY 4.0). Public JSON endpoints return the Top 10 live preview + full 7-day summary benchmarks. Full 150+ weekly + 30-day archive 29-col Clay CSV with verified domains, ATS hiring signals & SEC Officer First/Last Names ($19 one-time / $49/mo Pro) at https://fundedthisweek.com/pricing/."
-    ],
+    "description": "Zero-auth, daily-updated (6:00 AM ET) U.S. SEC EDGAR Form D & Form D/A operating startup funding API (pooled funds & REITs stripped, verified capital sold, SEC deltas, verified domains, live ATS roles, CC BY 4.0). Public JSON endpoints return the Top 10 live preview + full 7-day summary benchmarks. Full 150+ weekly + 30-day archive 29-col Clay CSV with verified domains, ATS hiring signals & SEC Officer First/Last Names ($19 one-time / $49/mo Pro) at https://fundedthisweek.com/pricing/.",
     "contact": {
       "name": "FundedThisWeek",
       "url": "https://fundedthisweek.com",
