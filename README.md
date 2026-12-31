@@ -1,21 +1,21 @@
 # FundedThisWeek Open Data — Daily SEC Form D Operating Startup Raises
 
-> ### Preview Stops at 10 Rows — Unlock All 137+ Weekly + 488+ 30-Day Raises ($19 Once)
+> ### Preview Stops at 10 Rows — Unlock All 144+ Weekly + 495+ 30-Day Raises ($19 Once)
 >
-> Sales, Clay, RevOps, and Recruiting teams use the complete **29-column enriched CSV** (137+ this week + **488+ rolling 30-day archive**, verified domains, live ATS hiring boards, and **SEC Corporate Officer First Name / Last Name / Role**):
+> Sales, Clay, RevOps, and Recruiting teams use the complete **29-column enriched CSV** (144+ this week + **495+ rolling 30-day archive**, verified domains, live ATS hiring boards, and **SEC Corporate Officer First Name / Last Name / Role**):
 >
 > - **[Preview 3 Live SEC Officer Samples & Unlock Full CSV ($19 Once)](https://fundedthisweek.com/pricing/?utm_source=github&utm_medium=readme&utm_campaign=hero_cta#csv-preview)**
 > - **[Direct Stripe Checkout — $19 One-Time (Auto-Emailed <2 Min, 7-Day Refund)](https://buy.stripe.com/9B6bJ03Ft9Bqcjy0c1f7i02)**
 
-### Live 5-Row Sample From Today's Paid 29-Column Cohort (2026-12-28 to 2026-12-30)
+### Live 5-Row Sample From Today's Paid 29-Column Cohort (2026-12-28 to 2026-12-31)
 
 | Company | Closed Raise | Verified Domain | Live Hiring / ATS Signal | Officer Names (Cols 4–6) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Eyconis, Inc.** | $214.7M | `eyconis.com` | 2 roles (Workable) | First / Last / Role in **$19 CSV** |
+| **All Purpose AI Holdings, PBC** | $182M | `allpurpose.com` | 5 roles (Ashby) | First / Last / Role in **$19 CSV** |
 | **Bombas LLC** | $109.8M | `bombas.com` | 8 roles (Greenhouse) | First / Last / Role in **$19 CSV** |
 | **Better Meat Co.** | $7.2M | `bmcingredients.com` | 1 roles (Direct Careers) | First / Last / Role in **$19 CSV** |
 | **Testudo Global, Inc.** | $5.7M | `testudo.co` | 3 roles (Direct Careers) | First / Last / Role in **$19 CSV** |
-| **BusRight, Inc.** | $5M | `busright.com` | 8 roles (Workable) | First / Last / Role in **$19 CSV** |
 
 > **Live Web Terminal:** [https://fundedthisweek.com](https://fundedthisweek.com) · **Live Weekly Brief:** [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/)  
 > **SEC Form D Benchmark Report:** [https://fundedthisweek.com/research/sec-form-d-funding-benchmark/](https://fundedthisweek.com/research/sec-form-d-funding-benchmark/) · **Funded Startups Hiring:** [https://fundedthisweek.com/funded-startups-hiring/](https://fundedthisweek.com/funded-startups-hiring/) · **Sample 6:30 AM Alert:** [https://fundedthisweek.com/sample-alert/](https://fundedthisweek.com/sample-alert/)  
@@ -29,17 +29,17 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 
 ---
 
-## Latest Verified Cohort (`2026-12-28` to `2026-12-30`)
+## Latest Verified Cohort (`2026-12-28` to `2026-12-31`)
 
 | Metric | Verified Value |
 | --- | --- |
-| Raw SEC Form D / D/A Filings Scanned | **839** |
-| Pooled Funds & SPVs Stripped | **672 (80.1% noise removed)** |
-| Verified Operating Startups (Closed Sales > $0) | **137** |
-| Verified Capital Sold | **$882.5M** (`$882,499,090`) |
+| Raw SEC Form D / D/A Filings Scanned | **915** |
+| Pooled Funds & SPVs Stripped | **741 (81.0% noise removed)** |
+| Verified Operating Startups (Closed Sales > $0) | **144** |
+| Verified Capital Sold | **$1.07B** (`$1,070,868,673`) |
 | Median Verified Closed Raise | **$670K** |
-| First-Time Form D (Stealth) Filings | **85** |
-| AI & Software Operating Raises | **59** |
+| First-Time Form D (Stealth) Filings | **89** |
+| AI & Software Operating Raises | **61** |
 
 ---
 
@@ -48,6 +48,7 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 | Company | Sold | Stage | Sector | HQ | Filed | Signal / Delta | Domain | Hiring | Filing |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Eyconis, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002010730) | **$214.7M** | Growth | Other | Redwood City, CA | 2026-12-30 | +$189.7M vs prior (2025-10) | `eyconis.com` | 2 (Workable) | [SEC](https://www.sec.gov/Archives/edgar/data/2010730/000201073026000001/xslFormDX01/primary_doc.xml) |
+| [All Purpose AI Holdings, PBC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002172464) | **$182M** | Growth | Technology & Software | Menlo Park, CA | 2026-12-31 | First-ever SEC Form D | `allpurpose.com` | 5 (Ashby) | [SEC](https://www.sec.gov/Archives/edgar/data/2172464/000217246426000001/xslFormDX01/primary_doc.xml) |
 | [Bombas LLC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001617078) | **$109.8M** | Growth | Consumer & Retail | New York, NY | 2026-12-28 | +$13.1M vs prior (2025-07) | `bombas.com` | 8 (Greenhouse) | [SEC](https://www.sec.gov/Archives/edgar/data/1617078/000161707826000002/xslFormDX01/primary_doc.xml) |
 | [NIMBLE PRECISION, INC.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002008251) | **$65.8M** | Growth | Technology & Software | Middletown, DE | 2026-12-28 | +$29.8M vs prior (2026-11) | `nimbleprecision.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/2008251/000200825126000003/xslFormDX01/primary_doc.xml) |
 | [CURADEL SURGICAL INNOVATIONS, INC.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001976619) | **$56.8M** | Growth | Biotech & Healthcare | Bonita Springs, FL | 2026-12-28 | +$6.9M vs prior (2026-10) | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/1976619/000197661926000002/xslFormDX01/primary_doc.xml) |
@@ -56,9 +57,8 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 | [Substrate Biotechnologies Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002172205) | **$38.4M** | Series B | Biotech & Healthcare | London, United Kingdom | 2026-12-28 | First-ever SEC Form D | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2172205/000217220526000001/xslFormDX01/primary_doc.xml) |
 | [Vergent Bioscience, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001741495) | **$32.5M** | Series B | Biotech & Healthcare | Minneapolis, MN | 2026-12-30 | +$13.8M vs prior (2025-10) | `vergentbio.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1741495/000174149526000003/xslFormDX01/primary_doc.xml) |
 | [USM Procurement 10 LLC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002171975) | **$25M** | Series B | Energy & Climate | Windermere, FL | 2026-12-28 | First-ever SEC Form D | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2171975/000217197526000001/xslFormDX01/primary_doc.xml) |
-| [SPINEOLOGY INC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001165842) | **$16.6M** | Series A | Biotech & Healthcare | St. Paul, MN | 2026-12-30 | +$3.9M vs prior (2026-06) | `spineology.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1165842/000116584226000002/xslFormDX01/primary_doc.xml) |
 
-*View all 137 verified operating startups, interactive filters, and clickable filing dossiers at [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/).*
+*View all 144 verified operating startups, interactive filters, and clickable filing dossiers at [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/).*
 
 ---
 
