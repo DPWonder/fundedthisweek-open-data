@@ -1,8 +1,8 @@
 # FundedThisWeek Open Data — Daily SEC Form D Operating Startup Raises
 
-> ### Preview Stops at 10 Rows — Unlock All 144+ Weekly + 495+ 30-Day Raises ($19 Once)
+> ### Preview Stops at 10 Rows — Unlock All 171+ Weekly + 521+ 30-Day Raises ($19 Once)
 >
-> Sales, Clay, RevOps, and Recruiting teams use the complete **29-column enriched CSV** (144+ this week + **495+ rolling 30-day archive**, verified domains, live ATS hiring boards, and **SEC Corporate Officer First Name / Last Name / Role**):
+> Sales, Clay, RevOps, and Recruiting teams use the complete **29-column enriched CSV** (171+ this week + **521+ rolling 30-day archive**, verified domains, live ATS hiring boards, and **SEC Corporate Officer First Name / Last Name / Role**):
 >
 > - **[Preview 3 Live SEC Officer Samples & Unlock Full CSV ($19 Once)](https://fundedthisweek.com/pricing/?utm_source=github&utm_medium=readme&utm_campaign=hero_cta#csv-preview)**
 > - **[Direct Stripe Checkout — $19 One-Time (Auto-Emailed <2 Min, 7-Day Refund)](https://buy.stripe.com/9B6bJ03Ft9Bqcjy0c1f7i02)**
@@ -11,14 +11,14 @@
 
 | Company | Closed Raise | Verified Domain | Live Hiring / ATS Signal | Officer Names (Cols 4–6) |
 | :--- | :--- | :--- | :--- | :--- |
+| **STATE FARM MUTUAL AUTOMOBILE INSURANCE CO** | $18.6M | `statefarm.com` | 1 role (Direct Careers) | First / Last / Role in **$19 CSV** |
+| **Clearsense, Inc** | $7.5M | `clearsense.com` | 1 role (Direct Careers) | First / Last / Role in **$19 CSV** |
 | **Better Meat Co.** | $7.2M | `bmcingredients.com` | 1 role (Direct Careers) | First / Last / Role in **$19 CSV** |
 | **Testudo Global, Inc.** | $5.7M | `testudo.co` | 3 roles (Direct Careers) | First / Last / Role in **$19 CSV** |
 | **BusRight, Inc.** | $5M | `busright.com` | 8 roles (Workable) | First / Last / Role in **$19 CSV** |
-| **Small Step, Inc.** | $2.1M | `smallstep.com` | 2 roles (Ashby) | First / Last / Role in **$19 CSV** |
-| **SPINEOLOGY INC** | $16.6M | `spineology.com` | Follow-On Form D/A (#9) | First / Last / Role in **$19 CSV** |
 
-- **Full Paid Pack Breakdown:** **61 AI & Software** · **89 First-Time Stealth** · Technology & Software: **60** · Other: **33** · Biotech & Healthcare: **20** · Industrial & Manufacturing: **14**
-- **Top States:** California: **27** · Florida: **22** · Texas: **14** · New York: **13** · Colorado: **6** (+ **495+** rolling 30-day archive)
+- **Full Paid Pack Breakdown:** **75 AI & Software** · **102 First-Time Stealth** · Technology & Software: **73** · Other: **37** · Biotech & Healthcare: **27** · Industrial & Manufacturing: **14**
+- **Top States:** California: **31** · Florida: **24** · New York: **15** · Texas: **14** · Delaware: **7** (+ **521+** rolling 30-day archive)
 
 > **Live Web Terminal:** [https://fundedthisweek.com](https://fundedthisweek.com) · **Live Weekly Brief:** [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/)  
 > **SEC Form D Benchmark Report:** [https://fundedthisweek.com/research/sec-form-d-funding-benchmark/](https://fundedthisweek.com/research/sec-form-d-funding-benchmark/) · **Funded Startups Hiring:** [https://fundedthisweek.com/funded-startups-hiring/](https://fundedthisweek.com/funded-startups-hiring/) · **Sample 6:30 AM Alert:** [https://fundedthisweek.com/sample-alert/](https://fundedthisweek.com/sample-alert/)  
@@ -36,13 +36,13 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 
 | Metric | Verified Value |
 | --- | --- |
-| Raw SEC Form D / D/A Filings Scanned | **915** |
-| Pooled Funds & SPVs Stripped | **741 (81.0% noise removed)** |
-| Verified Operating Startups (Closed Sales > $0) | **144** |
-| Verified Capital Sold | **$1.07B** (`$1,070,868,673`) |
-| Median Verified Closed Raise | **$670K** |
-| First-Time Form D (Stealth) Filings | **89** |
-| AI & Software Operating Raises | **61** |
+| Raw SEC Form D / D/A Filings Scanned | **1065** |
+| Pooled Funds & SPVs Stripped | **863 (81.0% noise removed)** |
+| Verified Operating Startups (Closed Sales > $0) | **171** |
+| Verified Capital Sold | **$1.14B** (`$1,137,916,404`) |
+| Median Verified Closed Raise | **$658K** |
+| First-Time Form D (Stealth) Filings | **102** |
+| AI & Software Operating Raises | **75** |
 
 ---
 
@@ -61,7 +61,7 @@ Raw SEC Form D is ~85% hedge funds, VC funds, statutory trusts, and real estate 
 | [Vergent Bioscience, Inc.](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0001741495) | **$32.5M** | Series B | Biotech & Healthcare | Minneapolis, MN | 2026-12-30 | +$13.8M vs prior (2025-10) | `vergentbio.com` | — | [SEC](https://www.sec.gov/Archives/edgar/data/1741495/000174149526000003/xslFormDX01/primary_doc.xml) |
 | [USM Procurement 10 LLC](https://fundedthisweek.com/live/newly-funded-startups-this-week/#cik-0002171975) | **$25M** | Series B | Energy & Climate | Windermere, FL | 2026-12-28 | First-ever SEC Form D | — | — | [SEC](https://www.sec.gov/Archives/edgar/data/2171975/000217197526000001/xslFormDX01/primary_doc.xml) |
 
-*View all 144 verified operating startups, interactive filters, and clickable filing dossiers at [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/).*
+*View all 171 verified operating startups, interactive filters, and clickable filing dossiers at [https://fundedthisweek.com/live/newly-funded-startups-this-week/](https://fundedthisweek.com/live/newly-funded-startups-this-week/).*
 
 ---
 
