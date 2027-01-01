@@ -11,11 +11,11 @@
 
 | Company | Closed Raise | Verified Domain | Live Hiring / ATS Signal | Officer Names (Cols 4–6) |
 | :--- | :--- | :--- | :--- | :--- |
-| **STATE FARM MUTUAL AUTOMOBILE INSURANCE CO** | $18.6M | `statefarm.com` | 1 role (Direct Careers) | First / Last / Role in **$19 CSV** |
-| **Clearsense, Inc** | $7.5M | `clearsense.com` | 1 role (Direct Careers) | First / Last / Role in **$19 CSV** |
-| **Better Meat Co.** | $7.2M | `bmcingredients.com` | 1 role (Direct Careers) | First / Last / Role in **$19 CSV** |
 | **Testudo Global, Inc.** | $5.7M | `testudo.co` | 3 roles (Direct Careers) | First / Last / Role in **$19 CSV** |
 | **BusRight, Inc.** | $5M | `busright.com` | 8 roles (Workable) | First / Last / Role in **$19 CSV** |
+| **Small Step, Inc.** | $2.1M | `smallstep.com` | 2 roles (Ashby) | First / Last / Role in **$19 CSV** |
+| **Clearsense, Inc** | $7.5M | `clearsense.com` | 1 role (Direct Careers) | First / Last / Role in **$19 CSV** |
+| **Better Meat Co.** | $7.2M | `bmcingredients.com` | 1 role (Direct Careers) | First / Last / Role in **$19 CSV** |
 
 - **Full Paid Pack Breakdown:** **75 AI & Software** · **102 First-Time Stealth** · Technology & Software: **73** · Other: **37** · Biotech & Healthcare: **27** · Industrial & Manufacturing: **14**
 - **Top States:** California: **31** · Florida: **24** · New York: **15** · Texas: **14** · Delaware: **7** (+ **521+** rolling 30-day archive)
